@@ -8,15 +8,15 @@
     "name": "気象庁「最新の気象データ」",
     "url": "https://www.data.jma.go.jp/stats/data/mdrr/pre_rct/alltable/pre24h00_rct.csv"
   },
-  "updated_at": "2026-11-29T19:57:53+09:00",
+  "updated_at": "2026-11-30T04:32:07+09:00",
   "summary": {
-    "count": 89,
+    "count": 90,
     "first_date": "2026-09-02",
-    "last_date": "2026-11-29",
+    "last_date": "2026-11-30",
     "min_30d": 8.0,
     "max_30d": 312.5,
-    "avg_30d": 109.13,
-    "record_1st": 405.5,
+    "avg_30d": 108.38,
+    "record_1st": 215.0,
     "all_time_record": false
   },
   "history": [
@@ -375,13 +375,17 @@
     {
       "date": "2026-11-29",
       "value": 94.5
+    },
+    {
+      "date": "2026-11-30",
+      "value": 67.5
     }
   ],
   "latest_detail": {
-    "place": "今庄",
+    "place": "敦賀",
     "pref": "福井県",
-    "caption": "今庄｜この24時間でいちばん降った",
-    "record_1st": 405.5,
+    "caption": "敦賀｜この24時間でいちばん降った",
+    "record_1st": 215.0,
     "all_time_record": false
   }
 }
