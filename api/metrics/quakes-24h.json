@@ -8,14 +8,14 @@
     "name": "P2P地震情報 API（元データ：気象庁）",
     "url": "https://api.p2pquake.net/v2/history?codes=551"
   },
-  "updated_at": "2026-11-29T06:15:46+09:00",
+  "updated_at": "2026-11-29T11:35:59+09:00",
   "summary": {
     "count": 89,
     "first_date": "2026-09-02",
     "last_date": "2026-11-29",
     "min_30d": 2,
     "max_30d": 68,
-    "avg_30d": 10.2
+    "avg_30d": 10.23
   },
   "history": [
     {
@@ -372,26 +372,26 @@
     },
     {
       "date": "2026-11-29",
-      "value": 6
+      "value": 7
     }
   ],
   "latest_detail": {
-    "caption": "最大は熊本県天草・芦北地方の震度2",
+    "caption": "最大は岩手県沖の震度2",
     "window_hours": 24,
     "max_magnitude": 6.8,
     "strongest": {
-      "time": "2026-11-28T18:39:00+09:00",
+      "time": "2026-11-29T07:46:00+09:00",
       "scale": 20,
-      "name": "熊本県天草・芦北地方",
-      "magnitude": 3.1,
-      "depth": 10
+      "name": "岩手県沖",
+      "magnitude": 3.9,
+      "depth": 40
     },
     "latest": {
-      "time": "2026-11-28T22:15:00+09:00",
+      "time": "2026-11-29T08:14:00+09:00",
       "scale": 10,
-      "name": "カムチャツカ半島付近",
-      "magnitude": 6.8,
-      "depth": 180
+      "name": "茨城県沖",
+      "magnitude": 3.4,
+      "depth": 50
     },
     "capped": false
   }
