@@ -8,14 +8,14 @@
     "name": "P2P地震情報 API（元データ：気象庁）",
     "url": "https://api.p2pquake.net/v2/history?codes=551"
   },
-  "updated_at": "2026-11-29T11:35:59+09:00",
+  "updated_at": "2026-11-29T19:57:53+09:00",
   "summary": {
     "count": 89,
     "first_date": "2026-09-02",
     "last_date": "2026-11-29",
     "min_30d": 2,
     "max_30d": 68,
-    "avg_30d": 10.23
+    "avg_30d": 10.33
   },
   "history": [
     {
@@ -372,24 +372,24 @@
     },
     {
       "date": "2026-11-29",
-      "value": 7
+      "value": 10
     }
   ],
   "latest_detail": {
-    "caption": "最大は岩手県沖の震度2",
+    "caption": "最大は沖縄本島近海の震度3",
     "window_hours": 24,
     "max_magnitude": 6.8,
     "strongest": {
-      "time": "2026-11-29T07:46:00+09:00",
-      "scale": 20,
-      "name": "岩手県沖",
-      "magnitude": 3.9,
-      "depth": 40
+      "time": "2026-11-29T13:17:00+09:00",
+      "scale": 30,
+      "name": "沖縄本島近海",
+      "magnitude": 4.7,
+      "depth": 50
     },
     "latest": {
-      "time": "2026-11-29T08:14:00+09:00",
-      "scale": 10,
-      "name": "茨城県沖",
+      "time": "2026-11-29T18:10:00+09:00",
+      "scale": 20,
+      "name": "紀伊水道",
       "magnitude": 3.4,
       "depth": 50
     },

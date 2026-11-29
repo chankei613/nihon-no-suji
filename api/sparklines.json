@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:35:59+09:00",
+  "generated_at": "2026-11-29T19:57:53+09:00",
   "series": [
     {
       "slug": "max-temp",
@@ -264,12 +264,12 @@
       "name": "全国最低気温",
       "category": "自然",
       "unit": "℃",
-      "value_display": "-6.1℃",
+      "value_display": "-8.6℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -2.1,
-        "display": "-2.1℃",
+        "value": -4.6,
+        "display": "-4.6℃",
         "direction": "down",
         "prev_value": -4.0,
         "prev_date": "2026-11-28"
@@ -513,7 +513,7 @@
         },
         {
           "date": "2026-11-29",
-          "value": -6.1
+          "value": -8.6
         }
       ]
     },
@@ -522,12 +522,12 @@
       "name": "東京の最高気温",
       "category": "自然",
       "unit": "℃",
-      "value_display": "12.7℃",
+      "value_display": "14.7℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -5.1,
-        "display": "-5.1℃",
+        "value": -3.1,
+        "display": "-3.1℃",
         "direction": "down",
         "prev_value": 17.8,
         "prev_date": "2026-11-28"
@@ -771,7 +771,7 @@
         },
         {
           "date": "2026-11-29",
-          "value": 12.7
+          "value": 14.7
         }
       ]
     },
@@ -1554,12 +1554,12 @@
       "name": "0℃を下回った地点数",
       "category": "自然",
       "unit": "地点",
-      "value_display": "125地点",
+      "value_display": "209地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 120,
-        "display": "+120地点",
+        "value": 204,
+        "display": "+204地点",
         "direction": "up",
         "prev_value": 5,
         "prev_date": "2026-11-28"
@@ -1803,7 +1803,7 @@
         },
         {
           "date": "2026-11-29",
-          "value": 125
+          "value": 209
         }
       ]
     },
@@ -2586,12 +2586,12 @@
       "name": "雨が降った地点数",
       "category": "自然",
       "unit": "地点",
-      "value_display": "153地点",
+      "value_display": "162地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -213,
-        "display": "-213地点",
+        "value": -204,
+        "display": "-204地点",
         "direction": "down",
         "prev_value": 366,
         "prev_date": "2026-11-28"
@@ -2835,7 +2835,7 @@
         },
         {
           "date": "2026-11-29",
-          "value": 153
+          "value": 162
         }
       ]
     },
@@ -5556,12 +5556,12 @@
       "name": "富士山頂の気温",
       "category": "自然",
       "unit": "℃",
-      "value_display": "-18.7℃",
+      "value_display": "-10.6℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -14.3,
-        "display": "-14.3℃",
+        "value": -6.2,
+        "display": "-6.2℃",
         "direction": "down",
         "prev_value": -4.4,
         "prev_date": "2026-11-28"
@@ -5805,7 +5805,7 @@
         },
         {
           "date": "2026-11-29",
-          "value": -18.7
+          "value": -10.6
         }
       ]
     },
@@ -11986,13 +11986,13 @@
       "name": "東京エリアの電力使用率",
       "category": "インフラ",
       "unit": "%",
-      "value_display": "89%",
+      "value_display": "82%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 0.0,
-        "display": "+0.0pt",
-        "direction": "flat",
+        "value": -7.0,
+        "display": "-7.0pt",
+        "direction": "down",
         "prev_value": 89.0,
         "prev_date": "2026-11-28"
       },
@@ -12235,7 +12235,7 @@
         },
         {
           "date": "2026-11-29",
-          "value": 89.0
+          "value": 82.0
         }
       ]
     },
@@ -12244,12 +12244,12 @@
       "name": "東京エリアの太陽光発電シェア（ピーク）",
       "category": "インフラ",
       "unit": "%",
-      "value_display": "42%",
+      "value_display": "43%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 18.0,
-        "display": "+18.0pt",
+        "value": 19.0,
+        "display": "+19.0pt",
         "direction": "up",
         "prev_value": 24.0,
         "prev_date": "2026-11-28"
@@ -12493,7 +12493,7 @@
         },
         {
           "date": "2026-11-29",
-          "value": 42.0
+          "value": 43.0
         }
       ]
     },
@@ -12502,13 +12502,13 @@
       "name": "地震回数（過去24時間・震度1以上）",
       "category": "防災",
       "unit": "回",
-      "value_display": "7回",
+      "value_display": "10回",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0,
-        "display": "±0回",
-        "direction": "flat",
+        "value": 3,
+        "display": "+3回",
+        "direction": "up",
         "prev_value": 7,
         "prev_date": "2026-11-28"
       },
@@ -12751,7 +12751,7 @@
         },
         {
           "date": "2026-11-29",
-          "value": 7
+          "value": 10
         }
       ]
     },
