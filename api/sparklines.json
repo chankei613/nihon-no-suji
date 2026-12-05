@@ -1,26 +1,22 @@
 {
-  "generated_at": "2026-12-05T20:06:38+09:00",
+  "generated_at": "2026-12-06T04:29:29+09:00",
   "series": [
     {
       "slug": "max-temp",
       "name": "全国最高気温",
       "category": "自然",
       "unit": "℃",
-      "value_display": "29℃",
+      "value_display": "26.2℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0.8,
-        "display": "+0.8℃",
-        "direction": "up",
-        "prev_value": 28.2,
-        "prev_date": "2026-12-04"
+        "value": -2.8,
+        "display": "-2.8℃",
+        "direction": "down",
+        "prev_value": 29.0,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 30.2
-        },
         {
           "date": "2026-10-08",
           "value": 30.8
@@ -256,6 +252,10 @@
         {
           "date": "2026-12-05",
           "value": 29.0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 26.2
         }
       ]
     },
@@ -264,21 +264,17 @@
       "name": "全国最低気温",
       "category": "自然",
       "unit": "℃",
-      "value_display": "-13.3℃",
+      "value_display": "-13.5℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -0.8,
-        "display": "-0.8℃",
+        "value": -0.2,
+        "display": "-0.2℃",
         "direction": "down",
-        "prev_value": -12.5,
-        "prev_date": "2026-12-04"
+        "prev_value": -13.3,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 1.3
-        },
         {
           "date": "2026-10-08",
           "value": -0.6
@@ -514,6 +510,10 @@
         {
           "date": "2026-12-05",
           "value": -13.3
+        },
+        {
+          "date": "2026-12-06",
+          "value": -13.5
         }
       ]
     },
@@ -522,21 +522,17 @@
       "name": "東京の最高気温",
       "category": "自然",
       "unit": "℃",
-      "value_display": "17.7℃",
+      "value_display": "12.1℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -0.2,
-        "display": "-0.2℃",
+        "value": -5.6,
+        "display": "-5.6℃",
         "direction": "down",
-        "prev_value": 17.9,
-        "prev_date": "2026-12-04"
+        "prev_value": 17.7,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 26.6
-        },
         {
           "date": "2026-10-08",
           "value": 25.0
@@ -772,6 +768,10 @@
         {
           "date": "2026-12-05",
           "value": 17.7
+        },
+        {
+          "date": "2026-12-06",
+          "value": 12.1
         }
       ]
     },
@@ -780,21 +780,17 @@
       "name": "全国最大24時間降水量",
       "category": "自然",
       "unit": "mm",
-      "value_display": "18.5mm",
+      "value_display": "87.5mm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -36.5,
-        "display": "-36.5mm",
-        "direction": "down",
-        "prev_value": 55.0,
-        "prev_date": "2026-12-04"
+        "value": 69.0,
+        "display": "+69mm",
+        "direction": "up",
+        "prev_value": 18.5,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 34.0
-        },
         {
           "date": "2026-10-08",
           "value": 7.0
@@ -1030,6 +1026,10 @@
         {
           "date": "2026-12-05",
           "value": 18.5
+        },
+        {
+          "date": "2026-12-06",
+          "value": 87.5
         }
       ]
     },
@@ -1046,13 +1046,9 @@
         "display": "±0地点",
         "direction": "flat",
         "prev_value": 0,
-        "prev_date": "2026-12-04"
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 0
-        },
         {
           "date": "2026-10-08",
           "value": 0
@@ -1288,6 +1284,10 @@
         {
           "date": "2026-12-05",
           "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
         }
       ]
     },
@@ -1304,13 +1304,9 @@
         "display": "±0地点",
         "direction": "flat",
         "prev_value": 0,
-        "prev_date": "2026-12-04"
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 1
-        },
         {
           "date": "2026-10-08",
           "value": 1
@@ -1546,6 +1542,10 @@
         {
           "date": "2026-12-05",
           "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
         }
       ]
     },
@@ -1554,21 +1554,17 @@
       "name": "0℃を下回った地点数",
       "category": "自然",
       "unit": "地点",
-      "value_display": "194地点",
+      "value_display": "158地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 17,
-        "display": "+17地点",
-        "direction": "up",
-        "prev_value": 177,
-        "prev_date": "2026-12-04"
+        "value": -36,
+        "display": "-36地点",
+        "direction": "down",
+        "prev_value": 194,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 1
-        },
         {
           "date": "2026-10-08",
           "value": 0
@@ -1804,6 +1800,10 @@
         {
           "date": "2026-12-05",
           "value": 194
+        },
+        {
+          "date": "2026-12-06",
+          "value": 158
         }
       ]
     },
@@ -1812,21 +1812,17 @@
       "name": "真冬日（0℃以上にならなかった）地点数",
       "category": "自然",
       "unit": "地点",
-      "value_display": "173地点",
+      "value_display": "158地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 23,
-        "display": "+23地点",
-        "direction": "up",
-        "prev_value": 150,
-        "prev_date": "2026-12-04"
+        "value": -15,
+        "display": "-15地点",
+        "direction": "down",
+        "prev_value": 173,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 1
-        },
         {
           "date": "2026-10-08",
           "value": 0
@@ -2062,6 +2058,10 @@
         {
           "date": "2026-12-05",
           "value": 173
+        },
+        {
+          "date": "2026-12-06",
+          "value": 158
         }
       ]
     },
@@ -2070,21 +2070,17 @@
       "name": "熱帯夜（25℃を下回らなかった）地点数",
       "category": "自然",
       "unit": "地点",
-      "value_display": "3地点",
+      "value_display": "10地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 2,
-        "display": "+2地点",
+        "value": 7,
+        "display": "+7地点",
         "direction": "up",
-        "prev_value": 1,
-        "prev_date": "2026-12-04"
+        "prev_value": 3,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 13
-        },
         {
           "date": "2026-10-08",
           "value": 9
@@ -2320,6 +2316,10 @@
         {
           "date": "2026-12-05",
           "value": 3
+        },
+        {
+          "date": "2026-12-06",
+          "value": 10
         }
       ]
     },
@@ -2328,21 +2328,17 @@
       "name": "東京の日照時間",
       "category": "自然",
       "unit": "",
-      "value_display": "1時間00分",
+      "value_display": "0時間00分",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 60,
-        "display": "+60分",
-        "direction": "up",
-        "prev_value": 0,
-        "prev_date": "2026-12-04"
+        "value": -60,
+        "display": "-60分",
+        "direction": "down",
+        "prev_value": 60,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 0
-        },
         {
           "date": "2026-10-08",
           "value": 102
@@ -2578,6 +2574,10 @@
         {
           "date": "2026-12-05",
           "value": 60
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
         }
       ]
     },
@@ -2586,21 +2586,17 @@
       "name": "雨が降った地点数",
       "category": "自然",
       "unit": "地点",
-      "value_display": "31地点",
+      "value_display": "237地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 12,
-        "display": "+12地点",
+        "value": 206,
+        "display": "+206地点",
         "direction": "up",
-        "prev_value": 19,
-        "prev_date": "2026-12-04"
+        "prev_value": 31,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 8
-        },
         {
           "date": "2026-10-08",
           "value": 3
@@ -2836,6 +2832,10 @@
         {
           "date": "2026-12-05",
           "value": 31
+        },
+        {
+          "date": "2026-12-06",
+          "value": 237
         }
       ]
     },
@@ -2844,21 +2844,17 @@
       "name": "全国最大1時間降水量",
       "category": "自然",
       "unit": "mm",
-      "value_display": "15mm",
+      "value_display": "56.5mm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 12.5,
-        "display": "+12.5mm",
+        "value": 41.5,
+        "display": "+41.5mm",
         "direction": "up",
-        "prev_value": 2.5,
-        "prev_date": "2026-12-04"
+        "prev_value": 15.0,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 3.0
-        },
         {
           "date": "2026-10-08",
           "value": 3.5
@@ -3094,6 +3090,10 @@
         {
           "date": "2026-12-05",
           "value": 15.0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 56.5
         }
       ]
     },
@@ -3102,21 +3102,17 @@
       "name": "全国最大3時間降水量",
       "category": "自然",
       "unit": "mm",
-      "value_display": "15mm",
+      "value_display": "64.5mm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 9.5,
-        "display": "+9.5mm",
+        "value": 49.5,
+        "display": "+49.5mm",
         "direction": "up",
-        "prev_value": 5.5,
-        "prev_date": "2026-12-04"
+        "prev_value": 15.0,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 5.5
-        },
         {
           "date": "2026-10-08",
           "value": 6.0
@@ -3352,6 +3348,10 @@
         {
           "date": "2026-12-05",
           "value": 15.0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 64.5
         }
       ]
     },
@@ -3360,21 +3360,17 @@
       "name": "全国の気温差（最も暑い地点と寒い地点）",
       "category": "自然",
       "unit": "℃",
-      "value_display": "37.7℃",
+      "value_display": "38℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -0.3,
-        "display": "-0.3℃",
-        "direction": "down",
-        "prev_value": 38.0,
-        "prev_date": "2026-12-04"
+        "value": 0.3,
+        "display": "+0.3℃",
+        "direction": "up",
+        "prev_value": 37.7,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 26.3
-        },
         {
           "date": "2026-10-08",
           "value": 25.9
@@ -3610,6 +3606,10 @@
         {
           "date": "2026-12-05",
           "value": 37.7
+        },
+        {
+          "date": "2026-12-06",
+          "value": 38.0
         }
       ]
     },
@@ -3626,13 +3626,9 @@
         "display": "±0℃",
         "direction": "flat",
         "prev_value": 17.0,
-        "prev_date": "2026-12-04"
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 25.0
-        },
         {
           "date": "2026-10-08",
           "value": 26.0
@@ -3868,6 +3864,10 @@
         {
           "date": "2026-12-05",
           "value": 17.0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 17.0
         }
       ]
     },
@@ -3880,17 +3880,13 @@
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 3.0,
-        "display": "+3℃",
-        "direction": "up",
-        "prev_value": 7.0,
-        "prev_date": "2026-12-04"
+        "value": 0.0,
+        "display": "±0℃",
+        "direction": "flat",
+        "prev_value": 10.0,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 16.0
-        },
         {
           "date": "2026-10-08",
           "value": 15.0
@@ -4126,6 +4122,10 @@
         {
           "date": "2026-12-05",
           "value": 10.0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 10.0
         }
       ]
     },
@@ -4138,17 +4138,13 @@
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -3.0,
-        "display": "-3℃",
-        "direction": "down",
-        "prev_value": 19.0,
-        "prev_date": "2026-12-04"
+        "value": 0.0,
+        "display": "±0℃",
+        "direction": "flat",
+        "prev_value": 16.0,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 27.0
-        },
         {
           "date": "2026-10-08",
           "value": 27.0
@@ -4384,6 +4380,10 @@
         {
           "date": "2026-12-05",
           "value": 16.0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 16.0
         }
       ]
     },
@@ -4396,17 +4396,13 @@
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 40.0,
-        "display": "+40.0pt",
-        "direction": "up",
-        "prev_value": 10.0,
-        "prev_date": "2026-12-04"
+        "value": 0.0,
+        "display": "+0.0pt",
+        "direction": "flat",
+        "prev_value": 50.0,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 0.0
-        },
         {
           "date": "2026-10-08",
           "value": 0.0
@@ -4642,6 +4638,10 @@
         {
           "date": "2026-12-05",
           "value": 50.0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 50.0
         }
       ]
     },
@@ -4650,21 +4650,17 @@
       "name": "全国の最低海面気圧",
       "category": "自然",
       "unit": "hPa",
-      "value_display": "1005.1hPa",
+      "value_display": "1000.8hPa",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 2.9,
-        "display": "+2.9hPa",
-        "direction": "up",
-        "prev_value": 1002.2,
-        "prev_date": "2026-12-04"
+        "value": -4.3,
+        "display": "-4.3hPa",
+        "direction": "down",
+        "prev_value": 1005.1,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 999.0
-        },
         {
           "date": "2026-10-08",
           "value": 1007.4
@@ -4900,6 +4896,10 @@
         {
           "date": "2026-12-05",
           "value": 1005.1
+        },
+        {
+          "date": "2026-12-06",
+          "value": 1000.8
         }
       ]
     },
@@ -4908,21 +4908,17 @@
       "name": "全国最大風速（10分平均）",
       "category": "自然",
       "unit": "m/s",
-      "value_display": "14m/s",
+      "value_display": "17.3m/s",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -4.1,
-        "display": "-4.1m/s",
-        "direction": "down",
-        "prev_value": 18.1,
-        "prev_date": "2026-12-04"
+        "value": 3.3,
+        "display": "+3.3m/s",
+        "direction": "up",
+        "prev_value": 14.0,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 13.5
-        },
         {
           "date": "2026-10-08",
           "value": 15.2
@@ -5158,6 +5154,10 @@
         {
           "date": "2026-12-05",
           "value": 14.0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 17.3
         }
       ]
     },
@@ -5166,21 +5166,17 @@
       "name": "全国の最小湿度",
       "category": "自然",
       "unit": "%",
-      "value_display": "13%",
+      "value_display": "52%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": -18.0,
-        "display": "-18.0pt",
-        "direction": "down",
-        "prev_value": 31.0,
-        "prev_date": "2026-12-04"
+        "value": 39.0,
+        "display": "+39.0pt",
+        "direction": "up",
+        "prev_value": 13.0,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 29.0
-        },
         {
           "date": "2026-10-08",
           "value": 6.0
@@ -5416,6 +5412,10 @@
         {
           "date": "2026-12-05",
           "value": 13.0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 52.0
         }
       ]
     },
@@ -5564,21 +5564,17 @@
       "name": "富士山頂の気温",
       "category": "自然",
       "unit": "℃",
-      "value_display": "-4.3℃",
+      "value_display": "-2.3℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 3.8,
-        "display": "+3.8℃",
+        "value": 2.0,
+        "display": "+2℃",
         "direction": "up",
-        "prev_value": -8.1,
-        "prev_date": "2026-12-04"
+        "prev_value": -4.3,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-06",
-          "value": 2.6
-        },
         {
           "date": "2026-10-07",
           "value": -4.9
@@ -5814,6 +5810,10 @@
         {
           "date": "2026-12-05",
           "value": -4.3
+        },
+        {
+          "date": "2026-12-06",
+          "value": -2.3
         }
       ]
     },
@@ -5822,21 +5822,17 @@
       "name": "次の二十四節気まで",
       "category": "こよみ",
       "unit": "日",
-      "value_display": "2日",
+      "value_display": "1日",
       "change": {
         "type": "absolute",
         "available": true,
         "value": -1,
         "display": "-1日",
         "direction": "down",
-        "prev_value": 3,
-        "prev_date": "2026-12-04"
+        "prev_value": 2,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 1
-        },
         {
           "date": "2026-10-08",
           "value": 15
@@ -6072,6 +6068,10 @@
         {
           "date": "2026-12-05",
           "value": 2
+        },
+        {
+          "date": "2026-12-06",
+          "value": 1
         }
       ]
     },
@@ -6088,13 +6088,9 @@
         "display": "±0円/L",
         "direction": "flat",
         "prev_value": 170.0,
-        "prev_date": "2026-12-04"
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 170.2
-        },
         {
           "date": "2026-10-08",
           "value": 170.2
@@ -6329,6 +6325,10 @@
         },
         {
           "date": "2026-12-05",
+          "value": 170.0
+        },
+        {
+          "date": "2026-12-06",
           "value": 170.0
         }
       ]
@@ -6604,13 +6604,9 @@
         "display": "±0個",
         "direction": "flat",
         "prev_value": 32,
-        "prev_date": "2026-12-04"
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 29
-        },
         {
           "date": "2026-10-08",
           "value": 29
@@ -6845,6 +6841,10 @@
         },
         {
           "date": "2026-12-05",
+          "value": 32
+        },
+        {
+          "date": "2026-12-06",
           "value": 32
         }
       ]
@@ -6862,13 +6862,9 @@
         "display": "±0個",
         "direction": "flat",
         "prev_value": 0,
-        "prev_date": "2026-12-04"
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 3
-        },
         {
           "date": "2026-10-08",
           "value": 2
@@ -7104,6 +7100,10 @@
         {
           "date": "2026-12-05",
           "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
         }
       ]
     },
@@ -7120,13 +7120,9 @@
         "display": "±0市町村",
         "direction": "flat",
         "prev_value": 0,
-        "prev_date": "2026-12-04"
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 0
-        },
         {
           "date": "2026-10-08",
           "value": 0
@@ -7362,6 +7358,10 @@
         {
           "date": "2026-12-05",
           "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
         }
       ]
     },
@@ -7378,13 +7378,9 @@
         "display": "±0市町村",
         "direction": "flat",
         "prev_value": 0,
-        "prev_date": "2026-12-04"
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 0
-        },
         {
           "date": "2026-10-08",
           "value": 0
@@ -7620,6 +7616,10 @@
         {
           "date": "2026-12-05",
           "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
         }
       ]
     },
@@ -7636,13 +7636,9 @@
         "display": "±0市町村",
         "direction": "flat",
         "prev_value": 0,
-        "prev_date": "2026-12-04"
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 0
-        },
         {
           "date": "2026-10-08",
           "value": 0
@@ -7878,6 +7874,10 @@
         {
           "date": "2026-12-05",
           "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
         }
       ]
     },
@@ -7894,13 +7894,9 @@
         "display": "±0市町村",
         "direction": "flat",
         "prev_value": 0,
-        "prev_date": "2026-12-04"
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 0
-        },
         {
           "date": "2026-10-08",
           "value": 0
@@ -8136,6 +8132,10 @@
         {
           "date": "2026-12-05",
           "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
         }
       ]
     },
@@ -8152,13 +8152,9 @@
         "display": "±0火山",
         "direction": "flat",
         "prev_value": 7,
-        "prev_date": "2026-12-04"
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 8
-        },
         {
           "date": "2026-10-08",
           "value": 8
@@ -8393,6 +8389,10 @@
         },
         {
           "date": "2026-12-05",
+          "value": 7
+        },
+        {
+          "date": "2026-12-06",
           "value": 7
         }
       ]
@@ -8410,13 +8410,9 @@
         "display": "±0地点",
         "direction": "flat",
         "prev_value": 0,
-        "prev_date": "2026-12-04"
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 58
-        },
         {
           "date": "2026-10-08",
           "value": 58
@@ -8651,6 +8647,10 @@
         },
         {
           "date": "2026-12-05",
+          "value": 0
+        },
+        {
+          "date": "2026-12-06",
           "value": 0
         }
       ]
@@ -8668,13 +8668,9 @@
         "display": "±0地点",
         "direction": "flat",
         "prev_value": 0,
-        "prev_date": "2026-12-04"
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 56
-        },
         {
           "date": "2026-10-08",
           "value": 56
@@ -8910,6 +8906,10 @@
         {
           "date": "2026-12-05",
           "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
         }
       ]
     },
@@ -8925,14 +8925,10 @@
         "value": -1,
         "display": "-1分",
         "direction": "down",
-        "prev_value": 593.4,
-        "prev_date": "2026-12-04"
+        "prev_value": 592.4,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 697.4
-        },
         {
           "date": "2026-10-08",
           "value": 695.2
@@ -9168,6 +9164,10 @@
         {
           "date": "2026-12-05",
           "value": 592.4
+        },
+        {
+          "date": "2026-12-06",
+          "value": 591.6
         }
       ]
     },
@@ -9176,21 +9176,17 @@
       "name": "今年の残り日数",
       "category": "こよみ",
       "unit": "日",
-      "value_display": "26日",
+      "value_display": "25日",
       "change": {
         "type": "absolute",
         "available": true,
         "value": -1,
         "display": "-1日",
         "direction": "down",
-        "prev_value": 27,
-        "prev_date": "2026-12-04"
+        "prev_value": 26,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 85
-        },
         {
           "date": "2026-10-08",
           "value": 84
@@ -9426,6 +9422,10 @@
         {
           "date": "2026-12-05",
           "value": 26
+        },
+        {
+          "date": "2026-12-06",
+          "value": 25
         }
       ]
     },
@@ -9434,21 +9434,17 @@
       "name": "東京の月の出",
       "category": "こよみ",
       "unit": "",
-      "value_display": "02:49",
+      "value_display": "03:51",
       "change": {
         "type": "absolute",
         "available": true,
         "value": 62,
         "display": "62分遅く",
         "direction": "up",
-        "prev_value": 107.9,
-        "prev_date": "2026-12-04"
+        "prev_value": 169.4,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-04",
-          "value": 1402.5
-        },
         {
           "date": "2026-10-06",
           "value": 34.3
@@ -9684,6 +9680,10 @@
         {
           "date": "2026-12-05",
           "value": 169.4
+        },
+        {
+          "date": "2026-12-06",
+          "value": 231.1
         }
       ]
     },
@@ -9692,21 +9692,17 @@
       "name": "東京の月の入り",
       "category": "こよみ",
       "unit": "",
-      "value_display": "13:44",
+      "value_display": "14:15",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 28,
-        "display": "28分遅く",
+        "value": 31,
+        "display": "31分遅く",
         "direction": "up",
-        "prev_value": 796.2,
-        "prev_date": "2026-12-04"
+        "prev_value": 823.9,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-05",
-          "value": 857.7
-        },
         {
           "date": "2026-10-06",
           "value": 893.4
@@ -9942,6 +9938,10 @@
         {
           "date": "2026-12-05",
           "value": 823.9
+        },
+        {
+          "date": "2026-12-06",
+          "value": 854.6
         }
       ]
     },
@@ -9950,21 +9950,17 @@
       "name": "次の満月まで",
       "category": "こよみ",
       "unit": "日",
-      "value_display": "19日",
+      "value_display": "18日",
       "change": {
         "type": "absolute",
         "available": true,
         "value": -1,
         "display": "-1日",
         "direction": "down",
-        "prev_value": 20,
-        "prev_date": "2026-12-04"
+        "prev_value": 19,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 19
-        },
         {
           "date": "2026-10-08",
           "value": 18
@@ -10200,6 +10196,10 @@
         {
           "date": "2026-12-05",
           "value": 19
+        },
+        {
+          "date": "2026-12-06",
+          "value": 18
         }
       ]
     },
@@ -10216,13 +10216,9 @@
         "display": "±0人",
         "direction": "flat",
         "prev_value": 122690000,
-        "prev_date": "2026-12-04"
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 122650000
-        },
         {
           "date": "2026-10-08",
           "value": 122650000
@@ -10457,6 +10453,10 @@
         },
         {
           "date": "2026-12-05",
+          "value": 122690000
+        },
+        {
+          "date": "2026-12-06",
           "value": 122690000
         }
       ]
@@ -10474,13 +10474,9 @@
         "display": "+0.0pt",
         "direction": "flat",
         "prev_value": 2.4,
-        "prev_date": "2026-12-04"
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 2.6
-        },
         {
           "date": "2026-10-08",
           "value": 2.6
@@ -10715,6 +10711,10 @@
         },
         {
           "date": "2026-12-05",
+          "value": 2.4
+        },
+        {
+          "date": "2026-12-06",
           "value": 2.4
         }
       ]
@@ -10732,13 +10732,9 @@
         "display": "+0.0pt",
         "direction": "flat",
         "prev_value": 2.3,
-        "prev_date": "2026-12-04"
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 1.9
-        },
         {
           "date": "2026-10-08",
           "value": 1.9
@@ -10973,6 +10969,10 @@
         },
         {
           "date": "2026-12-05",
+          "value": 2.3
+        },
+        {
+          "date": "2026-12-06",
           "value": 2.3
         }
       ]
@@ -10990,13 +10990,9 @@
         "display": "±0倍",
         "direction": "flat",
         "prev_value": 1.19,
-        "prev_date": "2026-12-04"
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 1.18
-        },
         {
           "date": "2026-10-08",
           "value": 1.18
@@ -11231,6 +11227,10 @@
         },
         {
           "date": "2026-12-05",
+          "value": 1.19
+        },
+        {
+          "date": "2026-12-06",
           "value": 1.19
         }
       ]
@@ -11248,13 +11248,9 @@
         "display": "±0人",
         "direction": "flat",
         "prev_value": -771,
-        "prev_date": "2026-12-04"
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 1044
-        },
         {
           "date": "2026-10-08",
           "value": 1044
@@ -11489,6 +11485,10 @@
         },
         {
           "date": "2026-12-05",
+          "value": -771
+        },
+        {
+          "date": "2026-12-06",
           "value": -771
         }
       ]
@@ -12014,21 +12014,17 @@
       "name": "東京エリアの電力使用率",
       "category": "インフラ",
       "unit": "%",
-      "value_display": "81%",
+      "value_display": "93%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": -7.0,
-        "display": "-7.0pt",
-        "direction": "down",
-        "prev_value": 88.0,
-        "prev_date": "2026-12-04"
+        "value": 12.0,
+        "display": "+12.0pt",
+        "direction": "up",
+        "prev_value": 81.0,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 89.0
-        },
         {
           "date": "2026-10-08",
           "value": 87.0
@@ -12264,6 +12260,10 @@
         {
           "date": "2026-12-05",
           "value": 81.0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 93.0
         }
       ]
     },
@@ -12530,21 +12530,17 @@
       "name": "地震回数（過去24時間・震度1以上）",
       "category": "防災",
       "unit": "回",
-      "value_display": "2回",
+      "value_display": "1回",
       "change": {
         "type": "absolute",
         "available": true,
         "value": -1,
         "display": "-1回",
         "direction": "down",
-        "prev_value": 3,
-        "prev_date": "2026-12-04"
+        "prev_value": 2,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 6
-        },
         {
           "date": "2026-10-08",
           "value": 11
@@ -12780,6 +12776,10 @@
         {
           "date": "2026-12-05",
           "value": 2
+        },
+        {
+          "date": "2026-12-06",
+          "value": 1
         }
       ]
     },
@@ -12796,10 +12796,6 @@
         "display": ""
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 30.0
-        },
         {
           "date": "2026-10-08",
           "value": 40.0
@@ -13035,6 +13031,10 @@
         {
           "date": "2026-12-05",
           "value": 40.0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 40.0
         }
       ]
     },
@@ -13049,15 +13049,11 @@
         "available": true,
         "value": 0,
         "display": "±0分",
-        "direction": "down",
-        "prev_value": 987.6,
-        "prev_date": "2026-12-04"
+        "direction": "flat",
+        "prev_value": 987.5,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 1037.5
-        },
         {
           "date": "2026-10-08",
           "value": 1036.1
@@ -13293,6 +13289,10 @@
         {
           "date": "2026-12-05",
           "value": 987.5
+        },
+        {
+          "date": "2026-12-06",
+          "value": 987.5
         }
       ]
     },
@@ -13301,21 +13301,17 @@
       "name": "東京の日の出時刻",
       "category": "こよみ",
       "unit": "",
-      "value_display": "06:35",
+      "value_display": "06:36",
       "change": {
         "type": "absolute",
         "available": true,
         "value": 1,
         "display": "1分遅く",
         "direction": "up",
-        "prev_value": 394.2,
-        "prev_date": "2026-12-04"
+        "prev_value": 395.1,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 340.1
-        },
         {
           "date": "2026-10-08",
           "value": 340.9
@@ -13551,6 +13547,10 @@
         {
           "date": "2026-12-05",
           "value": 395.1
+        },
+        {
+          "date": "2026-12-06",
+          "value": 395.9
         }
       ]
     },
@@ -13559,21 +13559,17 @@
       "name": "月齢",
       "category": "こよみ",
       "unit": "",
-      "value_display": "月齢 25.4",
+      "value_display": "月齢 26.4",
       "change": {
         "type": "absolute",
         "available": true,
         "value": 1.0,
         "display": "+1.0",
         "direction": "up",
-        "prev_value": 24.4,
-        "prev_date": "2026-12-04"
+        "prev_value": 25.4,
+        "prev_date": "2026-12-05"
       },
       "points": [
-        {
-          "date": "2026-10-07",
-          "value": 25.4
-        },
         {
           "date": "2026-10-08",
           "value": 26.4
@@ -13809,6 +13805,10 @@
         {
           "date": "2026-12-05",
           "value": 25.4
+        },
+        {
+          "date": "2026-12-06",
+          "value": 26.4
         }
       ]
     }
