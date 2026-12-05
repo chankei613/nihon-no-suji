@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-05T04:24:50+09:00",
+  "generated_at": "2026-12-05T11:02:10+09:00",
   "series": [
     {
       "slug": "max-temp",
       "name": "全国最高気温",
       "category": "自然",
       "unit": "℃",
-      "value_display": "25.6℃",
+      "value_display": "27.7℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -2.6,
-        "display": "-2.6℃",
+        "value": -0.5,
+        "display": "-0.5℃",
         "direction": "down",
         "prev_value": 28.2,
         "prev_date": "2026-12-04"
@@ -255,7 +255,7 @@
         },
         {
           "date": "2026-12-05",
-          "value": 25.6
+          "value": 27.7
         }
       ]
     },
@@ -522,12 +522,12 @@
       "name": "東京の最高気温",
       "category": "自然",
       "unit": "℃",
-      "value_display": "10.5℃",
+      "value_display": "14.2℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -7.4,
-        "display": "-7.4℃",
+        "value": -3.7,
+        "display": "-3.7℃",
         "direction": "down",
         "prev_value": 17.9,
         "prev_date": "2026-12-04"
@@ -771,7 +771,7 @@
         },
         {
           "date": "2026-12-05",
-          "value": 10.5
+          "value": 14.2
         }
       ]
     },
@@ -1554,12 +1554,12 @@
       "name": "0℃を下回った地点数",
       "category": "自然",
       "unit": "地点",
-      "value_display": "173地点",
+      "value_display": "175地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -4,
-        "display": "-4地点",
+        "value": -2,
+        "display": "-2地点",
         "direction": "down",
         "prev_value": 177,
         "prev_date": "2026-12-04"
@@ -1803,7 +1803,7 @@
         },
         {
           "date": "2026-12-05",
-          "value": 173
+          "value": 175
         }
       ]
     },
@@ -2328,13 +2328,13 @@
       "name": "東京の日照時間",
       "category": "自然",
       "unit": "",
-      "value_display": "0時間00分",
+      "value_display": "1時間00分",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0,
-        "display": "±0分",
-        "direction": "flat",
+        "value": 60,
+        "display": "+60分",
+        "direction": "up",
         "prev_value": 0,
         "prev_date": "2026-12-04"
       },
@@ -2577,7 +2577,7 @@
         },
         {
           "date": "2026-12-05",
-          "value": 0
+          "value": 60
         }
       ]
     },
@@ -2586,12 +2586,12 @@
       "name": "雨が降った地点数",
       "category": "自然",
       "unit": "地点",
-      "value_display": "22地点",
+      "value_display": "26地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 3,
-        "display": "+3地点",
+        "value": 7,
+        "display": "+7地点",
         "direction": "up",
         "prev_value": 19,
         "prev_date": "2026-12-04"
@@ -2835,7 +2835,7 @@
         },
         {
           "date": "2026-12-05",
-          "value": 22
+          "value": 26
         }
       ]
     },
@@ -3618,13 +3618,13 @@
       "name": "東京のあしたの最高気温",
       "category": "自然",
       "unit": "℃",
-      "value_display": "17℃",
+      "value_display": "15℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0.0,
-        "display": "±0℃",
-        "direction": "flat",
+        "value": -2.0,
+        "display": "-2℃",
+        "direction": "down",
         "prev_value": 17.0,
         "prev_date": "2026-12-04"
       },
@@ -3867,7 +3867,7 @@
         },
         {
           "date": "2026-12-05",
-          "value": 17.0
+          "value": 15.0
         }
       ]
     },
@@ -3876,13 +3876,13 @@
       "name": "東京のあしたの最低気温",
       "category": "自然",
       "unit": "℃",
-      "value_display": "7℃",
+      "value_display": "9℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0.0,
-        "display": "±0℃",
-        "direction": "flat",
+        "value": 2.0,
+        "display": "+2℃",
+        "direction": "up",
         "prev_value": 7.0,
         "prev_date": "2026-12-04"
       },
@@ -4125,7 +4125,7 @@
         },
         {
           "date": "2026-12-05",
-          "value": 7.0
+          "value": 9.0
         }
       ]
     },
@@ -4134,13 +4134,13 @@
       "name": "今週いちばん暑くなりそうな日の予想最高気温",
       "category": "自然",
       "unit": "℃",
-      "value_display": "19℃",
+      "value_display": "16℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0.0,
-        "display": "±0℃",
-        "direction": "flat",
+        "value": -3.0,
+        "display": "-3℃",
+        "direction": "down",
         "prev_value": 19.0,
         "prev_date": "2026-12-04"
       },
@@ -4383,7 +4383,7 @@
         },
         {
           "date": "2026-12-05",
-          "value": 19.0
+          "value": 16.0
         }
       ]
     },
@@ -4392,13 +4392,13 @@
       "name": "東京のあしたの降水確率",
       "category": "自然",
       "unit": "%",
-      "value_display": "10%",
+      "value_display": "60%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 0.0,
-        "display": "+0.0pt",
-        "direction": "flat",
+        "value": 50.0,
+        "display": "+50.0pt",
+        "direction": "up",
         "prev_value": 10.0,
         "prev_date": "2026-12-04"
       },
@@ -4641,7 +4641,7 @@
         },
         {
           "date": "2026-12-05",
-          "value": 10.0
+          "value": 60.0
         }
       ]
     },
@@ -11502,17 +11502,13 @@
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 2.0,
-        "display": "+2cm",
-        "direction": "up",
-        "prev_value": -16.0,
-        "prev_date": "2026-12-03"
+        "value": 0.0,
+        "display": "±0cm",
+        "direction": "flat",
+        "prev_value": -14.0,
+        "prev_date": "2026-12-04"
       },
       "points": [
-        {
-          "date": "2026-10-06",
-          "value": -25.0
-        },
         {
           "date": "2026-10-07",
           "value": -27.0
@@ -11748,6 +11744,10 @@
         {
           "date": "2026-12-04",
           "value": -14.0
+        },
+        {
+          "date": "2026-12-05",
+          "value": -14.0
         }
       ]
     },
@@ -11756,21 +11756,17 @@
       "name": "主要ダムの貯水率",
       "category": "自然",
       "unit": "%",
-      "value_display": "79.4%",
+      "value_display": "80.2%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": -0.1,
-        "display": "-0.1pt",
-        "direction": "down",
-        "prev_value": 79.5,
-        "prev_date": "2026-12-03"
+        "value": 0.8,
+        "display": "+0.8pt",
+        "direction": "up",
+        "prev_value": 79.4,
+        "prev_date": "2026-12-04"
       },
       "points": [
-        {
-          "date": "2026-10-06",
-          "value": 77.9
-        },
         {
           "date": "2026-10-07",
           "value": 81.5
@@ -12006,6 +12002,10 @@
         {
           "date": "2026-12-04",
           "value": 79.4
+        },
+        {
+          "date": "2026-12-05",
+          "value": 80.2
         }
       ]
     },
@@ -12014,12 +12014,12 @@
       "name": "東京エリアの電力使用率",
       "category": "インフラ",
       "unit": "%",
-      "value_display": "80%",
+      "value_display": "81%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": -8.0,
-        "display": "-8.0pt",
+        "value": -7.0,
+        "display": "-7.0pt",
         "direction": "down",
         "prev_value": 88.0,
         "prev_date": "2026-12-04"
@@ -12263,7 +12263,7 @@
         },
         {
           "date": "2026-12-05",
-          "value": 80.0
+          "value": 81.0
         }
       ]
     },
@@ -12272,21 +12272,17 @@
       "name": "東京エリアの太陽光発電シェア（ピーク）",
       "category": "インフラ",
       "unit": "%",
-      "value_display": "39%",
+      "value_display": "42%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 2.0,
-        "display": "+2.0pt",
+        "value": 3.0,
+        "display": "+3.0pt",
         "direction": "up",
-        "prev_value": 37.0,
-        "prev_date": "2026-12-01"
+        "prev_value": 39.0,
+        "prev_date": "2026-12-04"
       },
       "points": [
-        {
-          "date": "2026-10-04",
-          "value": 34.0
-        },
         {
           "date": "2026-10-05",
           "value": 17.0
@@ -12522,6 +12518,10 @@
         {
           "date": "2026-12-04",
           "value": 39.0
+        },
+        {
+          "date": "2026-12-05",
+          "value": 42.0
         }
       ]
     },
@@ -12530,12 +12530,12 @@
       "name": "地震回数（過去24時間・震度1以上）",
       "category": "防災",
       "unit": "回",
-      "value_display": "5回",
+      "value_display": "4回",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 2,
-        "display": "+2回",
+        "value": 1,
+        "display": "+1回",
         "direction": "up",
         "prev_value": 3,
         "prev_date": "2026-12-04"
@@ -12779,7 +12779,7 @@
         },
         {
           "date": "2026-12-05",
-          "value": 5
+          "value": 4
         }
       ]
     },
