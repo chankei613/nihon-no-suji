@@ -1,7 +1,64 @@
 {
-  "generated_at": "2026-12-06T04:29:29+09:00",
+  "generated_at": "2026-12-06T10:10:22+09:00",
   "date": "2026-12-06",
   "changes": [
+    {
+      "slug": "heavy-rain-warned-municipalities",
+      "name": "大雨警報が出ている市町村数",
+      "category": "防災",
+      "value_display": "30市町村",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 30,
+        "display": "+30市町村",
+        "direction": "up",
+        "prev_value": 0,
+        "prev_date": "2026-12-05"
+      },
+      "caption": "30市町村に大雨警報",
+      "score": 30.0,
+      "z": 30.0,
+      "label": "かなり珍しい変化"
+    },
+    {
+      "slug": "warned-municipalities",
+      "name": "気象警報が出ている市町村数",
+      "category": "防災",
+      "value_display": "30市町村",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 30,
+        "display": "+30市町村",
+        "direction": "up",
+        "prev_value": 0,
+        "prev_date": "2026-12-05"
+      },
+      "caption": "30市町村に気象警報",
+      "score": 14.0,
+      "z": 14.0,
+      "label": "かなり珍しい変化"
+    },
+    {
+      "slug": "max-precip-3h",
+      "name": "全国最大3時間降水量",
+      "category": "自然",
+      "value_display": "107.5mm",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 92.5,
+        "display": "+92.5mm",
+        "direction": "up",
+        "prev_value": 15.0,
+        "prev_date": "2026-12-05"
+      },
+      "caption": "英彦山｜この3時間でいちばん激しく降った",
+      "score": 8.67,
+      "z": 8.67,
+      "label": "かなり珍しい変化"
+    },
     {
       "slug": "usd-jpy",
       "name": "ドル円レート",
@@ -22,20 +79,20 @@
       "label": "かなり珍しい変化"
     },
     {
-      "slug": "min-humidity",
-      "name": "全国の最小湿度",
-      "category": "自然",
-      "value_display": "52%",
+      "slug": "sediment-warning-municipalities",
+      "name": "土砂災害警戒情報が出ている市町村数",
+      "category": "防災",
+      "value_display": "8市町村",
       "change": {
-        "type": "percentage_point",
+        "type": "absolute",
         "available": true,
-        "value": 39.0,
-        "display": "+39.0pt",
+        "value": 8,
+        "display": "+8市町村",
         "direction": "up",
-        "prev_value": 13.0,
+        "prev_value": 0,
         "prev_date": "2026-12-05"
       },
-      "caption": "礼文｜全国でいちばん空気が乾いている",
+      "caption": "8市町村に土砂災害警戒情報",
       "score": 8.0,
       "z": 8.0,
       "label": "かなり珍しい変化"
@@ -60,6 +117,44 @@
       "label": "かなり珍しい変化"
     },
     {
+      "slug": "min-humidity",
+      "name": "全国の最小湿度",
+      "category": "自然",
+      "value_display": "45%",
+      "change": {
+        "type": "percentage_point",
+        "available": true,
+        "value": 32.0,
+        "display": "+32.0pt",
+        "direction": "up",
+        "prev_value": 13.0,
+        "prev_date": "2026-12-05"
+      },
+      "caption": "礼文｜全国でいちばん空気が乾いている",
+      "score": 6.25,
+      "z": 6.25,
+      "label": "かなり珍しい変化"
+    },
+    {
+      "slug": "max-precip-24h",
+      "name": "全国最大24時間降水量",
+      "category": "自然",
+      "value_display": "162.5mm",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 144.0,
+        "display": "+144mm",
+        "direction": "up",
+        "prev_value": 18.5,
+        "prev_date": "2026-12-05"
+      },
+      "caption": "英彦山｜この24時間でいちばん降った",
+      "score": 6.24,
+      "z": 6.24,
+      "label": "かなり珍しい変化"
+    },
+    {
       "slug": "tropical-night-points",
       "name": "熱帯夜（25℃を下回らなかった）地点数",
       "category": "自然",
@@ -76,6 +171,25 @@
       "caption": "きょう一度も25℃を下回らなかった地点（熱帯夜）",
       "score": 6.0,
       "z": 6.0,
+      "label": "かなり珍しい変化"
+    },
+    {
+      "slug": "snow-points",
+      "name": "雪が積もっている地点数",
+      "category": "自然",
+      "value_display": "106地点",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 74,
+        "display": "+74地点",
+        "direction": "up",
+        "prev_value": 32,
+        "prev_date": "2026-11-30"
+      },
+      "caption": "雪が積もっている地点",
+      "score": 4.38,
+      "z": 4.38,
       "label": "かなり珍しい変化"
     },
     {
@@ -98,77 +212,58 @@
       "label": "かなり珍しい変化"
     },
     {
-      "slug": "max-precip-3h",
-      "name": "全国最大3時間降水量",
+      "slug": "rain-points",
+      "name": "雨が降った地点数",
       "category": "自然",
-      "value_display": "64.5mm",
+      "value_display": "450地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 49.5,
-        "display": "+49.5mm",
+        "value": 419,
+        "display": "+419地点",
         "direction": "up",
-        "prev_value": 15.0,
+        "prev_value": 31,
         "prev_date": "2026-12-05"
       },
-      "caption": "萩｜この3時間でいちばん激しく降った",
-      "score": 3.89,
-      "z": 3.89,
+      "caption": "きょう雨が降った地点",
+      "score": 3.72,
+      "z": 3.72,
       "label": "かなり珍しい変化"
+    },
+    {
+      "slug": "solar-share-tokyo",
+      "name": "東京エリアの太陽光発電シェア（ピーク）",
+      "category": "インフラ",
+      "value_display": "11%",
+      "change": {
+        "type": "percentage_point",
+        "available": true,
+        "value": -34.0,
+        "display": "-34.0pt",
+        "direction": "down",
+        "prev_value": 45.0,
+        "prev_date": "2026-12-05"
+      },
+      "caption": "きょうのピークで電力の11%を太陽光がまかなった",
+      "score": 1.91,
+      "z": 1.91,
+      "label": "いつもより大きな変化"
     },
     {
       "slug": "max-temp",
       "name": "全国最高気温",
       "category": "自然",
-      "value_display": "26.2℃",
+      "value_display": "27.1℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -2.8,
-        "display": "-2.8℃",
+        "value": -1.9,
+        "display": "-1.9℃",
         "direction": "down",
         "prev_value": 29.0,
         "prev_date": "2026-12-05"
       },
-      "caption": "石垣島｜きょう日本でいちばん暑い",
-      "score": 3.0,
-      "z": 3.0,
-      "label": "かなり珍しい変化"
-    },
-    {
-      "slug": "max-precip-24h",
-      "name": "全国最大24時間降水量",
-      "category": "自然",
-      "value_display": "87.5mm",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 69.0,
-        "display": "+69mm",
-        "direction": "up",
-        "prev_value": 18.5,
-        "prev_date": "2026-12-05"
-      },
-      "caption": "厳原｜この24時間でいちばん降った",
-      "score": 2.29,
-      "z": 2.29,
-      "label": "いつもより大きな変化"
-    },
-    {
-      "slug": "dam-storage",
-      "name": "主要ダムの貯水率",
-      "category": "自然",
-      "value_display": "80.2%",
-      "change": {
-        "type": "percentage_point",
-        "available": true,
-        "value": 0.8,
-        "display": "+0.8pt",
-        "direction": "up",
-        "prev_value": 79.4,
-        "prev_date": "2026-12-04"
-      },
-      "caption": "主要17ダムの平均貯水率（おおむね平年並み）",
+      "caption": "仲筋｜きょう日本でいちばん暑い",
       "score": 1.5,
       "z": 1.5,
       "label": "いつもより大きな変化"
@@ -177,38 +272,38 @@
       "slug": "tokyo-max-temp",
       "name": "東京の最高気温",
       "category": "自然",
-      "value_display": "12.1℃",
+      "value_display": "13.1℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -5.6,
-        "display": "-5.6℃",
+        "value": -4.6,
+        "display": "-4.6℃",
         "direction": "down",
         "prev_value": 17.7,
         "prev_date": "2026-12-05"
       },
       "caption": "きょうの東京の最高気温",
-      "score": 1.45,
-      "z": 1.45,
+      "score": 1.0,
+      "z": 1.0,
       "label": "通常の範囲"
     },
     {
-      "slug": "rain-points",
-      "name": "雨が降った地点数",
+      "slug": "tokyo-forecast-min",
+      "name": "東京のあしたの最低気温",
       "category": "自然",
-      "value_display": "237地点",
+      "value_display": "12℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 206,
-        "display": "+206地点",
+        "value": 2.0,
+        "display": "+2℃",
         "direction": "up",
-        "prev_value": 31,
+        "prev_value": 10.0,
         "prev_date": "2026-12-05"
       },
-      "caption": "きょう雨が降った地点",
-      "score": 1.21,
-      "z": 1.21,
+      "caption": "あすの東京の最低気温の予想",
+      "score": 1.0,
+      "z": 1.0,
       "label": "通常の範囲"
     },
     {
@@ -348,38 +443,19 @@
       "slug": "tokyo-forecast-max",
       "name": "東京のあしたの最高気温",
       "category": "自然",
-      "value_display": "17℃",
+      "value_display": "14℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0.0,
-        "display": "±0℃",
-        "direction": "flat",
+        "value": -3.0,
+        "display": "-3℃",
+        "direction": "down",
         "prev_value": 17.0,
         "prev_date": "2026-12-05"
       },
       "caption": "あすは涼しい予想",
       "score": 0.0,
-      "z": -1.5,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "tokyo-forecast-min",
-      "name": "東京のあしたの最低気温",
-      "category": "自然",
-      "value_display": "10℃",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 0.0,
-        "display": "±0℃",
-        "direction": "flat",
-        "prev_value": 10.0,
-        "prev_date": "2026-12-05"
-      },
-      "caption": "あすの東京の最低気温の予想",
-      "score": 0.0,
-      "z": -1.0,
+      "z": 0.0,
       "label": "通常の範囲"
     },
     {
@@ -459,60 +535,41 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "snow-points",
-      "name": "雪が積もっている地点数",
-      "category": "自然",
-      "value_display": "32地点",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -7,
-        "display": "-7地点",
-        "direction": "down",
-        "prev_value": 39,
-        "prev_date": "2026-11-29"
-      },
-      "caption": "雪が積もっている地点",
-      "score": 0.0,
-      "z": -0.83,
-      "label": "通常の範囲"
-    },
-    {
       "slug": "max-snow",
       "name": "全国最深積雪",
       "category": "自然",
-      "value_display": "45cm",
+      "value_display": "52cm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 6.0,
-        "display": "+6cm",
+        "value": 7.0,
+        "display": "+7cm",
         "direction": "up",
-        "prev_value": 39.0,
-        "prev_date": "2026-11-29"
+        "prev_value": 45.0,
+        "prev_date": "2026-11-30"
       },
-      "caption": "酸ケ湯｜全国でいちばん雪が深い",
+      "caption": "朱鞠内｜全国でいちばん雪が深い",
       "score": 0.0,
-      "z": -1.0,
+      "z": -0.88,
       "label": "通常の範囲"
     },
     {
       "slug": "fuji-temp",
       "name": "富士山頂の気温",
       "category": "自然",
-      "value_display": "-2.3℃",
+      "value_display": "-1.6℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 2.0,
-        "display": "+2℃",
+        "value": 2.7,
+        "display": "+2.7℃",
         "direction": "up",
         "prev_value": -4.3,
         "prev_date": "2026-12-05"
       },
       "caption": "氷点下。街とはまるで別世界",
       "score": 0.0,
-      "z": -0.57,
+      "z": -0.07,
       "label": "通常の範囲"
     },
     {
@@ -573,44 +630,6 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "warned-municipalities",
-      "name": "気象警報が出ている市町村数",
-      "category": "防災",
-      "value_display": "0市町村",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 0,
-        "display": "±0市町村",
-        "direction": "flat",
-        "prev_value": 0,
-        "prev_date": "2026-12-05"
-      },
-      "caption": "いま気象警報は出ていない",
-      "score": 0.0,
-      "z": -1.0,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "heavy-rain-warned-municipalities",
-      "name": "大雨警報が出ている市町村数",
-      "category": "防災",
-      "value_display": "0市町村",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 0,
-        "display": "±0市町村",
-        "direction": "flat",
-        "prev_value": 0,
-        "prev_date": "2026-12-05"
-      },
-      "caption": "いま大雨警報は出ていない",
-      "score": 0.0,
-      "z": 0.0,
-      "label": "通常の範囲"
-    },
-    {
       "slug": "flood-warned-municipalities",
       "name": "洪水警報が出ている市町村数",
       "category": "防災",
@@ -625,25 +644,6 @@
         "prev_date": "2026-12-05"
       },
       "caption": "いま洪水警報は出ていない",
-      "score": 0.0,
-      "z": 0.0,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "sediment-warning-municipalities",
-      "name": "土砂災害警戒情報が出ている市町村数",
-      "category": "防災",
-      "value_display": "0市町村",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 0,
-        "display": "±0市町村",
-        "direction": "flat",
-        "prev_value": 0,
-        "prev_date": "2026-12-05"
-      },
-      "caption": "いま土砂災害警戒情報は出ていない",
       "score": 0.0,
       "z": 0.0,
       "label": "通常の範囲"
@@ -804,57 +804,57 @@
       "slug": "biwako-level",
       "name": "琵琶湖の水位",
       "category": "自然",
-      "value_display": "-14cm",
+      "value_display": "-15cm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0.0,
-        "display": "±0cm",
-        "direction": "flat",
+        "value": -1.0,
+        "display": "-1cm",
+        "direction": "down",
         "prev_value": -14.0,
-        "prev_date": "2026-12-04"
+        "prev_date": "2026-12-05"
       },
-      "caption": "基準水位(B.S.L.)より14cm低い",
+      "caption": "基準水位(B.S.L.)より15cm低い",
       "score": 0.0,
-      "z": -1.0,
+      "z": 0.0,
       "label": "通常の範囲"
     },
     {
-      "slug": "solar-share-tokyo",
-      "name": "東京エリアの太陽光発電シェア（ピーク）",
-      "category": "インフラ",
-      "value_display": "45%",
+      "slug": "dam-storage",
+      "name": "主要ダムの貯水率",
+      "category": "自然",
+      "value_display": "80.3%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 6.0,
-        "display": "+6.0pt",
+        "value": 0.1,
+        "display": "+0.1pt",
         "direction": "up",
-        "prev_value": 39.0,
-        "prev_date": "2026-12-04"
+        "prev_value": 80.2,
+        "prev_date": "2026-12-05"
       },
-      "caption": "きょうのピークで電力の45%を太陽光がまかなった",
+      "caption": "主要17ダムの平均貯水率（おおむね平年並み）",
       "score": 0.0,
-      "z": -0.64,
+      "z": -2.0,
       "label": "通常の範囲"
     },
     {
       "slug": "quakes-24h",
       "name": "地震回数（過去24時間・震度1以上）",
       "category": "防災",
-      "value_display": "1回",
+      "value_display": "5回",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -1,
-        "display": "-1回",
-        "direction": "down",
+        "value": 3,
+        "display": "+3回",
+        "direction": "up",
         "prev_value": 2,
         "prev_date": "2026-12-05"
       },
-      "caption": "最大は青森県東方沖の震度1",
+      "caption": "最大は奄美大島北東沖の震度2",
       "score": 0.0,
-      "z": -1.0,
+      "z": 0.0,
       "label": "通常の範囲"
     },
     {

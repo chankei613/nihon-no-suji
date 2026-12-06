@@ -8,14 +8,14 @@
     "name": "国土交通省 近畿・関東地方整備局",
     "url": "https://www.kkr.mlit.go.jp/river/json/dam.json"
   },
-  "updated_at": "2026-12-06T04:29:29+09:00",
+  "updated_at": "2026-12-06T10:10:22+09:00",
   "summary": {
-    "count": 96,
+    "count": 97,
     "first_date": "2026-09-01",
-    "last_date": "2026-12-05",
-    "min_30d": 69.3,
-    "max_30d": 80.2,
-    "avg_30d": 73.75
+    "last_date": "2026-12-06",
+    "min_30d": 69.6,
+    "max_30d": 80.3,
+    "avg_30d": 74.12
   },
   "history": [
     {
@@ -401,18 +401,22 @@
     {
       "date": "2026-12-05",
       "value": 80.2
+    },
+    {
+      "date": "2026-12-06",
+      "value": 80.3
     }
   ],
   "latest_detail": {
     "dam_count": 17,
     "region_means": {
-      "近畿": 83.1,
+      "近畿": 83.2,
       "関東": 73.2
     },
     "dams": [
       {
         "name": "猿谷ダム",
-        "rate": 24.6,
+        "rate": 24.3,
         "region": "近畿"
       },
       {
@@ -432,17 +436,17 @@
       },
       {
         "name": "大滝ダム",
-        "rate": 71.2,
+        "rate": 71.8,
         "region": "近畿"
       },
       {
         "name": "九頭竜ダム",
-        "rate": 79.0,
+        "rate": 80.5,
         "region": "近畿"
       },
       {
-        "name": "一庫ダム",
-        "rate": 81.8,
+        "name": "天ヶ瀬ダム",
+        "rate": 81.7,
         "region": "近畿"
       },
       {
@@ -451,18 +455,13 @@
         "region": "関東"
       },
       {
-        "name": "天ヶ瀬ダム",
-        "rate": 82.6,
+        "name": "一庫ダム",
+        "rate": 82.2,
         "region": "近畿"
       },
       {
         "name": "高山ダム",
-        "rate": 90.1,
-        "region": "近畿"
-      },
-      {
-        "name": "比奈知ダム",
-        "rate": 90.9,
+        "rate": 89.6,
         "region": "近畿"
       },
       {
@@ -471,28 +470,33 @@
         "region": "関東"
       },
       {
+        "name": "比奈知ダム",
+        "rate": 91.2,
+        "region": "近畿"
+      },
+      {
         "name": "真名川ダム",
-        "rate": 91.6,
+        "rate": 93.4,
         "region": "近畿"
       },
       {
         "name": "青蓮寺ダム",
-        "rate": 94.3,
+        "rate": 94.4,
         "region": "近畿"
       },
       {
         "name": "日吉ダム",
-        "rate": 96.8,
-        "region": "近畿"
-      },
-      {
-        "name": "布目ダム",
-        "rate": 97.2,
+        "rate": 96.5,
         "region": "近畿"
       },
       {
         "name": "室生ダム",
-        "rate": 97.4,
+        "rate": 96.6,
+        "region": "近畿"
+      },
+      {
+        "name": "布目ダム",
+        "rate": 96.7,
         "region": "近畿"
       }
     ],
