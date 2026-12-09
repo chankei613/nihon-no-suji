@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T05:48:02+09:00",
+  "generated_at": "2026-12-09T15:04:25+09:00",
   "date": "2026-12-09",
   "changes": [
     {
@@ -38,44 +38,6 @@
       "caption": "きょう一度も25℃を下回らなかった地点（熱帯夜）",
       "score": 7.0,
       "z": 7.0,
-      "label": "かなり珍しい変化"
-    },
-    {
-      "slug": "max-temp",
-      "name": "全国最高気温",
-      "category": "自然",
-      "value_display": "26.4℃",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -2.6,
-        "display": "-2.6℃",
-        "direction": "down",
-        "prev_value": 29.0,
-        "prev_date": "2026-12-08"
-      },
-      "caption": "石垣島｜きょう日本でいちばん暑い",
-      "score": 3.0,
-      "z": 3.0,
-      "label": "かなり珍しい変化"
-    },
-    {
-      "slug": "biwako-level",
-      "name": "琵琶湖の水位",
-      "category": "自然",
-      "value_display": "-4cm",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 4.0,
-        "display": "+4cm",
-        "direction": "up",
-        "prev_value": -8.0,
-        "prev_date": "2026-12-07"
-      },
-      "caption": "基準水位(B.S.L.)より4cm低い",
-      "score": 3.0,
-      "z": 3.0,
       "label": "かなり珍しい変化"
     },
     {
@@ -136,20 +98,20 @@
       "label": "いつもより大きな変化"
     },
     {
-      "slug": "min-humidity",
-      "name": "全国の最小湿度",
-      "category": "自然",
-      "value_display": "60%",
+      "slug": "gas-regular",
+      "name": "レギュラーガソリンの全国平均価格",
+      "category": "経済",
+      "value_display": "171.8円/L",
       "change": {
-        "type": "percentage_point",
+        "type": "absolute",
         "available": true,
-        "value": 16.0,
-        "display": "+16.0pt",
+        "value": 1.8,
+        "display": "+1.8円/L",
         "direction": "up",
-        "prev_value": 44.0,
+        "prev_value": 170.0,
         "prev_date": "2026-12-08"
       },
-      "caption": "大間｜全国でいちばん空気が乾いている",
+      "caption": "レギュラーガソリン全国平均（12月7日調査）",
       "score": 1.8,
       "z": 1.8,
       "label": "いつもより大きな変化"
@@ -158,19 +120,19 @@
       "slug": "solar-share-tokyo",
       "name": "東京エリアの太陽光発電シェア（ピーク）",
       "category": "インフラ",
-      "value_display": "37%",
+      "value_display": "3%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 33.0,
-        "display": "+33.0pt",
-        "direction": "up",
-        "prev_value": 4.0,
-        "prev_date": "2026-12-07"
+        "value": -34.0,
+        "display": "-34.0pt",
+        "direction": "down",
+        "prev_value": 37.0,
+        "prev_date": "2026-12-08"
       },
-      "caption": "きょうのピークで電力の37%を太陽光がまかなった",
-      "score": 1.58,
-      "z": 1.58,
+      "caption": "きょうのピークで電力の3%を太陽光がまかなった",
+      "score": 1.67,
+      "z": 1.67,
       "label": "いつもより大きな変化"
     },
     {
@@ -193,20 +155,58 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "dam-storage",
-      "name": "主要ダムの貯水率",
+      "slug": "usd-jpy",
+      "name": "ドル円レート",
+      "category": "経済",
+      "value_display": "160.66円",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -0.28,
+        "display": "-0.28円",
+        "direction": "down",
+        "prev_value": 160.94,
+        "prev_date": "2026-12-04"
+      },
+      "caption": "1ドル＝160.66円（12月7日）",
+      "score": 1.09,
+      "z": 1.09,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "biwako-level",
+      "name": "琵琶湖の水位",
       "category": "自然",
-      "value_display": "81.7%",
+      "value_display": "-2cm",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 2.0,
+        "display": "+2cm",
+        "direction": "up",
+        "prev_value": -4.0,
+        "prev_date": "2026-12-08"
+      },
+      "caption": "基準水位(B.S.L.)より2cm低い",
+      "score": 1.0,
+      "z": 1.0,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "elec-usage-tokyo",
+      "name": "東京エリアの電力使用率",
+      "category": "インフラ",
+      "value_display": "81%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 0.7,
-        "display": "+0.7pt",
-        "direction": "up",
-        "prev_value": 81.0,
-        "prev_date": "2026-12-07"
+        "value": -6.0,
+        "display": "-6.0pt",
+        "direction": "down",
+        "prev_value": 87.0,
+        "prev_date": "2026-12-08"
       },
-      "caption": "主要17ダムの平均貯水率（おおむね平年並み）",
+      "caption": "ピークは16:00〜17:00の見込み",
       "score": 1.0,
       "z": 1.0,
       "label": "通常の範囲"
@@ -228,6 +228,25 @@
       "caption": "彦根｜全国でいちばん気圧が低い",
       "score": 0.52,
       "z": 0.52,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "max-temp",
+      "name": "全国最高気温",
+      "category": "自然",
+      "value_display": "28.8℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -0.2,
+        "display": "-0.2℃",
+        "direction": "down",
+        "prev_value": 29.0,
+        "prev_date": "2026-12-08"
+      },
+      "caption": "仲筋｜きょう日本でいちばん暑い",
+      "score": 0.0,
+      "z": -1.0,
       "label": "通常の範囲"
     },
     {
@@ -272,19 +291,19 @@
       "slug": "cold-points-0",
       "name": "0℃を下回った地点数",
       "category": "自然",
-      "value_display": "155地点",
+      "value_display": "163地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 5,
-        "display": "+5地点",
+        "value": 13,
+        "display": "+13地点",
         "direction": "up",
         "prev_value": 150,
         "prev_date": "2026-12-08"
       },
       "caption": "きょう0℃を下回った地点",
       "score": 0.0,
-      "z": -1.11,
+      "z": -1.0,
       "label": "通常の範囲"
     },
     {
@@ -329,19 +348,19 @@
       "slug": "rain-points",
       "name": "雨が降った地点数",
       "category": "自然",
-      "value_display": "80地点",
+      "value_display": "141地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -94,
-        "display": "-94地点",
+        "value": -33,
+        "display": "-33地点",
         "direction": "down",
         "prev_value": 174,
         "prev_date": "2026-12-08"
       },
       "caption": "きょう雨が降った地点",
       "score": 0.0,
-      "z": -0.2,
+      "z": -0.86,
       "label": "通常の範囲"
     },
     {
@@ -367,19 +386,19 @@
       "slug": "max-precip-3h",
       "name": "全国最大3時間降水量",
       "category": "自然",
-      "value_display": "15mm",
+      "value_display": "18.5mm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -11.5,
-        "display": "-11.5mm",
+        "value": -8.0,
+        "display": "-8mm",
         "direction": "down",
         "prev_value": 26.5,
         "prev_date": "2026-12-08"
       },
-      "caption": "青ヶ島｜この3時間でいちばん激しく降った",
+      "caption": "鹿野｜この3時間でいちばん激しく降った",
       "score": 0.0,
-      "z": -0.33,
+      "z": -0.72,
       "label": "通常の範囲"
     },
     {
@@ -434,7 +453,7 @@
         "prev_value": 14.0,
         "prev_date": "2026-12-08"
       },
-      "caption": "12月12日ごろがいちばん暑くなりそう",
+      "caption": "12月11日ごろがいちばん暑くなりそう",
       "score": 0.0,
       "z": -1.0,
       "label": "通常の範囲"
@@ -456,6 +475,25 @@
       "caption": "あすは雨の可能性が高い",
       "score": 0.0,
       "z": -1.0,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "min-humidity",
+      "name": "全国の最小湿度",
+      "category": "自然",
+      "value_display": "40%",
+      "change": {
+        "type": "percentage_point",
+        "available": true,
+        "value": -4.0,
+        "display": "-4.0pt",
+        "direction": "down",
+        "prev_value": 44.0,
+        "prev_date": "2026-12-08"
+      },
+      "caption": "本別｜全国でいちばん空気が乾いている",
+      "score": 0.0,
+      "z": -0.5,
       "label": "通常の範囲"
     },
     {
@@ -500,57 +538,19 @@
       "slug": "fuji-temp",
       "name": "富士山頂の気温",
       "category": "自然",
-      "value_display": "-3.3℃",
+      "value_display": "-3.6℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -0.5,
-        "display": "-0.5℃",
+        "value": -0.8,
+        "display": "-0.8℃",
         "direction": "down",
         "prev_value": -2.8,
         "prev_date": "2026-12-08"
       },
       "caption": "氷点下。街とはまるで別世界",
       "score": 0.0,
-      "z": -1.25,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "gas-regular",
-      "name": "レギュラーガソリンの全国平均価格",
-      "category": "経済",
-      "value_display": "170円/L",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 0.0,
-        "display": "±0円/L",
-        "direction": "flat",
-        "prev_value": 170.0,
-        "prev_date": "2026-12-08"
-      },
-      "caption": "レギュラーガソリン全国平均（11月30日調査）",
-      "score": 0.0,
-      "z": 0.0,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "usd-jpy",
-      "name": "ドル円レート",
-      "category": "経済",
-      "value_display": "160.94円",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 0.1,
-        "display": "+0.1円",
-        "direction": "up",
-        "prev_value": 160.84,
-        "prev_date": "2026-12-03"
-      },
-      "caption": "1ドル＝160.94円（12月4日）",
-      "score": 0.0,
-      "z": -0.55,
+      "z": -1.06,
       "label": "通常の範囲"
     },
     {
@@ -820,41 +820,41 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "elec-usage-tokyo",
-      "name": "東京エリアの電力使用率",
-      "category": "インフラ",
-      "value_display": "85%",
+      "slug": "dam-storage",
+      "name": "主要ダムの貯水率",
+      "category": "自然",
+      "value_display": "81.7%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": -2.0,
-        "display": "-2.0pt",
-        "direction": "down",
-        "prev_value": 87.0,
+        "value": 0.0,
+        "display": "+0.0pt",
+        "direction": "flat",
+        "prev_value": 81.7,
         "prev_date": "2026-12-08"
       },
-      "caption": "ピークは16:00〜17:00の見込み",
+      "caption": "主要17ダムの平均貯水率（おおむね平年並み）",
       "score": 0.0,
-      "z": -1.0,
+      "z": -2.5,
       "label": "通常の範囲"
     },
     {
       "slug": "quakes-24h",
       "name": "地震回数（過去24時間・震度1以上）",
       "category": "防災",
-      "value_display": "4回",
+      "value_display": "3回",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0,
-        "display": "±0回",
-        "direction": "flat",
+        "value": -1,
+        "display": "-1回",
+        "direction": "down",
         "prev_value": 4,
         "prev_date": "2026-12-08"
       },
       "caption": "最大は岩手県沖の震度1",
       "score": 0.0,
-      "z": -1.5,
+      "z": -1.0,
       "label": "通常の範囲"
     },
     {

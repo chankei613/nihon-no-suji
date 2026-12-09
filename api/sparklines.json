@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-09T05:48:02+09:00",
+  "generated_at": "2026-12-09T15:04:25+09:00",
   "series": [
     {
       "slug": "max-temp",
       "name": "全国最高気温",
       "category": "自然",
       "unit": "℃",
-      "value_display": "26.4℃",
+      "value_display": "28.8℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -2.6,
-        "display": "-2.6℃",
+        "value": -0.2,
+        "display": "-0.2℃",
         "direction": "down",
         "prev_value": 29.0,
         "prev_date": "2026-12-08"
@@ -255,7 +255,7 @@
         },
         {
           "date": "2026-12-09",
-          "value": 26.4
+          "value": 28.8
         }
       ]
     },
@@ -1554,12 +1554,12 @@
       "name": "0℃を下回った地点数",
       "category": "自然",
       "unit": "地点",
-      "value_display": "155地点",
+      "value_display": "163地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 5,
-        "display": "+5地点",
+        "value": 13,
+        "display": "+13地点",
         "direction": "up",
         "prev_value": 150,
         "prev_date": "2026-12-08"
@@ -1803,7 +1803,7 @@
         },
         {
           "date": "2026-12-09",
-          "value": 155
+          "value": 163
         }
       ]
     },
@@ -2586,12 +2586,12 @@
       "name": "雨が降った地点数",
       "category": "自然",
       "unit": "地点",
-      "value_display": "80地点",
+      "value_display": "141地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -94,
-        "display": "-94地点",
+        "value": -33,
+        "display": "-33地点",
         "direction": "down",
         "prev_value": 174,
         "prev_date": "2026-12-08"
@@ -2835,7 +2835,7 @@
         },
         {
           "date": "2026-12-09",
-          "value": 80
+          "value": 141
         }
       ]
     },
@@ -3102,12 +3102,12 @@
       "name": "全国最大3時間降水量",
       "category": "自然",
       "unit": "mm",
-      "value_display": "15mm",
+      "value_display": "18.5mm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -11.5,
-        "display": "-11.5mm",
+        "value": -8.0,
+        "display": "-8mm",
         "direction": "down",
         "prev_value": 26.5,
         "prev_date": "2026-12-08"
@@ -3351,7 +3351,7 @@
         },
         {
           "date": "2026-12-09",
-          "value": 15.0
+          "value": 18.5
         }
       ]
     },
@@ -5166,13 +5166,13 @@
       "name": "全国の最小湿度",
       "category": "自然",
       "unit": "%",
-      "value_display": "60%",
+      "value_display": "40%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 16.0,
-        "display": "+16.0pt",
-        "direction": "up",
+        "value": -4.0,
+        "display": "-4.0pt",
+        "direction": "down",
         "prev_value": 44.0,
         "prev_date": "2026-12-08"
       },
@@ -5415,7 +5415,7 @@
         },
         {
           "date": "2026-12-09",
-          "value": 60.0
+          "value": 40.0
         }
       ]
     },
@@ -5588,12 +5588,12 @@
       "name": "富士山頂の気温",
       "category": "自然",
       "unit": "℃",
-      "value_display": "-3.3℃",
+      "value_display": "-3.6℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -0.5,
-        "display": "-0.5℃",
+        "value": -0.8,
+        "display": "-0.8℃",
         "direction": "down",
         "prev_value": -2.8,
         "prev_date": "2026-12-08"
@@ -5837,7 +5837,7 @@
         },
         {
           "date": "2026-12-09",
-          "value": -3.3
+          "value": -3.6
         }
       ]
     },
@@ -6104,13 +6104,13 @@
       "name": "レギュラーガソリンの全国平均価格",
       "category": "経済",
       "unit": "円/L",
-      "value_display": "170円/L",
+      "value_display": "171.8円/L",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0.0,
-        "display": "±0円/L",
-        "direction": "flat",
+        "value": 1.8,
+        "display": "+1.8円/L",
+        "direction": "up",
         "prev_value": 170.0,
         "prev_date": "2026-12-08"
       },
@@ -6353,7 +6353,7 @@
         },
         {
           "date": "2026-12-09",
-          "value": 170.0
+          "value": 171.8
         }
       ]
     },
@@ -6362,21 +6362,17 @@
       "name": "ドル円レート",
       "category": "経済",
       "unit": "円",
-      "value_display": "160.94円",
+      "value_display": "160.66円",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0.1,
-        "display": "+0.1円",
-        "direction": "up",
-        "prev_value": 160.84,
-        "prev_date": "2026-12-03"
+        "value": -0.28,
+        "display": "-0.28円",
+        "direction": "down",
+        "prev_value": 160.94,
+        "prev_date": "2026-12-04"
       },
       "points": [
-        {
-          "date": "2026-09-04",
-          "value": 156.3
-        },
         {
           "date": "2026-09-07",
           "value": 155.56
@@ -6612,6 +6608,10 @@
         {
           "date": "2026-12-04",
           "value": 160.94
+        },
+        {
+          "date": "2026-12-07",
+          "value": 160.66
         }
       ]
     },
@@ -11522,21 +11522,17 @@
       "name": "琵琶湖の水位",
       "category": "自然",
       "unit": "cm",
-      "value_display": "-4cm",
+      "value_display": "-2cm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 4.0,
-        "display": "+4cm",
+        "value": 2.0,
+        "display": "+2cm",
         "direction": "up",
-        "prev_value": -8.0,
-        "prev_date": "2026-12-07"
+        "prev_value": -4.0,
+        "prev_date": "2026-12-08"
       },
       "points": [
-        {
-          "date": "2026-10-10",
-          "value": -29.0
-        },
         {
           "date": "2026-10-11",
           "value": -31.0
@@ -11772,6 +11768,10 @@
         {
           "date": "2026-12-08",
           "value": -4.0
+        },
+        {
+          "date": "2026-12-09",
+          "value": -2.0
         }
       ]
     },
@@ -11784,17 +11784,13 @@
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 0.7,
-        "display": "+0.7pt",
-        "direction": "up",
-        "prev_value": 81.0,
-        "prev_date": "2026-12-07"
+        "value": 0.0,
+        "display": "+0.0pt",
+        "direction": "flat",
+        "prev_value": 81.7,
+        "prev_date": "2026-12-08"
       },
       "points": [
-        {
-          "date": "2026-10-10",
-          "value": 78.8
-        },
         {
           "date": "2026-10-11",
           "value": 78.8
@@ -12030,6 +12026,10 @@
         {
           "date": "2026-12-08",
           "value": 81.7
+        },
+        {
+          "date": "2026-12-09",
+          "value": 81.7
         }
       ]
     },
@@ -12038,12 +12038,12 @@
       "name": "東京エリアの電力使用率",
       "category": "インフラ",
       "unit": "%",
-      "value_display": "85%",
+      "value_display": "81%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": -2.0,
-        "display": "-2.0pt",
+        "value": -6.0,
+        "display": "-6.0pt",
         "direction": "down",
         "prev_value": 87.0,
         "prev_date": "2026-12-08"
@@ -12287,7 +12287,7 @@
         },
         {
           "date": "2026-12-09",
-          "value": 85.0
+          "value": 81.0
         }
       ]
     },
@@ -12296,21 +12296,17 @@
       "name": "東京エリアの太陽光発電シェア（ピーク）",
       "category": "インフラ",
       "unit": "%",
-      "value_display": "37%",
+      "value_display": "3%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 33.0,
-        "display": "+33.0pt",
-        "direction": "up",
-        "prev_value": 4.0,
-        "prev_date": "2026-12-07"
+        "value": -34.0,
+        "display": "-34.0pt",
+        "direction": "down",
+        "prev_value": 37.0,
+        "prev_date": "2026-12-08"
       },
       "points": [
-        {
-          "date": "2026-10-08",
-          "value": 45.0
-        },
         {
           "date": "2026-10-09",
           "value": 44.0
@@ -12546,6 +12542,10 @@
         {
           "date": "2026-12-08",
           "value": 37.0
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.0
         }
       ]
     },
@@ -12554,13 +12554,13 @@
       "name": "地震回数（過去24時間・震度1以上）",
       "category": "防災",
       "unit": "回",
-      "value_display": "4回",
+      "value_display": "3回",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0,
-        "display": "±0回",
-        "direction": "flat",
+        "value": -1,
+        "display": "-1回",
+        "direction": "down",
         "prev_value": 4,
         "prev_date": "2026-12-08"
       },
@@ -12803,7 +12803,7 @@
         },
         {
           "date": "2026-12-09",
-          "value": 4
+          "value": 3
         }
       ]
     },
