@@ -8,15 +8,15 @@
     "name": "気象庁「最新の気象データ」",
     "url": "https://www.data.jma.go.jp/stats/data/mdrr/pre_rct/alltable/pre24h00_rct.csv"
   },
-  "updated_at": "2026-12-09T15:04:25+09:00",
+  "updated_at": "2026-12-10T06:36:30+09:00",
   "summary": {
-    "count": 99,
+    "count": 100,
     "first_date": "2026-09-02",
-    "last_date": "2026-12-09",
+    "last_date": "2026-12-10",
     "min_30d": 8.0,
     "max_30d": 312.5,
-    "avg_30d": 113.57,
-    "record_1st": 269.0,
+    "avg_30d": 114.82,
+    "record_1st": 580.0,
     "all_time_record": false
   },
   "history": [
@@ -415,13 +415,17 @@
     {
       "date": "2026-12-09",
       "value": 88.0
+    },
+    {
+      "date": "2026-12-10",
+      "value": 96.0
     }
   ],
   "latest_detail": {
-    "place": "能生",
-    "pref": "新潟県",
-    "caption": "能生｜この24時間でいちばん降った",
-    "record_1st": 269.0,
+    "place": "鹿野",
+    "pref": "鳥取県",
+    "caption": "鹿野｜この24時間でいちばん降った",
+    "record_1st": 580.0,
     "all_time_record": false
   }
 }

@@ -8,14 +8,14 @@
     "name": "P2P地震情報 API（元データ：気象庁）",
     "url": "https://api.p2pquake.net/v2/history?codes=551"
   },
-  "updated_at": "2026-12-09T15:04:25+09:00",
+  "updated_at": "2026-12-10T06:36:30+09:00",
   "summary": {
-    "count": 99,
+    "count": 100,
     "first_date": "2026-09-02",
-    "last_date": "2026-12-09",
+    "last_date": "2026-12-10",
     "min_30d": 2,
     "max_30d": 68,
-    "avg_30d": 9.33
+    "avg_30d": 9.27
   },
   "history": [
     {
@@ -413,25 +413,29 @@
     {
       "date": "2026-12-09",
       "value": 3
+    },
+    {
+      "date": "2026-12-10",
+      "value": 4
     }
   ],
   "latest_detail": {
-    "caption": "最大は岩手県沖の震度1",
+    "caption": "最大は宮古島近海の震度1",
     "window_hours": 24,
-    "max_magnitude": 4,
+    "max_magnitude": 3.4,
     "strongest": {
-      "time": "2026-12-09T05:42:00+09:00",
+      "time": "2026-12-09T23:12:00+09:00",
       "scale": 10,
-      "name": "岩手県沖",
-      "magnitude": 4,
+      "name": "宮古島近海",
+      "magnitude": 3.4,
       "depth": 40
     },
     "latest": {
-      "time": "2026-12-09T05:42:00+09:00",
+      "time": "2026-12-10T00:12:00+09:00",
       "scale": 10,
-      "name": "岩手県沖",
-      "magnitude": 4,
-      "depth": 40
+      "name": "石川県能登地方",
+      "magnitude": 2.6,
+      "depth": 10
     },
     "capped": false
   }
