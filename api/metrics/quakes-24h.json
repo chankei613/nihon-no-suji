@@ -8,14 +8,14 @@
     "name": "P2P地震情報 API（元データ：気象庁）",
     "url": "https://api.p2pquake.net/v2/history?codes=551"
   },
-  "updated_at": "2026-12-10T19:43:38+09:00",
+  "updated_at": "2026-12-11T13:40:58+09:00",
   "summary": {
-    "count": 100,
+    "count": 101,
     "first_date": "2026-09-02",
-    "last_date": "2026-12-10",
+    "last_date": "2026-12-11",
     "min_30d": 2,
     "max_30d": 68,
-    "avg_30d": 9.3
+    "avg_30d": 9.27
   },
   "history": [
     {
@@ -417,24 +417,28 @@
     {
       "date": "2026-12-10",
       "value": 5
+    },
+    {
+      "date": "2026-12-11",
+      "value": 4
     }
   ],
   "latest_detail": {
-    "caption": "最大は宮古島近海の震度1",
+    "caption": "最大は種子島近海の震度1",
     "window_hours": 24,
-    "max_magnitude": 3.4,
+    "max_magnitude": 3.1,
     "strongest": {
-      "time": "2026-12-09T23:12:00+09:00",
-      "scale": 10,
-      "name": "宮古島近海",
-      "magnitude": 3.4,
-      "depth": 40
-    },
-    "latest": {
       "time": "2026-12-10T17:17:00+09:00",
       "scale": 10,
       "name": "種子島近海",
       "magnitude": 3.1,
+      "depth": 10
+    },
+    "latest": {
+      "time": "2026-12-11T12:41:00+09:00",
+      "scale": 10,
+      "name": "熊本県天草・芦北地方",
+      "magnitude": 2.3,
       "depth": 10
     },
     "capped": false

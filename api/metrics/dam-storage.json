@@ -8,14 +8,14 @@
     "name": "国土交通省 近畿・関東地方整備局",
     "url": "https://www.kkr.mlit.go.jp/river/json/dam.json"
   },
-  "updated_at": "2026-12-10T19:43:38+09:00",
+  "updated_at": "2026-12-11T13:40:58+09:00",
   "summary": {
-    "count": 101,
+    "count": 102,
     "first_date": "2026-09-01",
-    "last_date": "2026-12-10",
-    "min_30d": 70.0,
-    "max_30d": 81.9,
-    "avg_30d": 75.68
+    "last_date": "2026-12-11",
+    "min_30d": 70.2,
+    "max_30d": 82.1,
+    "avg_30d": 76.08
   },
   "history": [
     {
@@ -421,18 +421,22 @@
     {
       "date": "2026-12-10",
       "value": 81.9
+    },
+    {
+      "date": "2026-12-11",
+      "value": 82.1
     }
   ],
   "latest_detail": {
     "dam_count": 17,
     "region_means": {
-      "近畿": 85.3,
+      "近畿": 85.6,
       "関東": 73.8
     },
     "dams": [
       {
         "name": "猿谷ダム",
-        "rate": 29.1,
+        "rate": 28.4,
         "region": "近畿"
       },
       {
@@ -457,7 +461,7 @@
       },
       {
         "name": "大滝ダム",
-        "rate": 79.0,
+        "rate": 80.3,
         "region": "近畿"
       },
       {
@@ -467,12 +471,12 @@
       },
       {
         "name": "九頭竜ダム",
-        "rate": 84.3,
+        "rate": 83.5,
         "region": "近畿"
       },
       {
         "name": "高山ダム",
-        "rate": 88.5,
+        "rate": 89.0,
         "region": "近畿"
       },
       {
@@ -487,32 +491,32 @@
       },
       {
         "name": "青蓮寺ダム",
-        "rate": 94.5,
+        "rate": 95.0,
         "region": "近畿"
       },
       {
         "name": "一庫ダム",
-        "rate": 95.1,
+        "rate": 96.3,
         "region": "近畿"
       },
       {
         "name": "室生ダム",
-        "rate": 95.8,
-        "region": "近畿"
-      },
-      {
-        "name": "比奈知ダム",
-        "rate": 95.9,
+        "rate": 96.8,
         "region": "近畿"
       },
       {
         "name": "布目ダム",
-        "rate": 96.7,
+        "rate": 96.8,
         "region": "近畿"
       },
       {
         "name": "日吉ダム",
-        "rate": 97.1,
+        "rate": 97.0,
+        "region": "近畿"
+      },
+      {
+        "name": "比奈知ダム",
+        "rate": 97.2,
         "region": "近畿"
       }
     ],
