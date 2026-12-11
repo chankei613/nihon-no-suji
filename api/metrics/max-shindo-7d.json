@@ -8,14 +8,14 @@
     "name": "P2P地震情報 API（元データ：気象庁）",
     "url": "https://api.p2pquake.net/v2/history?codes=551"
   },
-  "updated_at": "2026-12-11T13:40:58+09:00",
+  "updated_at": "2026-12-12T07:19:36+09:00",
   "summary": {
-    "count": 99,
+    "count": 100,
     "first_date": "2026-09-04",
-    "last_date": "2026-12-11",
+    "last_date": "2026-12-12",
     "min_30d": 20.0,
     "max_30d": 50.0,
-    "avg_30d": 38.0
+    "avg_30d": 37.67
   },
   "history": [
     {
@@ -413,13 +413,17 @@
     {
       "date": "2026-12-11",
       "value": 20.0
+    },
+    {
+      "date": "2026-12-12",
+      "value": 40.0
     }
   ],
   "latest_detail": {
-    "label": "2",
-    "place": "熊本県天草・芦北地方",
-    "at": "2026-12-07T23:09:00+09:00",
+    "label": "4",
+    "place": "浦河沖",
+    "at": "2026-12-11T21:58:00+09:00",
     "capped": true,
-    "caption": "熊本県天草・芦北地方（12/07）"
+    "caption": "浦河沖（12/11）"
   }
 }
