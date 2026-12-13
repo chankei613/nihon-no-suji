@@ -8,14 +8,14 @@
     "name": "P2P地震情報 API（元データ：気象庁）",
     "url": "https://api.p2pquake.net/v2/history?codes=551"
   },
-  "updated_at": "2026-12-13T13:50:57+09:00",
+  "updated_at": "2026-12-14T05:16:41+09:00",
   "summary": {
-    "count": 103,
+    "count": 104,
     "first_date": "2026-09-02",
-    "last_date": "2026-12-13",
+    "last_date": "2026-12-14",
     "min_30d": 2,
     "max_30d": 68,
-    "avg_30d": 9.27
+    "avg_30d": 9.33
   },
   "history": [
     {
@@ -429,25 +429,29 @@
     {
       "date": "2026-12-13",
       "value": 5
+    },
+    {
+      "date": "2026-12-14",
+      "value": 7
     }
   ],
   "latest_detail": {
-    "caption": "最大は北海道東方沖の震度1",
+    "caption": "最大は岩手県沖の震度3",
     "window_hours": 24,
-    "max_magnitude": 4.2,
+    "max_magnitude": 4.4,
     "strongest": {
-      "time": "2026-12-13T01:57:00+09:00",
-      "scale": 10,
-      "name": "北海道東方沖",
-      "magnitude": 4.2,
-      "depth": 40
+      "time": "2026-12-14T01:53:00+09:00",
+      "scale": 30,
+      "name": "岩手県沖",
+      "magnitude": 4.4,
+      "depth": 50
     },
     "latest": {
-      "time": "2026-12-13T08:48:00+09:00",
-      "scale": 10,
-      "name": "熊本県天草・芦北地方",
-      "magnitude": 2.9,
-      "depth": 10
+      "time": "2026-12-14T01:53:00+09:00",
+      "scale": 30,
+      "name": "",
+      "magnitude": -1,
+      "depth": -1
     },
     "capped": false
   }
