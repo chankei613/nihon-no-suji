@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:16:41+09:00",
+  "generated_at": "2026-12-14T18:07:02+09:00",
   "date": "2026-12-14",
   "metrics": [
     {
@@ -7,28 +7,30 @@
       "name": "全国最高気温",
       "category": "自然",
       "unit": "℃",
-      "value": 26.2,
-      "value_display": "26.2℃",
-      "observed_at": "2026-12-14T04:00:00+09:00",
+      "value": 28.4,
+      "value_display": "28.4℃",
+      "observed_at": "2026-12-14T17:00:00+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -2.5,
-        "display": "-2.5℃",
+        "value": -0.3,
+        "display": "-0.3℃",
         "direction": "down",
         "prev_value": 28.7,
         "prev_date": "2026-12-13"
       },
-      "caption": "石垣島｜きょう日本でいちばん暑い",
-      "highlight": true,
-      "highlight_reason": "いつもより大きな変化",
+      "caption": "北大東｜きょう日本でいちばん暑い",
+      "highlight": false,
+      "highlight_reason": null,
       "detail": {
-        "place": "石垣島",
+        "place": "北大東",
         "pref": "沖縄県",
-        "caption": "石垣島｜きょう日本でいちばん暑い",
-        "record_1st": 35.6,
+        "caption": "北大東｜きょう日本でいちばん暑い",
+        "normal_diff": 5.8,
+        "station_prev_diff": 0.4,
+        "record_1st": 35.1,
         "year_extreme": false,
         "all_time_record": false
       },
@@ -42,16 +44,16 @@
       "name": "全国最低気温",
       "category": "自然",
       "unit": "℃",
-      "value": -21.4,
-      "value_display": "-21.4℃",
-      "observed_at": "2026-12-14T04:00:00+09:00",
+      "value": -22.4,
+      "value_display": "-22.4℃",
+      "observed_at": "2026-12-14T17:00:00+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 1.7,
-        "display": "+1.7℃",
+        "value": 0.7,
+        "display": "+0.7℃",
         "direction": "up",
         "prev_value": -23.1,
         "prev_date": "2026-12-13"
@@ -63,6 +65,8 @@
         "place": "陸別",
         "pref": "北海道十勝地方",
         "caption": "陸別｜きょう日本でいちばん寒い",
+        "normal_diff": -7.7,
+        "station_prev_diff": 0.7,
         "record_1st": -33.2,
         "year_extreme": false,
         "all_time_record": false
@@ -77,16 +81,16 @@
       "name": "東京の最高気温",
       "category": "自然",
       "unit": "℃",
-      "value": 8.1,
-      "value_display": "8.1℃",
-      "observed_at": "2026-12-14T04:00:00+09:00",
+      "value": 9.1,
+      "value_display": "9.1℃",
+      "observed_at": "2026-12-14T17:00:00+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -3.0,
-        "display": "-3℃",
+        "value": -2.0,
+        "display": "-2℃",
         "direction": "down",
         "prev_value": 11.1,
         "prev_date": "2026-12-13"
@@ -98,6 +102,8 @@
         "place": "東京",
         "pref": "東京都",
         "caption": "冬の寒さ",
+        "normal_diff": -3.0,
+        "station_prev_diff": -2.0,
         "record_1st": 39.5,
         "year_extreme": false,
         "all_time_record": false
@@ -112,16 +118,16 @@
       "name": "全国最大24時間降水量",
       "category": "自然",
       "unit": "mm",
-      "value": 136.0,
-      "value_display": "136mm",
-      "observed_at": "2026-12-14T04:50:00+09:00",
+      "value": 143.5,
+      "value_display": "143.5mm",
+      "observed_at": "2026-12-14T17:40:00+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 84.5,
-        "display": "+84.5mm",
+        "value": 92.0,
+        "display": "+92mm",
         "direction": "up",
         "prev_value": 51.5,
         "prev_date": "2026-12-13"
@@ -210,16 +216,16 @@
       "name": "0℃を下回った地点数",
       "category": "自然",
       "unit": "地点",
-      "value": 195,
-      "value_display": "195地点",
-      "observed_at": "2026-12-14T05:00:00+09:00",
+      "value": 208,
+      "value_display": "208地点",
+      "observed_at": "2026-12-14T18:00:00+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 61,
-        "display": "+61地点",
+        "value": 74,
+        "display": "+74地点",
         "direction": "up",
         "prev_value": 134,
         "prev_date": "2026-12-13"
@@ -395,11 +401,22 @@
           "23232",
           "23281",
           "23326",
+          "23376",
+          "24041",
           "24051",
+          "24141",
           "24156",
           "24201",
+          "24217",
+          "31001",
+          "31111",
+          "31121",
           "31201",
+          "31386",
+          "31461",
+          "31466",
           "31482",
+          "31506",
           "31586",
           "31646",
           "31662",
@@ -409,6 +426,7 @@
           "32181",
           "32206",
           "32266",
+          "33006",
           "33026",
           "33071",
           "33136",
@@ -423,9 +441,10 @@
           "33486",
           "33671",
           "36196",
+          "48216",
           "50066"
         ],
-        "now": 195,
+        "now": 201,
         "caption": "きょう0℃を下回った地点"
       },
       "source": {
@@ -3971,7 +3990,7 @@
       "unit": "",
       "value": 0,
       "value_display": "0時間00分",
-      "observed_at": "2026-12-14T05:00:00+09:00",
+      "observed_at": "2026-12-14T18:00:00+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
@@ -3988,7 +4007,7 @@
       "highlight_reason": null,
       "detail": {
         "total_minutes": 0.0,
-        "last_observed_at": "2026-12-14T05:00:00+09:00",
+        "last_observed_at": "2026-12-14T18:00:00+09:00",
         "caption": "きょうはまだ日照なし"
       },
       "source": {
@@ -4001,16 +4020,16 @@
       "name": "雨が降った地点数",
       "category": "自然",
       "unit": "地点",
-      "value": 401,
-      "value_display": "401地点",
-      "observed_at": "2026-12-14T05:00:00+09:00",
+      "value": 422,
+      "value_display": "422地点",
+      "observed_at": "2026-12-14T18:00:00+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 341,
-        "display": "+341地点",
+        "value": 362,
+        "display": "+362地点",
         "direction": "up",
         "prev_value": 60,
         "prev_date": "2026-12-13"
@@ -4231,14 +4250,20 @@
           "53326",
           "53378",
           "54056",
+          "54097",
           "54157",
           "54166",
           "54341",
+          "54462",
+          "54586",
+          "54651",
+          "54666",
           "54711",
           "54721",
           "55022",
           "55063",
           "55102",
+          "55141",
           "55151",
           "55166",
           "55206",
@@ -4298,6 +4323,8 @@
           "63032",
           "63051",
           "63111",
+          "63116",
+          "63121",
           "63346",
           "63411",
           "63477",
@@ -4349,6 +4376,7 @@
           "67251",
           "67292",
           "67316",
+          "67351",
           "67386",
           "67421",
           "68091",
@@ -4366,12 +4394,16 @@
           "69041",
           "69052",
           "69061",
+          "69101",
           "69111",
           "69122",
           "69152",
+          "69181",
           "69222",
           "69246",
+          "71087",
           "71291",
+          "72161",
           "73001",
           "73076",
           "73231",
@@ -4382,6 +4414,7 @@
           "73406",
           "73516",
           "74101",
+          "74151",
           "74237",
           "74311",
           "74336",
@@ -4411,18 +4444,25 @@
           "85142",
           "85176",
           "86006",
+          "86407",
           "87352",
           "87492",
+          "88341",
+          "88392",
+          "88506",
           "88621",
+          "88686",
           "88706",
           "88736",
           "88756",
           "88776",
           "88821",
+          "88837",
+          "91046",
           "94011",
           "94017"
         ],
-        "now": 401,
+        "now": 39,
         "caption": "きょう雨が降った地点"
       },
       "source": {
@@ -4466,26 +4506,26 @@
       "name": "全国最大3時間降水量",
       "category": "自然",
       "unit": "mm",
-      "value": 26.5,
-      "value_display": "26.5mm",
-      "observed_at": "2026-12-14T05:00:00+09:00",
+      "value": 32.0,
+      "value_display": "32mm",
+      "observed_at": "2026-12-14T18:00:00+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 11.0,
-        "display": "+11mm",
+        "value": 16.5,
+        "display": "+16.5mm",
         "direction": "up",
         "prev_value": 15.5,
         "prev_date": "2026-12-13"
       },
-      "caption": "佐喜浜｜この3時間でいちばん激しく降った",
+      "caption": "鹿野｜この3時間でいちばん激しく降った",
       "highlight": false,
       "highlight_reason": null,
       "detail": {
-        "place": "佐喜浜",
-        "caption": "佐喜浜｜この3時間でいちばん激しく降った"
+        "place": "鹿野",
+        "caption": "鹿野｜この3時間でいちばん激しく降った"
       },
       "source": {
         "name": "気象庁 アメダス実況",
@@ -4628,26 +4668,26 @@
       "name": "東京のあしたの降水確率",
       "category": "自然",
       "unit": "%",
-      "value": 20.0,
-      "value_display": "20%",
+      "value": 30.0,
+      "value_display": "30%",
       "observed_at": "2026-12-14T05:00:00+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": -60.0,
-        "display": "-60.0pt",
+        "value": -50.0,
+        "display": "-50.0pt",
         "direction": "down",
         "prev_value": 80.0,
         "prev_date": "2026-12-13"
       },
-      "caption": "あすは雨の心配は少ない",
-      "highlight": true,
-      "highlight_reason": "いつもより大きな変化",
+      "caption": "あすは所により雨",
+      "highlight": false,
+      "highlight_reason": null,
       "detail": {
         "for_date": "2026-12-15",
-        "caption": "あすは雨の心配は少ない"
+        "caption": "あすは所により雨"
       },
       "source": {
         "name": "気象庁 天気予報",
@@ -4690,26 +4730,26 @@
       "name": "全国最大風速（10分平均）",
       "category": "自然",
       "unit": "m/s",
-      "value": 10.5,
-      "value_display": "10.5m/s",
-      "observed_at": "2026-12-14T05:00:00+09:00",
+      "value": 15.1,
+      "value_display": "15.1m/s",
+      "observed_at": "2026-12-14T18:00:00+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -6.3,
-        "display": "-6.3m/s",
+        "value": -1.7,
+        "display": "-1.7m/s",
         "direction": "down",
         "prev_value": 16.8,
         "prev_date": "2026-12-13"
       },
-      "caption": "南鳥島｜全国でいちばん風が強い（10分平均）",
+      "caption": "所野｜全国でいちばん風が強い（10分平均）",
       "highlight": false,
       "highlight_reason": null,
       "detail": {
-        "place": "南鳥島",
-        "caption": "南鳥島｜全国でいちばん風が強い（10分平均）"
+        "place": "所野",
+        "caption": "所野｜全国でいちばん風が強い（10分平均）"
       },
       "source": {
         "name": "気象庁 アメダス実況",
@@ -4752,16 +4792,16 @@
       "name": "雪が積もっている地点数",
       "category": "自然",
       "unit": "地点",
-      "value": 106,
-      "value_display": "106地点",
-      "observed_at": "2026-12-14T05:00:00+09:00",
+      "value": 110,
+      "value_display": "110地点",
+      "observed_at": "2026-12-14T18:00:00+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -8,
-        "display": "-8地点",
+        "value": -4,
+        "display": "-4地点",
         "direction": "down",
         "prev_value": 114,
         "prev_date": "2026-12-08"
@@ -4808,6 +4848,7 @@
           "15076",
           "15116",
           "15156",
+          "15161",
           "15241",
           "15251",
           "15321",
@@ -4868,17 +4909,20 @@
           "21126",
           "21161",
           "21187",
+          "21226",
           "21261",
           "22036",
           "22106",
           "22306",
           "22356",
+          "23031",
           "24051",
+          "31461",
           "31482",
           "33441",
           "34012"
         ],
-        "now": 106,
+        "now": 108,
         "caption": "雪が積もっている地点"
       },
       "source": {
@@ -4922,16 +4966,16 @@
       "name": "富士山頂の気温",
       "category": "自然",
       "unit": "℃",
-      "value": -4.8,
-      "value_display": "-4.8℃",
-      "observed_at": "2026-12-14T05:00:00+09:00",
+      "value": -5.8,
+      "value_display": "-5.8℃",
+      "observed_at": "2026-12-14T18:00:00+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 5.1,
-        "display": "+5.1℃",
+        "value": 4.1,
+        "display": "+4.1℃",
         "direction": "up",
         "prev_value": -9.9,
         "prev_date": "2026-12-13"
@@ -5015,27 +5059,27 @@
       "name": "ドル円レート",
       "category": "経済",
       "unit": "円",
-      "value": 161.22,
-      "value_display": "161.22円",
-      "observed_at": "2026-12-09T17:00:00+09:00",
-      "as_of": "2026-12-09",
+      "value": 161.07,
+      "value_display": "161.07円",
+      "observed_at": "2026-12-10T17:00:00+09:00",
+      "as_of": "2026-12-10",
       "stale": true,
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0.69,
-        "display": "+0.69円",
-        "direction": "up",
-        "prev_value": 160.53,
-        "prev_date": "2026-12-08"
+        "value": -0.15,
+        "display": "-0.15円",
+        "direction": "down",
+        "prev_value": 161.22,
+        "prev_date": "2026-12-09"
       },
-      "caption": "1ドル＝161.22円（12月9日）",
-      "highlight": true,
-      "highlight_reason": "かなり珍しい変化",
+      "caption": "1ドル＝161.07円（12月10日）",
+      "highlight": false,
+      "highlight_reason": null,
       "detail": {
         "market": "東京市場・17時時点",
-        "as_of": "2026/12/09",
-        "caption": "1ドル＝161.22円（12月9日）"
+        "as_of": "2026/12/10",
+        "caption": "1ドル＝161.07円（12月10日）"
       },
       "source": {
         "name": "日本銀行 時系列統計データ（東京市場・17時時点）",
@@ -5079,7 +5123,7 @@
       "unit": "個",
       "value": 0,
       "value_display": "0個",
-      "observed_at": "2026-12-14T05:15:00+09:00",
+      "observed_at": "2026-12-14T18:06:00+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
@@ -5110,7 +5154,7 @@
       "unit": "市町村",
       "value": 0,
       "value_display": "0市町村",
-      "observed_at": "2026-12-14T04:23:36+09:00",
+      "observed_at": "2026-12-14T17:11:48+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
@@ -5141,7 +5185,7 @@
       "unit": "市町村",
       "value": 0,
       "value_display": "0市町村",
-      "observed_at": "2026-12-14T04:23:36+09:00",
+      "observed_at": "2026-12-14T17:11:48+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
@@ -5171,7 +5215,7 @@
       "unit": "市町村",
       "value": 0,
       "value_display": "0市町村",
-      "observed_at": "2026-12-14T04:23:36+09:00",
+      "observed_at": "2026-12-14T17:11:48+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
@@ -5201,7 +5245,7 @@
       "unit": "市町村",
       "value": 0,
       "value_display": "0市町村",
-      "observed_at": "2026-12-14T04:23:36+09:00",
+      "observed_at": "2026-12-14T17:11:48+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
@@ -5231,7 +5275,7 @@
       "unit": "火山",
       "value": 7,
       "value_display": "7火山",
-      "observed_at": "2026-12-14T05:15:39+09:00",
+      "observed_at": "2026-12-14T18:06:16+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
@@ -5299,7 +5343,7 @@
       "unit": "地点",
       "value": 0,
       "value_display": "0地点",
-      "observed_at": "2026-12-14T05:16:27+09:00",
+      "observed_at": "2026-12-14T18:06:50+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
@@ -5329,7 +5373,7 @@
       "unit": "地点",
       "value": 0,
       "value_display": "0地点",
-      "observed_at": "2026-12-14T05:16:27+09:00",
+      "observed_at": "2026-12-14T18:06:50+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
@@ -5670,28 +5714,28 @@
       "name": "琵琶湖の水位",
       "category": "自然",
       "unit": "cm",
-      "value": 1.0,
-      "value_display": "1cm",
-      "observed_at": "2026-12-13T06:00:00+09:00",
-      "as_of": "2026-12-13",
-      "stale": true,
+      "value": 4.0,
+      "value_display": "4cm",
+      "observed_at": "2026-12-14T06:00:00+09:00",
+      "as_of": "2026-12-14",
+      "stale": false,
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0.0,
-        "display": "±0cm",
-        "direction": "flat",
+        "value": 3.0,
+        "display": "+3cm",
+        "direction": "up",
         "prev_value": 1.0,
-        "prev_date": "2026-12-12"
+        "prev_date": "2026-12-13"
       },
-      "caption": "基準水位(B.S.L.)より1cm高い",
-      "highlight": false,
-      "highlight_reason": null,
+      "caption": "基準水位(B.S.L.)より4cm高い",
+      "highlight": true,
+      "highlight_reason": "いつもより大きな変化",
       "detail": {
         "unit": "cm",
         "basis": "B.S.L.（琵琶湖基準水位）",
-        "station_diff": 0.0,
-        "caption": "基準水位(B.S.L.)より1cm高い"
+        "station_diff": 3.0,
+        "caption": "基準水位(B.S.L.)より4cm高い"
       },
       "source": {
         "name": "国土交通省 近畿地方整備局",
@@ -5703,19 +5747,19 @@
       "name": "主要ダムの貯水率",
       "category": "自然",
       "unit": "%",
-      "value": 82.1,
-      "value_display": "82.1%",
-      "observed_at": "2026-12-13T06:00:00+09:00",
-      "as_of": "2026-12-13",
-      "stale": true,
+      "value": 82.4,
+      "value_display": "82.4%",
+      "observed_at": "2026-12-14T06:00:00+09:00",
+      "as_of": "2026-12-14",
+      "stale": false,
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": -0.1,
-        "display": "-0.1pt",
-        "direction": "down",
-        "prev_value": 82.2,
-        "prev_date": "2026-12-12"
+        "value": 0.3,
+        "display": "+0.3pt",
+        "direction": "up",
+        "prev_value": 82.1,
+        "prev_date": "2026-12-13"
       },
       "caption": "主要17ダムの平均貯水率（おおむね平年並み）",
       "highlight": false,
@@ -5723,13 +5767,13 @@
       "detail": {
         "dam_count": 17,
         "region_means": {
-          "近畿": 85.5,
-          "関東": 74.0
+          "近畿": 85.6,
+          "関東": 74.6
         },
         "dams": [
           {
             "name": "猿谷ダム",
-            "rate": 26.9,
+            "rate": 27.9,
             "region": "近畿"
           },
           {
@@ -5739,12 +5783,12 @@
           },
           {
             "name": "多摩川水系 小河内ダム",
-            "rate": 70.0,
+            "rate": 71.0,
             "region": "関東"
           },
           {
             "name": "利根川水系鬼怒川4ダム",
-            "rate": 72.0,
+            "rate": 73.0,
             "region": "関東"
           },
           {
@@ -5754,7 +5798,7 @@
           },
           {
             "name": "大滝ダム",
-            "rate": 81.2,
+            "rate": 81.8,
             "region": "近畿"
           },
           {
@@ -5764,52 +5808,52 @@
           },
           {
             "name": "九頭竜ダム",
-            "rate": 82.5,
+            "rate": 82.3,
             "region": "近畿"
           },
           {
             "name": "高山ダム",
-            "rate": 88.9,
+            "rate": 89.1,
             "region": "近畿"
           },
           {
             "name": "相模川水系3ダム",
-            "rate": 91.0,
+            "rate": 92.0,
             "region": "関東"
           },
           {
             "name": "真名川ダム",
-            "rate": 93.3,
+            "rate": 93.0,
             "region": "近畿"
           },
           {
             "name": "青蓮寺ダム",
-            "rate": 94.2,
+            "rate": 93.9,
             "region": "近畿"
           },
           {
             "name": "室生ダム",
-            "rate": 96.6,
-            "region": "近畿"
-          },
-          {
-            "name": "日吉ダム",
-            "rate": 96.7,
-            "region": "近畿"
-          },
-          {
-            "name": "一庫ダム",
-            "rate": 96.7,
-            "region": "近畿"
-          },
-          {
-            "name": "布目ダム",
             "rate": 96.8,
             "region": "近畿"
           },
           {
+            "name": "日吉ダム",
+            "rate": 96.9,
+            "region": "近畿"
+          },
+          {
+            "name": "布目ダム",
+            "rate": 97.0,
+            "region": "近畿"
+          },
+          {
+            "name": "一庫ダム",
+            "rate": 97.0,
+            "region": "近畿"
+          },
+          {
             "name": "比奈知ダム",
-            "rate": 97.6,
+            "rate": 97.4,
             "region": "近畿"
           }
         ],
@@ -5825,17 +5869,17 @@
       "name": "東京エリアの電力使用率",
       "category": "インフラ",
       "unit": "%",
-      "value": 89.0,
-      "value_display": "89%",
-      "observed_at": "2026-12-14T04:40:00+09:00",
+      "value": 88.0,
+      "value_display": "88%",
+      "observed_at": "2026-12-14T17:40:00+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 0.0,
-        "display": "+0.0pt",
-        "direction": "flat",
+        "value": -1.0,
+        "display": "-1.0pt",
+        "direction": "down",
         "prev_value": 89.0,
         "prev_date": "2026-12-13"
       },
@@ -5843,12 +5887,12 @@
       "highlight": false,
       "highlight_reason": null,
       "detail": {
-        "reserve_rate": 12.0,
-        "peak_supply_10MW": 4636.0,
-        "forecast_peak_demand_10MW": 4147.0,
-        "current_demand_10MW": 2563.0,
-        "current_demand_time": "4:00",
-        "current_usage_rate": 82.0,
+        "reserve_rate": 14.0,
+        "peak_supply_10MW": 4667.0,
+        "forecast_peak_demand_10MW": 4109.0,
+        "current_demand_10MW": 4055.0,
+        "current_demand_time": "17:00",
+        "current_usage_rate": 85.0,
         "peak_timeband": "10:00〜11:00",
         "area": "東京",
         "caption": "ピークは10:00〜11:00の見込み"
@@ -5863,27 +5907,27 @@
       "name": "東京エリアの太陽光発電シェア（ピーク）",
       "category": "インフラ",
       "unit": "%",
-      "value": 16.0,
-      "value_display": "16%",
-      "observed_at": "2026-12-13T13:40:00+09:00",
-      "as_of": "2026-12-13",
-      "stale": true,
+      "value": 6.0,
+      "value_display": "6%",
+      "observed_at": "2026-12-14T17:40:00+09:00",
+      "as_of": "2026-12-14",
+      "stale": false,
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": -7.0,
-        "display": "-7.0pt",
+        "value": -10.0,
+        "display": "-10.0pt",
         "direction": "down",
-        "prev_value": 23.0,
-        "prev_date": "2026-12-12"
+        "prev_value": 16.0,
+        "prev_date": "2026-12-13"
       },
-      "caption": "きょうのピークで電力の16%を太陽光がまかなった",
+      "caption": "きょうのピークで電力の6%を太陽光がまかなった",
       "highlight": false,
       "highlight_reason": null,
       "detail": {
-        "peak_output_10MW": 493.0,
+        "peak_output_10MW": 245.0,
         "area": "東京",
-        "caption": "きょうのピークで電力の16%を太陽光がまかなった"
+        "caption": "きょうのピークで電力の6%を太陽光がまかなった"
       },
       "source": {
         "name": "東京電力パワーグリッド でんき予報",
@@ -5895,16 +5939,16 @@
       "name": "地震回数（過去24時間・震度1以上）",
       "category": "防災",
       "unit": "回",
-      "value": 7,
-      "value_display": "7回",
-      "observed_at": "2026-12-14T05:16:00+09:00",
+      "value": 9,
+      "value_display": "9回",
+      "observed_at": "2026-12-14T18:06:00+09:00",
       "as_of": "2026-12-14",
       "stale": false,
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 2,
-        "display": "+2回",
+        "value": 4,
+        "display": "+4回",
         "direction": "up",
         "prev_value": 5,
         "prev_date": "2026-12-13"
@@ -5915,7 +5959,7 @@
       "detail": {
         "caption": "最大は岩手県沖の震度3",
         "window_hours": 24,
-        "max_magnitude": 4.4,
+        "max_magnitude": 4.8,
         "strongest": {
           "time": "2026-12-14T01:53:00+09:00",
           "scale": 30,
@@ -5924,11 +5968,11 @@
           "depth": 50
         },
         "latest": {
-          "time": "2026-12-14T01:53:00+09:00",
-          "scale": 30,
-          "name": "",
-          "magnitude": -1,
-          "depth": -1
+          "time": "2026-12-14T17:56:00+09:00",
+          "scale": 10,
+          "name": "八丈島東方沖",
+          "magnitude": 4.8,
+          "depth": 50
         },
         "capped": false
       },

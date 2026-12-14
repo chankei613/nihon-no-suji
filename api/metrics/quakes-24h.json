@@ -8,14 +8,14 @@
     "name": "P2P地震情報 API（元データ：気象庁）",
     "url": "https://api.p2pquake.net/v2/history?codes=551"
   },
-  "updated_at": "2026-12-14T05:16:41+09:00",
+  "updated_at": "2026-12-14T18:07:02+09:00",
   "summary": {
     "count": 104,
     "first_date": "2026-09-02",
     "last_date": "2026-12-14",
     "min_30d": 2,
     "max_30d": 68,
-    "avg_30d": 9.33
+    "avg_30d": 9.4
   },
   "history": [
     {
@@ -432,13 +432,13 @@
     },
     {
       "date": "2026-12-14",
-      "value": 7
+      "value": 9
     }
   ],
   "latest_detail": {
     "caption": "最大は岩手県沖の震度3",
     "window_hours": 24,
-    "max_magnitude": 4.4,
+    "max_magnitude": 4.8,
     "strongest": {
       "time": "2026-12-14T01:53:00+09:00",
       "scale": 30,
@@ -447,11 +447,11 @@
       "depth": 50
     },
     "latest": {
-      "time": "2026-12-14T01:53:00+09:00",
-      "scale": 30,
-      "name": "",
-      "magnitude": -1,
-      "depth": -1
+      "time": "2026-12-14T17:56:00+09:00",
+      "scale": 10,
+      "name": "八丈島東方沖",
+      "magnitude": 4.8,
+      "depth": 50
     },
     "capped": false
   }

@@ -8,14 +8,14 @@
     "name": "東京電力パワーグリッド でんき予報",
     "url": "https://www.tepco.co.jp/forecast/html/images/juyo-s1-j.csv"
   },
-  "updated_at": "2026-12-14T05:16:41+09:00",
+  "updated_at": "2026-12-14T18:07:02+09:00",
   "summary": {
-    "count": 100,
+    "count": 101,
     "first_date": "2026-09-03",
-    "last_date": "2026-12-13",
+    "last_date": "2026-12-14",
     "min_30d": 3.0,
     "max_30d": 49.0,
-    "avg_30d": 30.47
+    "avg_30d": 29.3
   },
   "history": [
     {
@@ -417,11 +417,15 @@
     {
       "date": "2026-12-13",
       "value": 16.0
+    },
+    {
+      "date": "2026-12-14",
+      "value": 6.0
     }
   ],
   "latest_detail": {
-    "peak_output_10MW": 493.0,
+    "peak_output_10MW": 245.0,
     "area": "東京",
-    "caption": "きょうのピークで電力の16%を太陽光がまかなった"
+    "caption": "きょうのピークで電力の6%を太陽光がまかなった"
   }
 }
