@@ -8,15 +8,15 @@
     "name": "気象庁「最新の気象データ」",
     "url": "https://www.data.jma.go.jp/stats/data/mdrr/pre_rct/alltable/pre24h00_rct.csv"
   },
-  "updated_at": "2026-12-14T18:07:02+09:00",
+  "updated_at": "2026-12-15T15:58:52+09:00",
   "summary": {
-    "count": 104,
+    "count": 105,
     "first_date": "2026-09-02",
-    "last_date": "2026-12-14",
+    "last_date": "2026-12-15",
     "min_30d": 18.5,
     "max_30d": 312.5,
-    "avg_30d": 117.47,
-    "record_1st": 482.5,
+    "avg_30d": 117.95,
+    "record_1st": 580.0,
     "all_time_record": false
   },
   "history": [
@@ -435,13 +435,17 @@
     {
       "date": "2026-12-14",
       "value": 143.5
+    },
+    {
+      "date": "2026-12-15",
+      "value": 139.5
     }
   ],
   "latest_detail": {
-    "place": "中之島",
-    "pref": "鹿児島県",
-    "caption": "中之島｜この24時間でいちばん降った",
-    "record_1st": 482.5,
+    "place": "鹿野",
+    "pref": "鳥取県",
+    "caption": "鹿野｜この24時間でいちばん降った",
+    "record_1st": 580.0,
     "all_time_record": false
   }
 }
