@@ -8,15 +8,15 @@
     "name": "気象庁「最新の気象データ」",
     "url": "https://www.data.jma.go.jp/stats/data/mdrr/pre_rct/alltable/pre24h00_rct.csv"
   },
-  "updated_at": "2026-12-16T23:48:00+09:00",
+  "updated_at": "2026-12-17T07:45:07+09:00",
   "summary": {
-    "count": 106,
+    "count": 107,
     "first_date": "2026-09-02",
-    "last_date": "2026-12-16",
+    "last_date": "2026-12-17",
     "min_30d": 18.5,
     "max_30d": 312.5,
-    "avg_30d": 115.72,
-    "record_1st": 580.0,
+    "avg_30d": 112.48,
+    "record_1st": 476.0,
     "all_time_record": false
   },
   "history": [
@@ -443,13 +443,17 @@
     {
       "date": "2026-12-16",
       "value": 32.5
+    },
+    {
+      "date": "2026-12-17",
+      "value": 45.5
     }
   ],
   "latest_detail": {
-    "place": "鹿野",
-    "pref": "鳥取県",
-    "caption": "鹿野｜この24時間でいちばん降った",
-    "record_1st": 580.0,
+    "place": "三崎",
+    "pref": "高知県",
+    "caption": "三崎｜この24時間でいちばん降った",
+    "record_1st": 476.0,
     "all_time_record": false
   }
 }
