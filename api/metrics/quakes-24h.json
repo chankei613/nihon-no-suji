@@ -8,14 +8,14 @@
     "name": "P2P地震情報 API（元データ：気象庁）",
     "url": "https://api.p2pquake.net/v2/history?codes=551"
   },
-  "updated_at": "2026-12-16T12:06:58+09:00",
+  "updated_at": "2026-12-16T23:48:00+09:00",
   "summary": {
     "count": 106,
     "first_date": "2026-09-02",
     "last_date": "2026-12-16",
     "min_30d": 2,
     "max_30d": 68,
-    "avg_30d": 9.2
+    "avg_30d": 9.27
   },
   "history": [
     {
@@ -440,7 +440,7 @@
     },
     {
       "date": "2026-12-16",
-      "value": 5
+      "value": 7
     }
   ],
   "latest_detail": {
@@ -455,10 +455,10 @@
       "depth": 560
     },
     "latest": {
-      "time": "2026-12-16T11:04:00+09:00",
+      "time": "2026-12-16T18:15:00+09:00",
       "scale": 10,
-      "name": "和歌山県北部",
-      "magnitude": 2.7,
+      "name": "千葉県東方沖",
+      "magnitude": 2.8,
       "depth": 10
     },
     "capped": false
