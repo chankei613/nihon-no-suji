@@ -1,91 +1,93 @@
 {
-  "generated_at": "2026-12-17T07:45:07+09:00",
-  "overall": "ok",
-  "degraded": [],
+  "generated_at": "2026-12-17T12:29:06+09:00",
+  "overall": "degraded",
+  "degraded": [
+    "enecho_gas"
+  ],
   "collectors": [
     {
       "name": "jma_rank",
       "status": "ok",
       "metrics": 4,
-      "at": "2026-12-17T07:44:31+09:00"
+      "at": "2026-12-17T12:28:25+09:00"
     },
     {
       "name": "jma_amedas",
       "status": "ok",
-      "metrics": 14,
-      "at": "2026-12-17T07:44:32+09:00"
+      "metrics": 13,
+      "at": "2026-12-17T12:28:26+09:00"
     },
     {
       "name": "jma_forecast",
       "status": "ok",
       "metrics": 4,
-      "at": "2026-12-17T07:44:32+09:00"
+      "at": "2026-12-17T12:28:26+09:00"
     },
     {
       "name": "jma_typhoon",
       "status": "ok",
       "metrics": 2,
-      "at": "2026-12-17T07:44:32+09:00"
+      "at": "2026-12-17T12:28:26+09:00"
     },
     {
       "name": "jma_warning",
       "status": "ok",
       "metrics": 4,
-      "at": "2026-12-17T07:44:33+09:00"
+      "at": "2026-12-17T12:28:27+09:00"
     },
     {
       "name": "jma_volcano",
       "status": "ok",
       "metrics": 1,
-      "at": "2026-12-17T07:44:55+09:00"
+      "at": "2026-12-17T12:28:54+09:00"
     },
     {
       "name": "jma_sakura",
       "status": "ok",
       "metrics": 2,
-      "at": "2026-12-17T07:44:56+09:00"
+      "at": "2026-12-17T12:28:55+09:00"
     },
     {
       "name": "mlit_water",
       "status": "ok",
       "metrics": 2,
-      "at": "2026-12-17T07:44:58+09:00"
+      "at": "2026-12-17T12:28:56+09:00"
     },
     {
       "name": "tepco_pg",
       "status": "ok",
-      "metrics": 1,
-      "at": "2026-12-17T07:44:59+09:00"
+      "metrics": 2,
+      "at": "2026-12-17T12:28:57+09:00"
     },
     {
       "name": "p2pquake",
       "status": "ok",
       "metrics": 2,
-      "at": "2026-12-17T07:44:59+09:00"
+      "at": "2026-12-17T12:28:58+09:00"
     },
     {
       "name": "enecho_gas",
-      "status": "ok",
-      "metrics": 1,
-      "at": "2026-12-17T07:45:00+09:00"
+      "status": "degraded",
+      "metrics": 0,
+      "at": "2026-12-17T12:28:59+09:00"
     },
     {
       "name": "boj_fx",
       "status": "ok",
       "metrics": 1,
-      "at": "2026-12-17T07:45:01+09:00"
+      "at": "2026-12-17T12:28:59+09:00"
     },
     {
       "name": "estat",
       "status": "ok",
       "metrics": 5,
-      "at": "2026-12-17T07:45:07+09:00"
+      "at": "2026-12-17T12:29:06+09:00"
     },
     {
       "name": "astro",
       "status": "ok",
       "metrics": 8,
-      "at": "2026-12-17T07:45:07+09:00"
+      "at": "2026-12-17T12:29:06+09:00"
     }
   ]
 }
