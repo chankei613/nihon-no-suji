@@ -1,24 +1,43 @@
 {
-  "generated_at": "2026-12-17T12:29:06+09:00",
+  "generated_at": "2026-12-17T19:27:15+09:00",
   "date": "2026-12-17",
   "changes": [
+    {
+      "slug": "warned-municipalities",
+      "name": "気象警報が出ている市町村数",
+      "category": "防災",
+      "value_display": "11市町村",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 11,
+        "display": "+11市町村",
+        "direction": "up",
+        "prev_value": 0,
+        "prev_date": "2026-12-16"
+      },
+      "caption": "11市町村に気象警報",
+      "score": 11.0,
+      "z": 11.0,
+      "label": "かなり珍しい変化"
+    },
     {
       "slug": "dam-storage",
       "name": "主要ダムの貯水率",
       "category": "自然",
-      "value_display": "80.9%",
+      "value_display": "80.8%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": -1.2,
-        "display": "-1.2pt",
+        "value": -1.3,
+        "display": "-1.3pt",
         "direction": "down",
         "prev_value": 82.1,
         "prev_date": "2026-12-16"
       },
       "caption": "主要16ダムの平均貯水率（おおむね平年並み）",
-      "score": 4.5,
-      "z": 4.5,
+      "score": 5.0,
+      "z": 5.0,
       "label": "かなり珍しい変化"
     },
     {
@@ -60,6 +79,25 @@
       "label": "かなり珍しい変化"
     },
     {
+      "slug": "rain-points",
+      "name": "雨が降った地点数",
+      "category": "自然",
+      "value_display": "490地点",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 370,
+        "display": "+370地点",
+        "direction": "up",
+        "prev_value": 120,
+        "prev_date": "2026-12-16"
+      },
+      "caption": "きょう雨が降った地点",
+      "score": 2.73,
+      "z": 2.73,
+      "label": "いつもより大きな変化"
+    },
+    {
       "slug": "tokyo-forecast-max",
       "name": "東京のあしたの最高気温",
       "category": "自然",
@@ -79,41 +117,22 @@
       "label": "いつもより大きな変化"
     },
     {
-      "slug": "rain-points",
-      "name": "雨が降った地点数",
+      "slug": "min-pressure",
+      "name": "全国の最低海面気圧",
       "category": "自然",
-      "value_display": "426地点",
+      "value_display": "999.6hPa",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 306,
-        "display": "+306地点",
-        "direction": "up",
-        "prev_value": 120,
+        "value": -8.3,
+        "display": "-8.3hPa",
+        "direction": "down",
+        "prev_value": 1007.9,
         "prev_date": "2026-12-16"
       },
-      "caption": "きょう雨が降った地点",
-      "score": 2.04,
-      "z": 2.04,
-      "label": "いつもより大きな変化"
-    },
-    {
-      "slug": "fuji-temp",
-      "name": "富士山頂の気温",
-      "category": "自然",
-      "value_display": "-5.4℃",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 4.5,
-        "display": "+4.5℃",
-        "direction": "up",
-        "prev_value": -9.9,
-        "prev_date": "2026-12-16"
-      },
-      "caption": "氷点下。街とはまるで別世界",
-      "score": 1.31,
-      "z": 1.31,
+      "caption": "深浦｜全国でいちばん気圧が低い",
+      "score": 1.45,
+      "z": 1.45,
       "label": "通常の範囲"
     },
     {
@@ -193,6 +212,25 @@
       "label": "通常の範囲"
     },
     {
+      "slug": "fuji-temp",
+      "name": "富士山頂の気温",
+      "category": "自然",
+      "value_display": "-7℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 2.9,
+        "display": "+2.9℃",
+        "direction": "up",
+        "prev_value": -9.9,
+        "prev_date": "2026-12-16"
+      },
+      "caption": "氷点下。街とはまるで別世界",
+      "score": 0.31,
+      "z": 0.31,
+      "label": "通常の範囲"
+    },
+    {
       "slug": "max-precip-3h",
       "name": "全国最大3時間降水量",
       "category": "自然",
@@ -234,19 +272,38 @@
       "slug": "max-temp",
       "name": "全国最高気温",
       "category": "自然",
-      "value_display": "26℃",
+      "value_display": "26.8℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0.0,
-        "display": "±0℃",
-        "direction": "flat",
+        "value": 0.8,
+        "display": "+0.8℃",
+        "direction": "up",
         "prev_value": 26.0,
         "prev_date": "2026-12-16"
       },
       "caption": "南大東）｜きょう日本でいちばん暑い",
-      "score": 0.0,
-      "z": -1.17,
+      "score": 0.17,
+      "z": 0.17,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "max-wind",
+      "name": "全国最大風速（10分平均）",
+      "category": "自然",
+      "value_display": "15.6m/s",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 3.4,
+        "display": "+3.4m/s",
+        "direction": "up",
+        "prev_value": 12.2,
+        "prev_date": "2026-12-16"
+      },
+      "caption": "納沙布｜全国でいちばん風が強い（10分平均）",
+      "score": 0.15,
+      "z": 0.15,
       "label": "通常の範囲"
     },
     {
@@ -291,19 +348,19 @@
       "slug": "max-precip-24h",
       "name": "全国最大24時間降水量",
       "category": "自然",
-      "value_display": "53.5mm",
+      "value_display": "57mm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 21.0,
-        "display": "+21mm",
+        "value": 24.5,
+        "display": "+24.5mm",
         "direction": "up",
         "prev_value": 32.5,
         "prev_date": "2026-12-16"
       },
       "caption": "御母衣｜この24時間でいちばん降った",
       "score": 0.0,
-      "z": -0.3,
+      "z": -0.11,
       "label": "通常の範囲"
     },
     {
@@ -348,19 +405,19 @@
       "slug": "cold-points-0",
       "name": "0℃を下回った地点数",
       "category": "自然",
-      "value_display": "241地点",
+      "value_display": "245地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -41,
-        "display": "-41地点",
+        "value": -37,
+        "display": "-37地点",
         "direction": "down",
         "prev_value": 282,
         "prev_date": "2026-12-16"
       },
       "caption": "きょう0℃を下回った地点",
       "score": 0.0,
-      "z": -0.57,
+      "z": -0.69,
       "label": "通常の範囲"
     },
     {
@@ -405,55 +462,17 @@
       "slug": "tokyo-forecast-min",
       "name": "東京のあしたの最低気温",
       "category": "自然",
-      "value_display": "6℃",
+      "value_display": "5℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 1.0,
-        "display": "+1℃",
-        "direction": "up",
+        "value": 0.0,
+        "display": "±0℃",
+        "direction": "flat",
         "prev_value": 5.0,
         "prev_date": "2026-12-16"
       },
       "caption": "あすの東京の最低気温の予想",
-      "score": 0.0,
-      "z": 0.0,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "min-pressure",
-      "name": "全国の最低海面気圧",
-      "category": "自然",
-      "value_display": "1004.8hPa",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -3.1,
-        "display": "-3.1hPa",
-        "direction": "down",
-        "prev_value": 1007.9,
-        "prev_date": "2026-12-16"
-      },
-      "caption": "彦根｜全国でいちばん気圧が低い",
-      "score": 0.0,
-      "z": -0.85,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "max-wind",
-      "name": "全国最大風速（10分平均）",
-      "category": "自然",
-      "value_display": "13.2m/s",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 1.0,
-        "display": "+1m/s",
-        "direction": "up",
-        "prev_value": 12.2,
-        "prev_date": "2026-12-16"
-      },
-      "caption": "中種子｜全国でいちばん風が強い（10分平均）",
       "score": 0.0,
       "z": -1.0,
       "label": "通常の範囲"
@@ -549,25 +568,6 @@
         "prev_date": "2026-12-16"
       },
       "caption": "いま発生している台風はない",
-      "score": 0.0,
-      "z": 0.0,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "warned-municipalities",
-      "name": "気象警報が出ている市町村数",
-      "category": "防災",
-      "value_display": "0市町村",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 0,
-        "display": "±0市町村",
-        "direction": "flat",
-        "prev_value": 0,
-        "prev_date": "2026-12-16"
-      },
-      "caption": "いま気象警報は出ていない",
       "score": 0.0,
       "z": 0.0,
       "label": "通常の範囲"
@@ -842,19 +842,19 @@
       "slug": "quakes-24h",
       "name": "地震回数（過去24時間・震度1以上）",
       "category": "防災",
-      "value_display": "7回",
+      "value_display": "9回",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0,
-        "display": "±0回",
-        "direction": "flat",
+        "value": 2,
+        "display": "+2回",
+        "direction": "up",
         "prev_value": 7,
         "prev_date": "2026-12-16"
       },
-      "caption": "最大は熊本県熊本地方の震度2",
+      "caption": "最大は茨城県北部の震度2",
       "score": 0.0,
-      "z": -1.0,
+      "z": 0.0,
       "label": "通常の範囲"
     },
     {
