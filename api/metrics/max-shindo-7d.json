@@ -8,14 +8,14 @@
     "name": "P2P地震情報 API（元データ：気象庁）",
     "url": "https://api.p2pquake.net/v2/history?codes=551"
   },
-  "updated_at": "2026-12-18T16:06:23+09:00",
+  "updated_at": "2026-12-18T23:18:50+09:00",
   "summary": {
     "count": 106,
     "first_date": "2026-09-04",
     "last_date": "2026-12-18",
     "min_30d": 20.0,
-    "max_30d": 45.0,
-    "avg_30d": 38.0
+    "max_30d": 50.0,
+    "avg_30d": 38.33
   },
   "history": [
     {
@@ -440,14 +440,14 @@
     },
     {
       "date": "2026-12-18",
-      "value": 40.0
+      "value": 50.0
     }
   ],
   "latest_detail": {
-    "label": "4",
-    "place": "浦河沖",
-    "at": "2026-12-11T21:58:00+09:00",
+    "label": "5強",
+    "place": "北海道東方沖",
+    "at": "2026-12-18T21:55:00+09:00",
     "capped": true,
-    "caption": "浦河沖（12/11）"
+    "caption": "北海道東方沖（12/18）"
   }
 }

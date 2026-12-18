@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-18T16:06:23+09:00",
+  "generated_at": "2026-12-18T23:18:50+09:00",
   "date": "2026-12-18",
   "changes": [
     {
       "slug": "warned-municipalities",
       "name": "気象警報が出ている市町村数",
       "category": "防災",
-      "value_display": "22市町村",
+      "value_display": "4市町村",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 11,
-        "display": "+11市町村",
-        "direction": "up",
+        "value": -7,
+        "display": "-7市町村",
+        "direction": "down",
         "prev_value": 11,
         "prev_date": "2026-12-17"
       },
-      "caption": "22市町村に気象警報",
-      "score": 10.0,
-      "z": 10.0,
+      "caption": "4市町村に気象警報",
+      "score": 6.0,
+      "z": 6.0,
       "label": "かなり珍しい変化"
     },
     {
@@ -41,25 +41,6 @@
       "label": "かなり珍しい変化"
     },
     {
-      "slug": "national-temp-spread",
-      "name": "全国の気温差（最も暑い地点と寒い地点）",
-      "category": "自然",
-      "value_display": "30.9℃",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -15.4,
-        "display": "-15.4℃",
-        "direction": "down",
-        "prev_value": 46.3,
-        "prev_date": "2026-12-17"
-      },
-      "caption": "南鳥島24.3℃ と 沼川-6.6℃ の差",
-      "score": 4.3,
-      "z": 4.3,
-      "label": "かなり珍しい変化"
-    },
-    {
       "slug": "dam-storage",
       "name": "主要ダムの貯水率",
       "category": "自然",
@@ -76,6 +57,25 @@
       "caption": "主要17ダムの平均貯水率（おおむね平年並み）",
       "score": 4.0,
       "z": 4.0,
+      "label": "かなり珍しい変化"
+    },
+    {
+      "slug": "national-temp-spread",
+      "name": "全国の気温差（最も暑い地点と寒い地点）",
+      "category": "自然",
+      "value_display": "32.8℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -13.5,
+        "display": "-13.5℃",
+        "direction": "down",
+        "prev_value": 46.3,
+        "prev_date": "2026-12-17"
+      },
+      "caption": "南鳥島25.8℃ と 白滝-7℃ の差",
+      "score": 3.59,
+      "z": 3.59,
       "label": "かなり珍しい変化"
     },
     {
@@ -136,6 +136,25 @@
       "label": "いつもより大きな変化"
     },
     {
+      "slug": "fuji-temp",
+      "name": "富士山頂の気温",
+      "category": "自然",
+      "value_display": "-14℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -7.0,
+        "display": "-7℃",
+        "direction": "down",
+        "prev_value": -7.0,
+        "prev_date": "2026-12-17"
+      },
+      "caption": "真冬並みの厳しい寒さ",
+      "score": 2.87,
+      "z": 2.87,
+      "label": "いつもより大きな変化"
+    },
+    {
       "slug": "solar-share-tokyo",
       "name": "東京エリアの太陽光発電シェア（ピーク）",
       "category": "インフラ",
@@ -152,63 +171,6 @@
       "caption": "きょうのピークで電力の37%を太陽光がまかなった",
       "score": 2.78,
       "z": 2.78,
-      "label": "いつもより大きな変化"
-    },
-    {
-      "slug": "fuji-temp",
-      "name": "富士山頂の気温",
-      "category": "自然",
-      "value_display": "-13.4℃",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -6.4,
-        "display": "-6.4℃",
-        "direction": "down",
-        "prev_value": -7.0,
-        "prev_date": "2026-12-17"
-      },
-      "caption": "真冬並みの厳しい寒さ",
-      "score": 2.5,
-      "z": 2.5,
-      "label": "いつもより大きな変化"
-    },
-    {
-      "slug": "cold-points-0",
-      "name": "0℃を下回った地点数",
-      "category": "自然",
-      "value_display": "98地点",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -147,
-        "display": "-147地点",
-        "direction": "down",
-        "prev_value": 245,
-        "prev_date": "2026-12-17"
-      },
-      "caption": "きょう0℃を下回った地点",
-      "score": 2.47,
-      "z": 2.47,
-      "label": "いつもより大きな変化"
-    },
-    {
-      "slug": "rain-points",
-      "name": "雨が降った地点数",
-      "category": "自然",
-      "value_display": "184地点",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -306,
-        "display": "-306地点",
-        "direction": "down",
-        "prev_value": 490,
-        "prev_date": "2026-12-17"
-      },
-      "caption": "きょう雨が降った地点",
-      "score": 2.04,
-      "z": 2.04,
       "label": "いつもより大きな変化"
     },
     {
@@ -250,6 +212,25 @@
       "label": "いつもより大きな変化"
     },
     {
+      "slug": "rain-points",
+      "name": "雨が降った地点数",
+      "category": "自然",
+      "value_display": "203地点",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -287,
+        "display": "-287地点",
+        "direction": "down",
+        "prev_value": 490,
+        "prev_date": "2026-12-17"
+      },
+      "caption": "きょう雨が降った地点",
+      "score": 1.84,
+      "z": 1.84,
+      "label": "いつもより大きな変化"
+    },
+    {
       "slug": "tokyo-sunshine-hours",
       "name": "東京の日照時間",
       "category": "自然",
@@ -269,6 +250,25 @@
       "label": "いつもより大きな変化"
     },
     {
+      "slug": "max-wind",
+      "name": "全国最大風速（10分平均）",
+      "category": "自然",
+      "value_display": "21.7m/s",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 6.1,
+        "display": "+6.1m/s",
+        "direction": "up",
+        "prev_value": 15.6,
+        "prev_date": "2026-12-17"
+      },
+      "caption": "えりも岬｜全国でいちばん風が強い（10分平均）",
+      "score": 1.45,
+      "z": 1.45,
+      "label": "通常の範囲"
+    },
+    {
       "slug": "biwako-level",
       "name": "琵琶湖の水位",
       "category": "自然",
@@ -283,25 +283,6 @@
         "prev_date": "2026-12-17"
       },
       "caption": "基準水位(B.S.L.)より8cm高い",
-      "score": 1.0,
-      "z": 1.0,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "quakes-24h",
-      "name": "地震回数（過去24時間・震度1以上）",
-      "category": "防災",
-      "value_display": "4回",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -5,
-        "display": "-5回",
-        "direction": "down",
-        "prev_value": 9,
-        "prev_date": "2026-12-17"
-      },
-      "caption": "最大は熊本県熊本地方の震度2",
       "score": 1.0,
       "z": 1.0,
       "label": "通常の範囲"
@@ -364,22 +345,41 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "max-wind",
-      "name": "全国最大風速（10分平均）",
-      "category": "自然",
-      "value_display": "19.9m/s",
+      "slug": "quakes-24h",
+      "name": "地震回数（過去24時間・震度1以上）",
+      "category": "防災",
+      "value_display": "13回",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 4.3,
-        "display": "+4.3m/s",
+        "value": 4,
+        "display": "+4回",
         "direction": "up",
-        "prev_value": 15.6,
+        "prev_value": 9,
         "prev_date": "2026-12-17"
       },
-      "caption": "飛島｜全国でいちばん風が強い（10分平均）",
-      "score": 0.58,
-      "z": 0.58,
+      "caption": "最大は北海道東方沖の震度5強",
+      "score": 0.5,
+      "z": 0.5,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "cold-points-0",
+      "name": "0℃を下回った地点数",
+      "category": "自然",
+      "value_display": "173地点",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -72,
+        "display": "-72地点",
+        "direction": "down",
+        "prev_value": 245,
+        "prev_date": "2026-12-17"
+      },
+      "caption": "きょう0℃を下回った地点",
+      "score": 0.27,
+      "z": 0.27,
       "label": "通常の範囲"
     },
     {
@@ -424,19 +424,19 @@
       "slug": "max-precip-24h",
       "name": "全国最大24時間降水量",
       "category": "自然",
-      "value_display": "64mm",
+      "value_display": "71mm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 7.0,
-        "display": "+7mm",
+        "value": 14.0,
+        "display": "+14mm",
         "direction": "up",
         "prev_value": 57.0,
         "prev_date": "2026-12-17"
       },
-      "caption": "上田沢｜この24時間でいちばん降った",
+      "caption": "肘折｜この24時間でいちばん降った",
       "score": 0.0,
-      "z": -1.05,
+      "z": -0.76,
       "label": "通常の範囲"
     },
     {
@@ -969,14 +969,14 @@
       "slug": "max-shindo-7d",
       "name": "この1週間の最大震度",
       "category": "防災",
-      "value_display": "震度4",
+      "value_display": "震度5強",
       "change": {
         "type": "absolute",
         "available": false,
         "direction": "flat",
         "display": ""
       },
-      "caption": "浦河沖（12/11）",
+      "caption": "北海道東方沖（12/18）",
       "score": null,
       "label": "前日データなし"
     },
