@@ -8,15 +8,15 @@
     "name": "気象庁「最新の気象データ」",
     "url": "https://www.data.jma.go.jp/stats/data/mdrr/tem_rct/alltable/mntemsadext00_rct.csv"
   },
-  "updated_at": "2026-12-18T06:28:16+09:00",
+  "updated_at": "2026-12-18T09:57:45+09:00",
   "summary": {
     "count": 108,
     "first_date": "2026-09-02",
     "last_date": "2026-12-18",
     "min_30d": -25.4,
     "max_30d": -4.0,
-    "avg_30d": -12.8,
-    "record_1st": -31.8,
+    "avg_30d": -12.83,
+    "record_1st": -28.4,
     "year_extreme": false,
     "all_time_record": false
   },
@@ -451,14 +451,16 @@
     },
     {
       "date": "2026-12-18",
-      "value": -7.2
+      "value": -7.9
     }
   ],
   "latest_detail": {
-    "place": "糠内",
+    "place": "池田",
     "pref": "北海道十勝地方",
-    "caption": "糠内｜きょう日本でいちばん寒い",
-    "record_1st": -31.8,
+    "caption": "池田｜きょう日本でいちばん寒い",
+    "normal_diff": 4.3,
+    "station_prev_diff": 6.2,
+    "record_1st": -28.4,
     "year_extreme": false,
     "all_time_record": false
   }
