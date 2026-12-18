@@ -8,14 +8,14 @@
     "name": "P2P地震情報 API（元データ：気象庁）",
     "url": "https://api.p2pquake.net/v2/history?codes=551"
   },
-  "updated_at": "2026-12-18T23:18:50+09:00",
+  "updated_at": "2026-12-19T04:13:33+09:00",
   "summary": {
-    "count": 106,
+    "count": 107,
     "first_date": "2026-09-04",
-    "last_date": "2026-12-18",
+    "last_date": "2026-12-19",
     "min_30d": 20.0,
     "max_30d": 50.0,
-    "avg_30d": 38.33
+    "avg_30d": 38.5
   },
   "history": [
     {
@@ -440,6 +440,10 @@
     },
     {
       "date": "2026-12-18",
+      "value": 50.0
+    },
+    {
+      "date": "2026-12-19",
       "value": 50.0
     }
   ],

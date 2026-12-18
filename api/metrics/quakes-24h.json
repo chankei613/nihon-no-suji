@@ -8,14 +8,14 @@
     "name": "P2P地震情報 API（元データ：気象庁）",
     "url": "https://api.p2pquake.net/v2/history?codes=551"
   },
-  "updated_at": "2026-12-18T23:18:50+09:00",
+  "updated_at": "2026-12-19T04:13:33+09:00",
   "summary": {
-    "count": 108,
+    "count": 109,
     "first_date": "2026-09-02",
-    "last_date": "2026-12-18",
+    "last_date": "2026-12-19",
     "min_30d": 2,
-    "max_30d": 68,
-    "avg_30d": 9.53
+    "max_30d": 23,
+    "avg_30d": 7.8
   },
   "history": [
     {
@@ -449,6 +449,10 @@
     {
       "date": "2026-12-18",
       "value": 13
+    },
+    {
+      "date": "2026-12-19",
+      "value": 16
     }
   ],
   "latest_detail": {
@@ -463,10 +467,10 @@
       "depth": 40
     },
     "latest": {
-      "time": "2026-12-18T22:34:00+09:00",
+      "time": "2026-12-19T03:34:00+09:00",
       "scale": 10,
-      "name": "熊本県天草・芦北地方",
-      "magnitude": 2.4,
+      "name": "栃木県北部",
+      "magnitude": 3.1,
       "depth": 10
     },
     "capped": false
