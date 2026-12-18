@@ -8,14 +8,14 @@
     "name": "気象庁「最新の気象データ」",
     "url": "https://www.data.jma.go.jp/stats/data/mdrr/tem_rct/alltable/mxtemsadext00_rct.csv"
   },
-  "updated_at": "2026-12-18T09:57:45+09:00",
+  "updated_at": "2026-12-18T16:06:23+09:00",
   "summary": {
     "count": 107,
     "first_date": "2026-09-03",
     "last_date": "2026-12-18",
     "min_30d": 8.3,
     "max_30d": 21.9,
-    "avg_30d": 14.61,
+    "avg_30d": 14.84,
     "record_1st": 39.5,
     "year_extreme": false,
     "all_time_record": false
@@ -447,13 +447,15 @@
     },
     {
       "date": "2026-12-18",
-      "value": 11.2
+      "value": 18.1
     }
   ],
   "latest_detail": {
     "place": "東京",
     "pref": "東京都",
     "caption": "きょうの東京の最高気温",
+    "normal_diff": 6.4,
+    "station_prev_diff": 9.7,
     "record_1st": 39.5,
     "year_extreme": false,
     "all_time_record": false
