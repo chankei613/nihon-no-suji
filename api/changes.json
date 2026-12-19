@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:32:58+09:00",
+  "generated_at": "2026-12-19T17:30:07+09:00",
   "date": "2026-12-19",
   "changes": [
     {
@@ -22,6 +22,25 @@
       "label": "かなり珍しい変化"
     },
     {
+      "slug": "tokyo-forecast-pop",
+      "name": "東京のあしたの降水確率",
+      "category": "自然",
+      "value_display": "90%",
+      "change": {
+        "type": "percentage_point",
+        "available": true,
+        "value": 80.0,
+        "display": "+80.0pt",
+        "direction": "up",
+        "prev_value": 10.0,
+        "prev_date": "2026-12-18"
+      },
+      "caption": "あすは雨の可能性が高い",
+      "score": 3.0,
+      "z": 3.0,
+      "label": "かなり珍しい変化"
+    },
+    {
       "slug": "min-pressure",
       "name": "全国の最低海面気圧",
       "category": "自然",
@@ -38,25 +57,6 @@
       "caption": "網走｜全国でいちばん気圧が低い",
       "score": 2.81,
       "z": 2.81,
-      "label": "いつもより大きな変化"
-    },
-    {
-      "slug": "tokyo-forecast-pop",
-      "name": "東京のあしたの降水確率",
-      "category": "自然",
-      "value_display": "80%",
-      "change": {
-        "type": "percentage_point",
-        "available": true,
-        "value": 70.0,
-        "display": "+70.0pt",
-        "direction": "up",
-        "prev_value": 10.0,
-        "prev_date": "2026-12-18"
-      },
-      "caption": "あすは雨の可能性が高い",
-      "score": 2.5,
-      "z": 2.5,
       "label": "いつもより大きな変化"
     },
     {
@@ -98,41 +98,22 @@
       "label": "いつもより大きな変化"
     },
     {
-      "slug": "tokyo-max-temp",
-      "name": "東京の最高気温",
-      "category": "自然",
-      "value_display": "11.3℃",
+      "slug": "elec-usage-tokyo",
+      "name": "東京エリアの電力使用率",
+      "category": "インフラ",
+      "value_display": "83%",
       "change": {
-        "type": "absolute",
+        "type": "percentage_point",
         "available": true,
-        "value": -6.8,
-        "display": "-6.8℃",
+        "value": -7.0,
+        "display": "-7.0pt",
         "direction": "down",
-        "prev_value": 18.1,
+        "prev_value": 90.0,
         "prev_date": "2026-12-18"
       },
-      "caption": "きょうの東京の最高気温",
-      "score": 1.9,
-      "z": 1.9,
-      "label": "いつもより大きな変化"
-    },
-    {
-      "slug": "fuji-temp",
-      "name": "富士山頂の気温",
-      "category": "自然",
-      "value_display": "-8.7℃",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 5.3,
-        "display": "+5.3℃",
-        "direction": "up",
-        "prev_value": -14.0,
-        "prev_date": "2026-12-18"
-      },
-      "caption": "氷点下。街とはまるで別世界",
-      "score": 1.81,
-      "z": 1.81,
+      "caption": "ピークは18:00〜19:00の見込み",
+      "score": 2.0,
+      "z": 2.0,
       "label": "いつもより大きな変化"
     },
     {
@@ -209,6 +190,25 @@
       "caption": "きょうの東京の日照時間（ここまでの積算）",
       "score": 1.25,
       "z": 1.25,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "fuji-temp",
+      "name": "富士山頂の気温",
+      "category": "自然",
+      "value_display": "-9.8℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 4.2,
+        "display": "+4.2℃",
+        "direction": "up",
+        "prev_value": -14.0,
+        "prev_date": "2026-12-18"
+      },
+      "caption": "氷点下。街とはまるで別世界",
+      "score": 1.12,
+      "z": 1.12,
       "label": "通常の範囲"
     },
     {
@@ -345,60 +345,60 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "rain-points",
-      "name": "雨が降った地点数",
+      "slug": "tokyo-max-temp",
+      "name": "東京の最高気温",
       "category": "自然",
-      "value_display": "59地点",
+      "value_display": "14.3℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -144,
-        "display": "-144地点",
+        "value": -3.8,
+        "display": "-3.8℃",
         "direction": "down",
-        "prev_value": 203,
+        "prev_value": 18.1,
         "prev_date": "2026-12-18"
       },
-      "caption": "きょう雨が降った地点",
-      "score": 0.16,
-      "z": 0.16,
+      "caption": "きょうの東京の最高気温",
+      "score": 0.42,
+      "z": 0.42,
       "label": "通常の範囲"
     },
     {
       "slug": "max-temp",
       "name": "全国最高気温",
       "category": "自然",
-      "value_display": "26.8℃",
+      "value_display": "27.8℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -0.6,
-        "display": "-0.6℃",
-        "direction": "down",
+        "value": 0.4,
+        "display": "+0.4℃",
+        "direction": "up",
         "prev_value": 27.4,
         "prev_date": "2026-12-18"
       },
       "caption": "北大東｜きょう日本でいちばん暑い",
       "score": 0.0,
-      "z": -0.17,
+      "z": -0.5,
       "label": "通常の範囲"
     },
     {
       "slug": "max-precip-24h",
       "name": "全国最大24時間降水量",
       "category": "自然",
-      "value_display": "83mm",
+      "value_display": "86mm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 12.0,
-        "display": "+12mm",
+        "value": 15.0,
+        "display": "+15mm",
         "direction": "up",
         "prev_value": 71.0,
         "prev_date": "2026-12-18"
       },
       "caption": "伊仙｜この24時間でいちばん降った",
       "score": 0.0,
-      "z": -0.88,
+      "z": -0.7,
       "label": "通常の範囲"
     },
     {
@@ -443,19 +443,19 @@
       "slug": "cold-points-0",
       "name": "0℃を下回った地点数",
       "category": "自然",
-      "value_display": "213地点",
+      "value_display": "215地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 40,
-        "display": "+40地点",
+        "value": 42,
+        "display": "+42地点",
         "direction": "up",
         "prev_value": 173,
         "prev_date": "2026-12-18"
       },
       "caption": "きょう0℃を下回った地点",
       "score": 0.0,
-      "z": -0.72,
+      "z": -0.66,
       "label": "通常の範囲"
     },
     {
@@ -473,6 +473,25 @@
         "prev_date": "2026-12-18"
       },
       "caption": "きょう一度も25℃を下回らなかった地点（熱帯夜）",
+      "score": 0.0,
+      "z": 0.0,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "rain-points",
+      "name": "雨が降った地点数",
+      "category": "自然",
+      "value_display": "85地点",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -118,
+        "display": "-118地点",
+        "direction": "down",
+        "prev_value": 203,
+        "prev_date": "2026-12-18"
+      },
+      "caption": "きょう雨が降った地点",
       "score": 0.0,
       "z": 0.0,
       "label": "通常の範囲"
@@ -834,25 +853,6 @@
         "prev_date": "2026-12-18"
       },
       "caption": "主要17ダムの平均貯水率（おおむね平年並み）",
-      "score": 0.0,
-      "z": -0.5,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "elec-usage-tokyo",
-      "name": "東京エリアの電力使用率",
-      "category": "インフラ",
-      "value_display": "88%",
-      "change": {
-        "type": "percentage_point",
-        "available": true,
-        "value": -2.0,
-        "display": "-2.0pt",
-        "direction": "down",
-        "prev_value": 90.0,
-        "prev_date": "2026-12-18"
-      },
-      "caption": "ピークは18:00〜19:00の見込み",
       "score": 0.0,
       "z": -0.5,
       "label": "通常の範囲"
