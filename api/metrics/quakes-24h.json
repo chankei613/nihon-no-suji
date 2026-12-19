@@ -8,14 +8,14 @@
     "name": "P2P地震情報 API（元データ：気象庁）",
     "url": "https://api.p2pquake.net/v2/history?codes=551"
   },
-  "updated_at": "2026-12-19T23:32:52+09:00",
+  "updated_at": "2026-12-20T03:45:49+09:00",
   "summary": {
-    "count": 109,
+    "count": 110,
     "first_date": "2026-09-02",
-    "last_date": "2026-12-19",
+    "last_date": "2026-12-20",
     "min_30d": 2,
-    "max_30d": 23,
-    "avg_30d": 7.63
+    "max_30d": 15,
+    "avg_30d": 7.2
   },
   "history": [
     {
@@ -453,6 +453,10 @@
     {
       "date": "2026-12-19",
       "value": 11
+    },
+    {
+      "date": "2026-12-20",
+      "value": 10
     }
   ],
   "latest_detail": {
@@ -467,10 +471,10 @@
       "depth": 10
     },
     "latest": {
-      "time": "2026-12-19T23:13:00+09:00",
-      "scale": 10,
-      "name": "沖縄本島近海",
-      "magnitude": 3.3,
+      "time": "2026-12-20T01:50:00+09:00",
+      "scale": 20,
+      "name": "群馬県北部",
+      "magnitude": 3.1,
       "depth": 10
     },
     "capped": false
