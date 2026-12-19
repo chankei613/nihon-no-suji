@@ -1,26 +1,7 @@
 {
-  "generated_at": "2026-12-19T17:30:07+09:00",
+  "generated_at": "2026-12-19T23:32:52+09:00",
   "date": "2026-12-19",
   "changes": [
-    {
-      "slug": "warned-municipalities",
-      "name": "気象警報が出ている市町村数",
-      "category": "防災",
-      "value_display": "10市町村",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 6,
-        "display": "+6市町村",
-        "direction": "up",
-        "prev_value": 4,
-        "prev_date": "2026-12-18"
-      },
-      "caption": "10市町村に気象警報",
-      "score": 5.0,
-      "z": 5.0,
-      "label": "かなり珍しい変化"
-    },
     {
       "slug": "tokyo-forecast-pop",
       "name": "東京のあしたの降水確率",
@@ -60,25 +41,6 @@
       "label": "いつもより大きな変化"
     },
     {
-      "slug": "quakes-24h",
-      "name": "地震回数（過去24時間・震度1以上）",
-      "category": "防災",
-      "value_display": "21回",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 8,
-        "display": "+8回",
-        "direction": "up",
-        "prev_value": 13,
-        "prev_date": "2026-12-18"
-      },
-      "caption": "最大は北海道東方沖の震度5強",
-      "score": 2.5,
-      "z": 2.5,
-      "label": "いつもより大きな変化"
-    },
-    {
       "slug": "tokyo-forecast-max",
       "name": "東京のあしたの最高気温",
       "category": "自然",
@@ -93,6 +55,25 @@
         "prev_date": "2026-12-18"
       },
       "caption": "あすは涼しい予想",
+      "score": 2.0,
+      "z": 2.0,
+      "label": "いつもより大きな変化"
+    },
+    {
+      "slug": "warned-municipalities",
+      "name": "気象警報が出ている市町村数",
+      "category": "防災",
+      "value_display": "1市町村",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -3,
+        "display": "-3市町村",
+        "direction": "down",
+        "prev_value": 4,
+        "prev_date": "2026-12-18"
+      },
+      "caption": "1市町村に気象警報",
       "score": 2.0,
       "z": 2.0,
       "label": "いつもより大きな変化"
@@ -117,6 +98,25 @@
       "label": "いつもより大きな変化"
     },
     {
+      "slug": "min-temp",
+      "name": "全国最低気温",
+      "category": "自然",
+      "value_display": "-14.9℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -7.0,
+        "display": "-7℃",
+        "direction": "down",
+        "prev_value": -7.9,
+        "prev_date": "2026-12-18"
+      },
+      "caption": "北見｜きょう日本でいちばん寒い",
+      "score": 1.82,
+      "z": 1.82,
+      "label": "いつもより大きな変化"
+    },
+    {
       "slug": "ice-day-points",
       "name": "真冬日（0℃以上にならなかった）地点数",
       "category": "自然",
@@ -133,25 +133,6 @@
       "caption": "きょう一度も0℃以上にならなかった地点（真冬日）",
       "score": 1.68,
       "z": 1.68,
-      "label": "いつもより大きな変化"
-    },
-    {
-      "slug": "min-humidity",
-      "name": "全国の最小湿度",
-      "category": "自然",
-      "value_display": "28%",
-      "change": {
-        "type": "percentage_point",
-        "available": true,
-        "value": 12.0,
-        "display": "+12.0pt",
-        "direction": "up",
-        "prev_value": 16.0,
-        "prev_date": "2026-12-18"
-      },
-      "caption": "川根本町｜全国でいちばん空気が乾いている",
-      "score": 1.5,
-      "z": 1.5,
       "label": "いつもより大きな変化"
     },
     {
@@ -193,22 +174,22 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "fuji-temp",
-      "name": "富士山頂の気温",
+      "slug": "min-humidity",
+      "name": "全国の最小湿度",
       "category": "自然",
-      "value_display": "-9.8℃",
+      "value_display": "27%",
       "change": {
-        "type": "absolute",
+        "type": "percentage_point",
         "available": true,
-        "value": 4.2,
-        "display": "+4.2℃",
+        "value": 11.0,
+        "display": "+11.0pt",
         "direction": "up",
-        "prev_value": -14.0,
+        "prev_value": 16.0,
         "prev_date": "2026-12-18"
       },
-      "caption": "氷点下。街とはまるで別世界",
-      "score": 1.12,
-      "z": 1.12,
+      "caption": "清水｜全国でいちばん空気が乾いている",
+      "score": 1.25,
+      "z": 1.25,
       "label": "通常の範囲"
     },
     {
@@ -228,25 +209,6 @@
       "caption": "奥｜激しい雨",
       "score": 1.09,
       "z": 1.09,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "min-temp",
-      "name": "全国最低気温",
-      "category": "自然",
-      "value_display": "-13.2℃",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -5.3,
-        "display": "-5.3℃",
-        "direction": "down",
-        "prev_value": -7.9,
-        "prev_date": "2026-12-18"
-      },
-      "caption": "陸別｜きょう日本でいちばん寒い",
-      "score": 1.05,
-      "z": 1.05,
       "label": "通常の範囲"
     },
     {
@@ -326,6 +288,25 @@
       "label": "通常の範囲"
     },
     {
+      "slug": "fuji-temp",
+      "name": "富士山頂の気温",
+      "category": "自然",
+      "value_display": "-10.7℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 3.3,
+        "display": "+3.3℃",
+        "direction": "up",
+        "prev_value": -14.0,
+        "prev_date": "2026-12-18"
+      },
+      "caption": "真冬並みの厳しい寒さ",
+      "score": 0.56,
+      "z": 0.56,
+      "label": "通常の範囲"
+    },
+    {
       "slug": "max-snow",
       "name": "全国最深積雪",
       "category": "自然",
@@ -364,6 +345,25 @@
       "label": "通常の範囲"
     },
     {
+      "slug": "cold-points-0",
+      "name": "0℃を下回った地点数",
+      "category": "自然",
+      "value_display": "244地点",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 71,
+        "display": "+71地点",
+        "direction": "up",
+        "prev_value": 173,
+        "prev_date": "2026-12-18"
+      },
+      "caption": "きょう0℃を下回った地点",
+      "score": 0.19,
+      "z": 0.19,
+      "label": "通常の範囲"
+    },
+    {
       "slug": "max-temp",
       "name": "全国最高気温",
       "category": "自然",
@@ -386,19 +386,19 @@
       "slug": "max-precip-24h",
       "name": "全国最大24時間降水量",
       "category": "自然",
-      "value_display": "86mm",
+      "value_display": "88.5mm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 15.0,
-        "display": "+15mm",
+        "value": 17.5,
+        "display": "+17.5mm",
         "direction": "up",
         "prev_value": 71.0,
         "prev_date": "2026-12-18"
       },
-      "caption": "伊仙｜この24時間でいちばん降った",
+      "caption": "中之島｜この24時間でいちばん降った",
       "score": 0.0,
-      "z": -0.7,
+      "z": -0.55,
       "label": "通常の範囲"
     },
     {
@@ -440,25 +440,6 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "cold-points-0",
-      "name": "0℃を下回った地点数",
-      "category": "自然",
-      "value_display": "215地点",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 42,
-        "display": "+42地点",
-        "direction": "up",
-        "prev_value": 173,
-        "prev_date": "2026-12-18"
-      },
-      "caption": "きょう0℃を下回った地点",
-      "score": 0.0,
-      "z": -0.66,
-      "label": "通常の範囲"
-    },
-    {
       "slug": "tropical-night-points",
       "name": "熱帯夜（25℃を下回らなかった）地点数",
       "category": "自然",
@@ -481,19 +462,19 @@
       "slug": "rain-points",
       "name": "雨が降った地点数",
       "category": "自然",
-      "value_display": "85地点",
+      "value_display": "124地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -118,
-        "display": "-118地点",
+        "value": -79,
+        "display": "-79地点",
         "direction": "down",
         "prev_value": 203,
         "prev_date": "2026-12-18"
       },
       "caption": "きょう雨が降った地点",
       "score": 0.0,
-      "z": 0.0,
+      "z": -0.4,
       "label": "通常の範囲"
     },
     {
@@ -519,19 +500,19 @@
       "slug": "max-wind",
       "name": "全国最大風速（10分平均）",
       "category": "自然",
-      "value_display": "21.2m/s",
+      "value_display": "22.4m/s",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -0.5,
-        "display": "-0.5m/s",
-        "direction": "down",
+        "value": 0.7,
+        "display": "+0.7m/s",
+        "direction": "up",
         "prev_value": 21.7,
         "prev_date": "2026-12-18"
       },
       "caption": "宗谷岬｜全国でいちばん風が強い（10分平均）",
       "score": 0.0,
-      "z": -1.35,
+      "z": -1.25,
       "label": "通常の範囲"
     },
     {
@@ -855,6 +836,25 @@
       "caption": "主要17ダムの平均貯水率（おおむね平年並み）",
       "score": 0.0,
       "z": -0.5,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "quakes-24h",
+      "name": "地震回数（過去24時間・震度1以上）",
+      "category": "防災",
+      "value_display": "11回",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -2,
+        "display": "-2回",
+        "direction": "down",
+        "prev_value": 13,
+        "prev_date": "2026-12-18"
+      },
+      "caption": "最大は福井県嶺北の震度3",
+      "score": 0.0,
+      "z": -1.0,
       "label": "通常の範囲"
     },
     {

@@ -8,14 +8,14 @@
     "name": "P2P地震情報 API（元データ：気象庁）",
     "url": "https://api.p2pquake.net/v2/history?codes=551"
   },
-  "updated_at": "2026-12-19T17:30:07+09:00",
+  "updated_at": "2026-12-19T23:32:52+09:00",
   "summary": {
     "count": 109,
     "first_date": "2026-09-02",
     "last_date": "2026-12-19",
     "min_30d": 2,
     "max_30d": 23,
-    "avg_30d": 7.97
+    "avg_30d": 7.63
   },
   "history": [
     {
@@ -452,25 +452,25 @@
     },
     {
       "date": "2026-12-19",
-      "value": 21
+      "value": 11
     }
   ],
   "latest_detail": {
-    "caption": "最大は北海道東方沖の震度5強",
+    "caption": "最大は福井県嶺北の震度3",
     "window_hours": 24,
-    "max_magnitude": 7.2,
+    "max_magnitude": 4,
     "strongest": {
-      "time": "2026-12-18T21:55:00+09:00",
-      "scale": 50,
-      "name": "北海道東方沖",
-      "magnitude": 7.2,
-      "depth": 40
+      "time": "2026-12-19T11:16:00+09:00",
+      "scale": 30,
+      "name": "福井県嶺北",
+      "magnitude": 4,
+      "depth": 10
     },
     "latest": {
-      "time": "2026-12-19T12:43:00+09:00",
+      "time": "2026-12-19T23:13:00+09:00",
       "scale": 10,
-      "name": "福井県嶺北",
-      "magnitude": 2.7,
+      "name": "沖縄本島近海",
+      "magnitude": 3.3,
       "depth": 10
     },
     "capped": false
