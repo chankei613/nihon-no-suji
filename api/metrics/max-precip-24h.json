@@ -8,15 +8,15 @@
     "name": "気象庁「最新の気象データ」",
     "url": "https://www.data.jma.go.jp/stats/data/mdrr/pre_rct/alltable/pre24h00_rct.csv"
   },
-  "updated_at": "2026-12-20T22:42:37+09:00",
+  "updated_at": "2026-12-21T03:46:22+09:00",
   "summary": {
-    "count": 110,
+    "count": 111,
     "first_date": "2026-09-02",
-    "last_date": "2026-12-20",
+    "last_date": "2026-12-21",
     "min_30d": 18.5,
     "max_30d": 312.5,
-    "avg_30d": 107.67,
-    "record_1st": 482.5,
+    "avg_30d": 106.43,
+    "record_1st": 394.0,
     "all_time_record": false
   },
   "history": [
@@ -459,13 +459,17 @@
     {
       "date": "2026-12-20",
       "value": 100.5
+    },
+    {
+      "date": "2026-12-21",
+      "value": 79.5
     }
   ],
   "latest_detail": {
-    "place": "中之島",
-    "pref": "鹿児島県",
-    "caption": "中之島｜この24時間でいちばん降った",
-    "record_1st": 482.5,
+    "place": "青ヶ島",
+    "pref": "東京都",
+    "caption": "青ヶ島｜この24時間でいちばん降った",
+    "record_1st": 394.0,
     "all_time_record": false
   }
 }
