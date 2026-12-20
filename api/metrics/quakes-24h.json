@@ -8,14 +8,14 @@
     "name": "P2P地震情報 API（元データ：気象庁）",
     "url": "https://api.p2pquake.net/v2/history?codes=551"
   },
-  "updated_at": "2026-12-20T10:22:33+09:00",
+  "updated_at": "2026-12-20T16:00:35+09:00",
   "summary": {
     "count": 110,
     "first_date": "2026-09-02",
     "last_date": "2026-12-20",
     "min_30d": 2,
     "max_30d": 15,
-    "avg_30d": 7.13
+    "avg_30d": 7.0
   },
   "history": [
     {
@@ -456,18 +456,18 @@
     },
     {
       "date": "2026-12-20",
-      "value": 8
+      "value": 4
     }
   ],
   "latest_detail": {
-    "caption": "最大は福井県嶺北の震度3",
+    "caption": "最大は群馬県北部の震度2",
     "window_hours": 24,
-    "max_magnitude": 4,
+    "max_magnitude": 3.3,
     "strongest": {
-      "time": "2026-12-19T11:16:00+09:00",
-      "scale": 30,
-      "name": "福井県嶺北",
-      "magnitude": 4,
+      "time": "2026-12-20T01:50:00+09:00",
+      "scale": 20,
+      "name": "群馬県北部",
+      "magnitude": 3.1,
       "depth": 10
     },
     "latest": {

@@ -1,7 +1,26 @@
 {
-  "generated_at": "2026-12-20T10:22:33+09:00",
+  "generated_at": "2026-12-20T16:00:35+09:00",
   "date": "2026-12-20",
   "changes": [
+    {
+      "slug": "warned-municipalities",
+      "name": "気象警報が出ている市町村数",
+      "category": "防災",
+      "value_display": "53市町村",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 52,
+        "display": "+52市町村",
+        "direction": "up",
+        "prev_value": 1,
+        "prev_date": "2026-12-19"
+      },
+      "caption": "53市町村に気象警報",
+      "score": 51.0,
+      "z": 51.0,
+      "label": "かなり珍しい変化"
+    },
     {
       "slug": "tokyo-forecast-min",
       "name": "東京のあしたの最低気温",
@@ -22,61 +41,42 @@
       "label": "かなり珍しい変化"
     },
     {
-      "slug": "warned-municipalities",
-      "name": "気象警報が出ている市町村数",
+      "slug": "quakes-24h",
+      "name": "地震回数（過去24時間・震度1以上）",
       "category": "防災",
-      "value_display": "5市町村",
+      "value_display": "4回",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 4,
-        "display": "+4市町村",
-        "direction": "up",
-        "prev_value": 1,
+        "value": -7,
+        "display": "-7回",
+        "direction": "down",
+        "prev_value": 11,
         "prev_date": "2026-12-19"
       },
-      "caption": "5市町村に気象警報",
-      "score": 3.0,
-      "z": 3.0,
+      "caption": "最大は群馬県北部の震度2",
+      "score": 4.0,
+      "z": 4.0,
       "label": "かなり珍しい変化"
     },
     {
       "slug": "rain-points",
       "name": "雨が降った地点数",
       "category": "自然",
-      "value_display": "434地点",
+      "value_display": "548地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 310,
-        "display": "+310地点",
+        "value": 424,
+        "display": "+424地点",
         "direction": "up",
         "prev_value": 124,
         "prev_date": "2026-12-19"
       },
       "caption": "きょう雨が降った地点",
-      "score": 2.09,
-      "z": 2.09,
-      "label": "いつもより大きな変化"
-    },
-    {
-      "slug": "elec-usage-tokyo",
-      "name": "東京エリアの電力使用率",
-      "category": "インフラ",
-      "value_display": "88%",
-      "change": {
-        "type": "percentage_point",
-        "available": true,
-        "value": 5.0,
-        "display": "+5.0pt",
-        "direction": "up",
-        "prev_value": 83.0,
-        "prev_date": "2026-12-19"
-      },
-      "caption": "ピークは18:00〜19:00の見込み",
-      "score": 1.0,
-      "z": 1.0,
-      "label": "通常の範囲"
+      "score": 3.31,
+      "z": 3.31,
+      "label": "かなり珍しい変化"
     },
     {
       "slug": "solar-share-tokyo",
@@ -136,6 +136,25 @@
       "label": "通常の範囲"
     },
     {
+      "slug": "fuji-temp",
+      "name": "富士山頂の気温",
+      "category": "自然",
+      "value_display": "-6.9℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 3.8,
+        "display": "+3.8℃",
+        "direction": "up",
+        "prev_value": -10.7,
+        "prev_date": "2026-12-19"
+      },
+      "caption": "氷点下。街とはまるで別世界",
+      "score": 0.8,
+      "z": 0.8,
+      "label": "通常の範囲"
+    },
+    {
       "slug": "tokyo-max-temp",
       "name": "東京の最高気温",
       "category": "自然",
@@ -171,25 +190,6 @@
       "caption": "1ドル＝162.1円（12月16日）",
       "score": 0.7,
       "z": 0.7,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "fuji-temp",
-      "name": "富士山頂の気温",
-      "category": "自然",
-      "value_display": "-7.1℃",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 3.6,
-        "display": "+3.6℃",
-        "direction": "up",
-        "prev_value": -10.7,
-        "prev_date": "2026-12-19"
-      },
-      "caption": "氷点下。街とはまるで別世界",
-      "score": 0.67,
-      "z": 0.67,
       "label": "通常の範囲"
     },
     {
@@ -250,22 +250,22 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "max-temp",
-      "name": "全国最高気温",
+      "slug": "cold-points-0",
+      "name": "0℃を下回った地点数",
       "category": "自然",
-      "value_display": "26.9℃",
+      "value_display": "330地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -0.9,
-        "display": "-0.9℃",
-        "direction": "down",
-        "prev_value": 27.8,
+        "value": 86,
+        "display": "+86地点",
+        "direction": "up",
+        "prev_value": 244,
         "prev_date": "2026-12-19"
       },
-      "caption": "南大東）｜きょう日本でいちばん暑い",
-      "score": 0.33,
-      "z": 0.33,
+      "caption": "きょう0℃を下回った地点",
+      "score": 0.45,
+      "z": 0.45,
       "label": "通常の範囲"
     },
     {
@@ -285,6 +285,25 @@
       "caption": "南鳥島25.3℃ と 陸別-19.6℃ の差",
       "score": 0.16,
       "z": 0.16,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "max-temp",
+      "name": "全国最高気温",
+      "category": "自然",
+      "value_display": "28.5℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 0.7,
+        "display": "+0.7℃",
+        "direction": "up",
+        "prev_value": 27.8,
+        "prev_date": "2026-12-19"
+      },
+      "caption": "北大東｜きょう日本でいちばん暑い",
+      "score": 0.0,
+      "z": 0.0,
       "label": "通常の範囲"
     },
     {
@@ -342,25 +361,6 @@
       "caption": "きょう30℃以上になった地点",
       "score": 0.0,
       "z": 0.0,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "cold-points-0",
-      "name": "0℃を下回った地点数",
-      "category": "自然",
-      "value_display": "288地点",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 44,
-        "display": "+44地点",
-        "direction": "up",
-        "prev_value": 244,
-        "prev_date": "2026-12-19"
-      },
-      "caption": "きょう0℃を下回った地点",
-      "score": 0.0,
-      "z": -0.68,
       "label": "通常の範囲"
     },
     {
@@ -481,19 +481,19 @@
       "slug": "min-pressure",
       "name": "全国の最低海面気圧",
       "category": "自然",
-      "value_display": "1008.8hPa",
+      "value_display": "1006.6hPa",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 3.0,
-        "display": "+3hPa",
+        "value": 0.8,
+        "display": "+0.8hPa",
         "direction": "up",
         "prev_value": 1005.8,
         "prev_date": "2026-12-19"
       },
       "caption": "潮岬｜全国でいちばん気圧が低い",
       "score": 0.0,
-      "z": -0.95,
+      "z": -1.95,
       "label": "通常の範囲"
     },
     {
@@ -839,20 +839,20 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "quakes-24h",
-      "name": "地震回数（過去24時間・震度1以上）",
-      "category": "防災",
-      "value_display": "8回",
+      "slug": "elec-usage-tokyo",
+      "name": "東京エリアの電力使用率",
+      "category": "インフラ",
+      "value_display": "86%",
       "change": {
-        "type": "absolute",
+        "type": "percentage_point",
         "available": true,
-        "value": -3,
-        "display": "-3回",
-        "direction": "down",
-        "prev_value": 11,
+        "value": 3.0,
+        "display": "+3.0pt",
+        "direction": "up",
+        "prev_value": 83.0,
         "prev_date": "2026-12-19"
       },
-      "caption": "最大は福井県嶺北の震度3",
+      "caption": "ピークは18:00〜19:00の見込み",
       "score": 0.0,
       "z": 0.0,
       "label": "通常の範囲"
