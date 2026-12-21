@@ -8,14 +8,14 @@
     "name": "気象庁「最新の気象データ」",
     "url": "https://www.data.jma.go.jp/stats/data/mdrr/tem_rct/alltable/mxtemsadext00_rct.csv"
   },
-  "updated_at": "2026-12-21T11:33:46+09:00",
+  "updated_at": "2026-12-21T18:36:14+09:00",
   "summary": {
     "count": 110,
     "first_date": "2026-09-03",
     "last_date": "2026-12-21",
-    "min_30d": 2.3,
+    "min_30d": 4.5,
     "max_30d": 21.9,
-    "avg_30d": 13.98,
+    "avg_30d": 14.05,
     "record_1st": 39.5,
     "year_extreme": false,
     "all_time_record": false
@@ -459,13 +459,15 @@
     },
     {
       "date": "2026-12-21",
-      "value": 2.3
+      "value": 4.5
     }
   ],
   "latest_detail": {
     "place": "東京",
     "pref": "東京都",
     "caption": "冬の寒さ",
+    "normal_diff": -6.9,
+    "station_prev_diff": -5.3,
     "record_1st": 39.5,
     "year_extreme": false,
     "all_time_record": false

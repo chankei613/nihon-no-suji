@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:33:46+09:00",
+  "generated_at": "2026-12-21T18:36:14+09:00",
   "date": "2026-12-21",
   "changes": [
     {
@@ -22,22 +22,60 @@
       "label": "かなり珍しい変化"
     },
     {
-      "slug": "rain-points",
-      "name": "雨が降った地点数",
+      "slug": "elec-usage-tokyo",
+      "name": "東京エリアの電力使用率",
+      "category": "インフラ",
+      "value_display": "95%",
+      "change": {
+        "type": "percentage_point",
+        "available": true,
+        "value": 12.0,
+        "display": "+12.0pt",
+        "direction": "up",
+        "prev_value": 83.0,
+        "prev_date": "2026-12-20"
+      },
+      "caption": "きょうは電力の余裕が少なめ",
+      "score": 4.5,
+      "z": 4.5,
+      "label": "かなり珍しい変化"
+    },
+    {
+      "slug": "fuji-temp",
+      "name": "富士山頂の気温",
       "category": "自然",
-      "value_display": "93地点",
+      "value_display": "-17℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -485,
-        "display": "-485地点",
+        "value": -8.7,
+        "display": "-8.7℃",
+        "direction": "down",
+        "prev_value": -8.3,
+        "prev_date": "2026-12-20"
+      },
+      "caption": "真冬並みの厳しい寒さ",
+      "score": 3.94,
+      "z": 3.94,
+      "label": "かなり珍しい変化"
+    },
+    {
+      "slug": "rain-points",
+      "name": "雨が降った地点数",
+      "category": "自然",
+      "value_display": "98地点",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -480,
+        "display": "-480地点",
         "direction": "down",
         "prev_value": 578,
         "prev_date": "2026-12-20"
       },
       "caption": "きょう雨が降った地点",
-      "score": 3.97,
-      "z": 3.97,
+      "score": 3.91,
+      "z": 3.91,
       "label": "かなり珍しい変化"
     },
     {
@@ -60,79 +98,22 @@
       "label": "かなり珍しい変化"
     },
     {
-      "slug": "elec-usage-tokyo",
-      "name": "東京エリアの電力使用率",
-      "category": "インフラ",
-      "value_display": "92%",
-      "change": {
-        "type": "percentage_point",
-        "available": true,
-        "value": 9.0,
-        "display": "+9.0pt",
-        "direction": "up",
-        "prev_value": 83.0,
-        "prev_date": "2026-12-20"
-      },
-      "caption": "ピークは9:00〜10:00の見込み",
-      "score": 3.0,
-      "z": 3.0,
-      "label": "かなり珍しい変化"
-    },
-    {
-      "slug": "fuji-temp",
-      "name": "富士山頂の気温",
-      "category": "自然",
-      "value_display": "-14.8℃",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -6.5,
-        "display": "-6.5℃",
-        "direction": "down",
-        "prev_value": -8.3,
-        "prev_date": "2026-12-20"
-      },
-      "caption": "真冬並みの厳しい寒さ",
-      "score": 2.56,
-      "z": 2.56,
-      "label": "いつもより大きな変化"
-    },
-    {
-      "slug": "tokyo-max-temp",
-      "name": "東京の最高気温",
-      "category": "自然",
-      "value_display": "2.3℃",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -7.5,
-        "display": "-7.5℃",
-        "direction": "down",
-        "prev_value": 9.8,
-        "prev_date": "2026-12-20"
-      },
-      "caption": "冬の寒さ",
-      "score": 2.37,
-      "z": 2.37,
-      "label": "いつもより大きな変化"
-    },
-    {
       "slug": "max-temp",
       "name": "全国最高気温",
       "category": "自然",
-      "value_display": "26.5℃",
+      "value_display": "26.6℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -2.0,
-        "display": "-2℃",
+        "value": -1.9,
+        "display": "-1.9℃",
         "direction": "down",
         "prev_value": 28.5,
         "prev_date": "2026-12-20"
       },
       "caption": "父島｜きょう日本でいちばん暑い",
-      "score": 2.17,
-      "z": 2.17,
+      "score": 2.0,
+      "z": 2.0,
       "label": "いつもより大きな変化"
     },
     {
@@ -172,6 +153,25 @@
       "score": 1.52,
       "z": 1.52,
       "label": "いつもより大きな変化"
+    },
+    {
+      "slug": "tokyo-max-temp",
+      "name": "東京の最高気温",
+      "category": "自然",
+      "value_display": "4.5℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -5.3,
+        "display": "-5.3℃",
+        "direction": "down",
+        "prev_value": 9.8,
+        "prev_date": "2026-12-20"
+      },
+      "caption": "冬の寒さ",
+      "score": 1.21,
+      "z": 1.21,
+      "label": "通常の範囲"
     },
     {
       "slug": "tokyo-forecast-max",
@@ -348,19 +348,19 @@
       "slug": "cold-points-0",
       "name": "0℃を下回った地点数",
       "category": "自然",
-      "value_display": "387地点",
+      "value_display": "393地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 19,
-        "display": "+19地点",
+        "value": 25,
+        "display": "+25地点",
         "direction": "up",
         "prev_value": 368,
         "prev_date": "2026-12-20"
       },
       "caption": "きょう0℃を下回った地点",
       "score": 0.0,
-      "z": -1.44,
+      "z": -1.25,
       "label": "通常の範囲"
     },
     {
@@ -804,57 +804,57 @@
       "slug": "dam-storage",
       "name": "主要ダムの貯水率",
       "category": "自然",
-      "value_display": "81.3%",
+      "value_display": "81.4%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 0.0,
-        "display": "+0.0pt",
-        "direction": "flat",
+        "value": 0.1,
+        "display": "+0.1pt",
+        "direction": "up",
         "prev_value": 81.3,
         "prev_date": "2026-12-20"
       },
       "caption": "主要17ダムの平均貯水率（おおむね平年並み）",
       "score": 0.0,
-      "z": -1.5,
+      "z": -1.0,
       "label": "通常の範囲"
     },
     {
       "slug": "solar-share-tokyo",
       "name": "東京エリアの太陽光発電シェア（ピーク）",
       "category": "インフラ",
-      "value_display": "4%",
+      "value_display": "8%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 2.0,
-        "display": "+2.0pt",
+        "value": 6.0,
+        "display": "+6.0pt",
         "direction": "up",
         "prev_value": 2.0,
         "prev_date": "2026-12-20"
       },
-      "caption": "きょうのピークで電力の4%を太陽光がまかなった",
+      "caption": "きょうのピークで電力の8%を太陽光がまかなった",
       "score": 0.0,
-      "z": -0.88,
+      "z": -0.38,
       "label": "通常の範囲"
     },
     {
       "slug": "quakes-24h",
       "name": "地震回数（過去24時間・震度1以上）",
       "category": "防災",
-      "value_display": "2回",
+      "value_display": "6回",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -3,
-        "display": "-3回",
-        "direction": "down",
+        "value": 1,
+        "display": "+1回",
+        "direction": "up",
         "prev_value": 5,
         "prev_date": "2026-12-20"
       },
-      "caption": "最大は宮城県北部の震度1",
+      "caption": "最大は千葉県東方沖の震度3",
       "score": 0.0,
-      "z": 0.0,
+      "z": -1.0,
       "label": "通常の範囲"
     },
     {
