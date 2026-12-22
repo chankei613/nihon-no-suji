@@ -8,14 +8,14 @@
     "name": "気象庁「最新の気象データ」",
     "url": "https://www.data.jma.go.jp/stats/data/mdrr/tem_rct/alltable/mntemsadext00_rct.csv"
   },
-  "updated_at": "2026-12-22T04:55:36+09:00",
+  "updated_at": "2026-12-22T11:21:48+09:00",
   "summary": {
     "count": 112,
     "first_date": "2026-09-02",
     "last_date": "2026-12-22",
     "min_30d": -27.1,
     "max_30d": -4.0,
-    "avg_30d": -14.57,
+    "avg_30d": -14.58,
     "record_1st": -33.2,
     "year_extreme": false,
     "all_time_record": false
@@ -467,13 +467,15 @@
     },
     {
       "date": "2026-12-22",
-      "value": -23.3
+      "value": -23.6
     }
   ],
   "latest_detail": {
     "place": "陸別",
     "pref": "北海道十勝地方",
     "caption": "陸別｜きょう日本でいちばん寒い",
+    "normal_diff": -6.9,
+    "station_prev_diff": 3.5,
     "record_1st": -33.2,
     "year_extreme": false,
     "all_time_record": false
