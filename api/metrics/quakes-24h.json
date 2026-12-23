@@ -8,14 +8,14 @@
     "name": "P2P地震情報 API（元データ：気象庁）",
     "url": "https://api.p2pquake.net/v2/history?codes=551"
   },
-  "updated_at": "2026-12-23T19:46:36+09:00",
+  "updated_at": "2026-12-24T03:09:25+09:00",
   "summary": {
-    "count": 113,
+    "count": 114,
     "first_date": "2026-09-02",
-    "last_date": "2026-12-23",
+    "last_date": "2026-12-24",
     "min_30d": 1,
     "max_30d": 15,
-    "avg_30d": 6.27
+    "avg_30d": 6.13
   },
   "history": [
     {
@@ -469,24 +469,28 @@
     {
       "date": "2026-12-23",
       "value": 1
+    },
+    {
+      "date": "2026-12-24",
+      "value": 4
     }
   ],
   "latest_detail": {
-    "caption": "最大は茨城県南部の震度1",
+    "caption": "最大は茨城県沖の震度1",
     "window_hours": 24,
-    "max_magnitude": 3.3,
+    "max_magnitude": 3,
     "strongest": {
-      "time": "2026-12-22T21:01:00+09:00",
+      "time": "2026-12-24T00:11:00+09:00",
       "scale": 10,
-      "name": "茨城県南部",
-      "magnitude": 3.3,
+      "name": "茨城県沖",
+      "magnitude": 3,
       "depth": 50
     },
     "latest": {
-      "time": "2026-12-22T21:01:00+09:00",
+      "time": "2026-12-24T00:11:00+09:00",
       "scale": 10,
-      "name": "茨城県南部",
-      "magnitude": 3.3,
+      "name": "茨城県沖",
+      "magnitude": 3,
       "depth": 50
     },
     "capped": false
