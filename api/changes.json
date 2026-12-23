@@ -1,7 +1,26 @@
 {
-  "generated_at": "2026-12-23T11:50:56+09:00",
+  "generated_at": "2026-12-23T19:46:36+09:00",
   "date": "2026-12-23",
   "changes": [
+    {
+      "slug": "fuji-temp",
+      "name": "富士山頂の気温",
+      "category": "自然",
+      "value_display": "-8.2℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 10.1,
+        "display": "+10.1℃",
+        "direction": "up",
+        "prev_value": -18.3,
+        "prev_date": "2026-12-22"
+      },
+      "caption": "氷点下。街とはまるで別世界",
+      "score": 4.81,
+      "z": 4.81,
+      "label": "かなり珍しい変化"
+    },
     {
       "slug": "usd-jpy",
       "name": "ドル円レート",
@@ -60,6 +79,25 @@
       "label": "いつもより大きな変化"
     },
     {
+      "slug": "tokyo-forecast-pop",
+      "name": "東京のあしたの降水確率",
+      "category": "自然",
+      "value_display": "70%",
+      "change": {
+        "type": "percentage_point",
+        "available": true,
+        "value": 50.0,
+        "display": "+50.0pt",
+        "direction": "up",
+        "prev_value": 20.0,
+        "prev_date": "2026-12-22"
+      },
+      "caption": "あすは雨の可能性が高い",
+      "score": 1.5,
+      "z": 1.5,
+      "label": "いつもより大きな変化"
+    },
+    {
       "slug": "ice-day-points",
       "name": "真冬日（0℃以上にならなかった）地点数",
       "category": "自然",
@@ -79,25 +117,6 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "fuji-temp",
-      "name": "富士山頂の気温",
-      "category": "自然",
-      "value_display": "-14.8℃",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 3.5,
-        "display": "+3.5℃",
-        "direction": "up",
-        "prev_value": -18.3,
-        "prev_date": "2026-12-22"
-      },
-      "caption": "真冬並みの厳しい寒さ",
-      "score": 0.69,
-      "z": 0.69,
-      "label": "通常の範囲"
-    },
-    {
       "slug": "solar-share-tokyo",
       "name": "東京エリアの太陽光発電シェア（ピーク）",
       "category": "インフラ",
@@ -114,25 +133,6 @@
       "caption": "きょうのピークで電力の16%を太陽光がまかなった",
       "score": 0.62,
       "z": 0.62,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "tokyo-forecast-pop",
-      "name": "東京のあしたの降水確率",
-      "category": "自然",
-      "value_display": "50%",
-      "change": {
-        "type": "percentage_point",
-        "available": true,
-        "value": 30.0,
-        "display": "+30.0pt",
-        "direction": "up",
-        "prev_value": 20.0,
-        "prev_date": "2026-12-22"
-      },
-      "caption": "あすは所により雨",
-      "score": 0.5,
-      "z": 0.5,
       "label": "通常の範囲"
     },
     {
@@ -158,38 +158,38 @@
       "slug": "cold-points-0",
       "name": "0℃を下回った地点数",
       "category": "自然",
-      "value_display": "386地点",
+      "value_display": "388地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -68,
-        "display": "-68地点",
+        "value": -66,
+        "display": "-66地点",
         "direction": "down",
         "prev_value": 454,
         "prev_date": "2026-12-22"
       },
       "caption": "きょう0℃を下回った地点",
-      "score": 0.1,
-      "z": 0.1,
+      "score": 0.03,
+      "z": 0.03,
       "label": "通常の範囲"
     },
     {
       "slug": "max-temp",
       "name": "全国最高気温",
       "category": "自然",
-      "value_display": "24.2℃",
+      "value_display": "24.6℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -0.6,
-        "display": "-0.6℃",
+        "value": -0.2,
+        "display": "-0.2℃",
         "direction": "down",
         "prev_value": 24.8,
         "prev_date": "2026-12-22"
       },
       "caption": "父島｜きょう日本でいちばん暑い",
       "score": 0.0,
-      "z": -0.17,
+      "z": -0.83,
       "label": "通常の範囲"
     },
     {
@@ -215,38 +215,38 @@
       "slug": "tokyo-max-temp",
       "name": "東京の最高気温",
       "category": "自然",
-      "value_display": "8.2℃",
+      "value_display": "9.4℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -2.2,
-        "display": "-2.2℃",
+        "value": -1.0,
+        "display": "-1℃",
         "direction": "down",
         "prev_value": 10.4,
         "prev_date": "2026-12-22"
       },
       "caption": "冬の寒さ",
       "score": 0.0,
-      "z": -0.42,
+      "z": -1.0,
       "label": "通常の範囲"
     },
     {
       "slug": "max-precip-24h",
       "name": "全国最大24時間降水量",
       "category": "自然",
-      "value_display": "34.5mm",
+      "value_display": "43mm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -15.0,
-        "display": "-15mm",
+        "value": -6.5,
+        "display": "-6.5mm",
         "direction": "down",
         "prev_value": 49.5,
         "prev_date": "2026-12-22"
       },
       "caption": "鏡原｜この24時間でいちばん降った",
       "score": 0.0,
-      "z": -0.76,
+      "z": -1.33,
       "label": "通常の範囲"
     },
     {
@@ -310,19 +310,19 @@
       "slug": "rain-points",
       "name": "雨が降った地点数",
       "category": "自然",
-      "value_display": "25地点",
+      "value_display": "78地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 8,
-        "display": "+8地点",
+        "value": 61,
+        "display": "+61地点",
         "direction": "up",
         "prev_value": 17,
         "prev_date": "2026-12-22"
       },
       "caption": "きょう雨が降った地点",
       "score": 0.0,
-      "z": -1.13,
+      "z": -0.57,
       "label": "通常の範囲"
     },
     {
@@ -348,19 +348,19 @@
       "slug": "max-precip-3h",
       "name": "全国最大3時間降水量",
       "category": "自然",
-      "value_display": "7.5mm",
+      "value_display": "11mm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -4.5,
-        "display": "-4.5mm",
+        "value": -1.0,
+        "display": "-1mm",
         "direction": "down",
         "prev_value": 12.0,
         "prev_date": "2026-12-22"
       },
-      "caption": "鼠ケ関｜この3時間でいちばん激しく降った",
+      "caption": "藤坂峠｜この3時間でいちばん激しく降った",
       "score": 0.0,
-      "z": -1.12,
+      "z": -1.53,
       "label": "通常の範囲"
     },
     {
@@ -415,7 +415,7 @@
         "prev_value": 13.0,
         "prev_date": "2026-12-22"
       },
-      "caption": "12月25日ごろがいちばん暑くなりそう",
+      "caption": "12月29日ごろがいちばん暑くなりそう",
       "score": 0.0,
       "z": 0.0,
       "label": "通常の範囲"
@@ -424,19 +424,19 @@
       "slug": "min-pressure",
       "name": "全国の最低海面気圧",
       "category": "自然",
-      "value_display": "1016.9hPa",
+      "value_display": "1013.7hPa",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0.2,
-        "display": "+0.2hPa",
-        "direction": "up",
+        "value": -3.0,
+        "display": "-3hPa",
+        "direction": "down",
         "prev_value": 1016.7,
         "prev_date": "2026-12-22"
       },
-      "caption": "日田｜全国でいちばん気圧が低い",
+      "caption": "彦根｜全国でいちばん気圧が低い",
       "score": 0.0,
-      "z": -2.09,
+      "z": -0.82,
       "label": "通常の範囲"
     },
     {
@@ -842,17 +842,17 @@
       "slug": "quakes-24h",
       "name": "地震回数（過去24時間・震度1以上）",
       "category": "防災",
-      "value_display": "2回",
+      "value_display": "1回",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -2,
-        "display": "-2回",
+        "value": -3,
+        "display": "-3回",
         "direction": "down",
         "prev_value": 4,
         "prev_date": "2026-12-22"
       },
-      "caption": "最大は熊本県熊本地方の震度2",
+      "caption": "最大は茨城県南部の震度1",
       "score": 0.0,
       "z": 0.0,
       "label": "通常の範囲"
