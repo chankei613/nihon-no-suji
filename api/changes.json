@@ -1,24 +1,43 @@
 {
-  "generated_at": "2026-12-24T08:27:34+09:00",
+  "generated_at": "2026-12-24T12:39:49+09:00",
   "date": "2026-12-24",
   "changes": [
     {
       "slug": "cold-points-0",
       "name": "0℃を下回った地点数",
       "category": "自然",
-      "value_display": "86地点",
+      "value_display": "102地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -302,
-        "display": "-302地点",
+        "value": -286,
+        "display": "-286地点",
         "direction": "down",
         "prev_value": 388,
         "prev_date": "2026-12-23"
       },
       "caption": "きょう0℃を下回った地点",
-      "score": 7.65,
-      "z": 7.65,
+      "score": 7.13,
+      "z": 7.13,
+      "label": "かなり珍しい変化"
+    },
+    {
+      "slug": "quakes-24h",
+      "name": "地震回数（過去24時間・震度1以上）",
+      "category": "防災",
+      "value_display": "9回",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 8,
+        "display": "+8回",
+        "direction": "up",
+        "prev_value": 1,
+        "prev_date": "2026-12-23"
+      },
+      "caption": "最大は愛媛県南予の震度2",
+      "score": 5.0,
+      "z": 5.0,
       "label": "かなり珍しい変化"
     },
     {
@@ -38,25 +57,6 @@
       "caption": "きょう一度も0℃以上にならなかった地点（真冬日）",
       "score": 4.54,
       "z": 4.54,
-      "label": "かなり珍しい変化"
-    },
-    {
-      "slug": "usd-jpy",
-      "name": "ドル円レート",
-      "category": "経済",
-      "value_display": "161.74円",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 0.6,
-        "display": "+0.6円",
-        "direction": "up",
-        "prev_value": 161.14,
-        "prev_date": "2026-12-18"
-      },
-      "caption": "1ドル＝161.74円（12月21日）",
-      "score": 4.3,
-      "z": 4.3,
       "label": "かなり珍しい変化"
     },
     {
@@ -117,25 +117,6 @@
       "label": "かなり珍しい変化"
     },
     {
-      "slug": "quakes-24h",
-      "name": "地震回数（過去24時間・震度1以上）",
-      "category": "防災",
-      "value_display": "7回",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 6,
-        "display": "+6回",
-        "direction": "up",
-        "prev_value": 1,
-        "prev_date": "2026-12-23"
-      },
-      "caption": "最大は岩手県沖の震度1",
-      "score": 3.0,
-      "z": 3.0,
-      "label": "かなり珍しい変化"
-    },
-    {
       "slug": "max-precip-3h",
       "name": "全国最大3時間降水量",
       "category": "自然",
@@ -155,79 +136,174 @@
       "label": "いつもより大きな変化"
     },
     {
-      "slug": "min-humidity",
-      "name": "全国の最小湿度",
+      "slug": "tokyo-sunshine-hours",
+      "name": "東京の日照時間",
       "category": "自然",
-      "value_display": "47%",
-      "change": {
-        "type": "percentage_point",
-        "available": true,
-        "value": 17.0,
-        "display": "+17.0pt",
-        "direction": "up",
-        "prev_value": 30.0,
-        "prev_date": "2026-12-23"
-      },
-      "caption": "島原｜全国でいちばん空気が乾いている",
-      "score": 2.0,
-      "z": 2.0,
-      "label": "いつもより大きな変化"
-    },
-    {
-      "slug": "max-temp",
-      "name": "全国最高気温",
-      "category": "自然",
-      "value_display": "22.9℃",
+      "value_display": "1時間00分",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -1.7,
-        "display": "-1.7℃",
-        "direction": "down",
-        "prev_value": 24.6,
+        "value": 60,
+        "display": "+60分",
+        "direction": "up",
+        "prev_value": 0,
         "prev_date": "2026-12-23"
       },
-      "caption": "伊原間｜きょう日本でいちばん暑い",
+      "caption": "きょうの東京の日照時間（ここまでの積算）",
       "score": 1.5,
       "z": 1.5,
       "label": "いつもより大きな変化"
     },
     {
-      "slug": "min-pressure",
-      "name": "全国の最低海面気圧",
+      "slug": "max-precip-1h",
+      "name": "全国最大1時間降水量",
       "category": "自然",
-      "value_display": "1,008hPa",
+      "value_display": "16mm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -5.7,
-        "display": "-5.7hPa",
+        "value": 10.5,
+        "display": "+10.5mm",
+        "direction": "up",
+        "prev_value": 5.5,
+        "prev_date": "2026-12-23"
+      },
+      "caption": "諏訪之瀬島｜この1時間でいちばん降った",
+      "score": 1.11,
+      "z": 1.11,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "min-pressure",
+      "name": "全国の最低海面気圧",
+      "category": "自然",
+      "value_display": "1006.1hPa",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -7.6,
+        "display": "-7.6hPa",
         "direction": "down",
         "prev_value": 1013.7,
         "prev_date": "2026-12-23"
       },
-      "caption": "大島｜全国でいちばん気圧が低い",
-      "score": 0.27,
-      "z": 0.27,
+      "caption": "釧路｜全国でいちばん気圧が低い",
+      "score": 1.09,
+      "z": 1.09,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "max-wind",
+      "name": "全国最大風速（10分平均）",
+      "category": "自然",
+      "value_display": "18.3m/s",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 4.9,
+        "display": "+4.9m/s",
+        "direction": "up",
+        "prev_value": 13.4,
+        "prev_date": "2026-12-23"
+      },
+      "caption": "奥日光｜全国でいちばん風が強い（10分平均）",
+      "score": 1.0,
+      "z": 1.0,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "solar-share-tokyo",
+      "name": "東京エリアの太陽光発電シェア（ピーク）",
+      "category": "インフラ",
+      "value_display": "35%",
+      "change": {
+        "type": "percentage_point",
+        "available": true,
+        "value": 19.0,
+        "display": "+19.0pt",
+        "direction": "up",
+        "prev_value": 16.0,
+        "prev_date": "2026-12-23"
+      },
+      "caption": "きょうのピークで電力の35%を太陽光がまかなった",
+      "score": 1.0,
+      "z": 1.0,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "rain-points",
+      "name": "雨が降った地点数",
+      "category": "自然",
+      "value_display": "218地点",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 140,
+        "display": "+140地点",
+        "direction": "up",
+        "prev_value": 78,
+        "prev_date": "2026-12-23"
+      },
+      "caption": "きょう雨が降った地点",
+      "score": 0.26,
+      "z": 0.26,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "usd-jpy",
+      "name": "ドル円レート",
+      "category": "経済",
+      "value_display": "161.53円",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -0.21,
+        "display": "-0.21円",
+        "direction": "down",
+        "prev_value": 161.74,
+        "prev_date": "2026-12-21"
+      },
+      "caption": "1ドル＝161.53円（12月22日）",
+      "score": 0.2,
+      "z": 0.2,
       "label": "通常の範囲"
     },
     {
       "slug": "tokyo-max-temp",
       "name": "東京の最高気温",
       "category": "自然",
-      "value_display": "6.7℃",
+      "value_display": "12.7℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -2.7,
-        "display": "-2.7℃",
-        "direction": "down",
+        "value": 3.3,
+        "display": "+3.3℃",
+        "direction": "up",
         "prev_value": 9.4,
         "prev_date": "2026-12-23"
       },
-      "caption": "冬の寒さ",
+      "caption": "きょうの東京の最高気温",
+      "score": 0.15,
+      "z": 0.15,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "max-temp",
+      "name": "全国最高気温",
+      "category": "自然",
+      "value_display": "24.8℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 0.2,
+        "display": "+0.2℃",
+        "direction": "up",
+        "prev_value": 24.6,
+        "prev_date": "2026-12-23"
+      },
+      "caption": "父島｜きょう日本でいちばん暑い",
       "score": 0.0,
-      "z": 0.0,
+      "z": -0.83,
       "label": "通常の範囲"
     },
     {
@@ -307,63 +383,6 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "tokyo-sunshine-hours",
-      "name": "東京の日照時間",
-      "category": "自然",
-      "value_display": "0時間00分",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 0,
-        "display": "±0分",
-        "direction": "flat",
-        "prev_value": 0,
-        "prev_date": "2026-12-23"
-      },
-      "caption": "きょうはまだ日照なし",
-      "score": 0.0,
-      "z": -1.0,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "rain-points",
-      "name": "雨が降った地点数",
-      "category": "自然",
-      "value_display": "177地点",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 99,
-        "display": "+99地点",
-        "direction": "up",
-        "prev_value": 78,
-        "prev_date": "2026-12-23"
-      },
-      "caption": "きょう雨が降った地点",
-      "score": 0.0,
-      "z": -0.15,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "max-precip-1h",
-      "name": "全国最大1時間降水量",
-      "category": "自然",
-      "value_display": "9mm",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 3.5,
-        "display": "+3.5mm",
-        "direction": "up",
-        "prev_value": 5.5,
-        "prev_date": "2026-12-23"
-      },
-      "caption": "酒田大沢｜この1時間でいちばん降った",
-      "score": 0.0,
-      "z": -0.5,
-      "label": "通常の範囲"
-    },
-    {
       "slug": "tokyo-forecast-min",
       "name": "東京のあしたの最低気温",
       "category": "自然",
@@ -421,22 +440,22 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "max-wind",
-      "name": "全国最大風速（10分平均）",
+      "slug": "min-humidity",
+      "name": "全国の最小湿度",
       "category": "自然",
-      "value_display": "14.4m/s",
+      "value_display": "31%",
       "change": {
-        "type": "absolute",
+        "type": "percentage_point",
         "available": true,
         "value": 1.0,
-        "display": "+1m/s",
+        "display": "+1.0pt",
         "direction": "up",
-        "prev_value": 13.4,
+        "prev_value": 30.0,
         "prev_date": "2026-12-23"
       },
-      "caption": "相川｜全国でいちばん風が強い（10分平均）",
+      "caption": "河口湖｜全国でいちばん空気が乾いている",
       "score": 0.0,
-      "z": -1.05,
+      "z": -1.0,
       "label": "通常の範囲"
     },
     {
@@ -836,25 +855,6 @@
       "caption": "ピークは9:00〜10:00の見込み",
       "score": 0.0,
       "z": -1.5,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "solar-share-tokyo",
-      "name": "東京エリアの太陽光発電シェア（ピーク）",
-      "category": "インフラ",
-      "value_display": "8%",
-      "change": {
-        "type": "percentage_point",
-        "available": true,
-        "value": -8.0,
-        "display": "-8.0pt",
-        "direction": "down",
-        "prev_value": 16.0,
-        "prev_date": "2026-12-23"
-      },
-      "caption": "きょうのピークで電力の8%を太陽光がまかなった",
-      "score": 0.0,
-      "z": -0.12,
       "label": "通常の範囲"
     },
     {

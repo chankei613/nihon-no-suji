@@ -8,14 +8,14 @@
     "name": "P2P地震情報 API（元データ：気象庁）",
     "url": "https://api.p2pquake.net/v2/history?codes=551"
   },
-  "updated_at": "2026-12-24T08:27:34+09:00",
+  "updated_at": "2026-12-24T12:39:49+09:00",
   "summary": {
     "count": 114,
     "first_date": "2026-09-02",
     "last_date": "2026-12-24",
     "min_30d": 1,
     "max_30d": 15,
-    "avg_30d": 6.23
+    "avg_30d": 6.3
   },
   "history": [
     {
@@ -472,26 +472,26 @@
     },
     {
       "date": "2026-12-24",
-      "value": 7
+      "value": 9
     }
   ],
   "latest_detail": {
-    "caption": "最大は岩手県沖の震度1",
+    "caption": "最大は愛媛県南予の震度2",
     "window_hours": 24,
-    "max_magnitude": 3.6,
+    "max_magnitude": 4,
     "strongest": {
-      "time": "2026-12-24T07:23:00+09:00",
-      "scale": 10,
-      "name": "岩手県沖",
-      "magnitude": 3.6,
-      "depth": 50
+      "time": "2026-12-24T10:55:00+09:00",
+      "scale": 20,
+      "name": "愛媛県南予",
+      "magnitude": 4,
+      "depth": 40
     },
     "latest": {
-      "time": "2026-12-24T07:23:00+09:00",
-      "scale": 10,
-      "name": "岩手県沖",
-      "magnitude": 3.6,
-      "depth": 50
+      "time": "2026-12-24T10:55:00+09:00",
+      "scale": 20,
+      "name": "愛媛県南予",
+      "magnitude": 4,
+      "depth": 40
     },
     "capped": false
   }
