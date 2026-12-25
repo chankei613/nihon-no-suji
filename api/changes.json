@@ -1,62 +1,43 @@
 {
-  "generated_at": "2026-12-25T15:53:13+09:00",
-  "date": "2026-12-25",
+  "generated_at": "2026-12-26T00:05:59+09:00",
+  "date": "2026-12-26",
   "changes": [
     {
       "slug": "warned-municipalities",
       "name": "気象警報が出ている市町村数",
       "category": "防災",
-      "value_display": "12市町村",
+      "value_display": "84市町村",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 12,
-        "display": "+12市町村",
+        "value": 84,
+        "display": "+84市町村",
         "direction": "up",
         "prev_value": 0,
         "prev_date": "2026-12-24"
       },
-      "caption": "12市町村に気象警報",
-      "score": 11.0,
-      "z": 11.0,
-      "label": "かなり珍しい変化"
-    },
-    {
-      "slug": "fuji-temp",
-      "name": "富士山頂の気温",
-      "category": "自然",
-      "value_display": "-3.7℃",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 10.2,
-        "display": "+10.2℃",
-        "direction": "up",
-        "prev_value": -13.9,
-        "prev_date": "2026-12-24"
-      },
-      "caption": "氷点下。街とはまるで別世界",
-      "score": 4.56,
-      "z": 4.56,
+      "caption": "84市町村に気象警報",
+      "score": 83.0,
+      "z": 83.0,
       "label": "かなり珍しい変化"
     },
     {
       "slug": "min-pressure",
       "name": "全国の最低海面気圧",
       "category": "自然",
-      "value_display": "992.4hPa",
+      "value_display": "984.1hPa",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -13.7,
-        "display": "-13.7hPa",
+        "value": -22.0,
+        "display": "-22hPa",
         "direction": "down",
         "prev_value": 1006.1,
         "prev_date": "2026-12-24"
       },
-      "caption": "大島｜全国でいちばん気圧が低い",
-      "score": 3.58,
-      "z": 3.58,
+      "caption": "浦河｜台風や発達した低気圧が近い",
+      "score": 7.04,
+      "z": 7.04,
       "label": "かなり珍しい変化"
     },
     {
@@ -77,25 +58,6 @@
       "score": 3.15,
       "z": 3.15,
       "label": "かなり珍しい変化"
-    },
-    {
-      "slug": "tokyo-forecast-pop",
-      "name": "東京のあしたの降水確率",
-      "category": "自然",
-      "value_display": "20%",
-      "change": {
-        "type": "percentage_point",
-        "available": true,
-        "value": -70.0,
-        "display": "-70.0pt",
-        "direction": "down",
-        "prev_value": 90.0,
-        "prev_date": "2026-12-24"
-      },
-      "caption": "あすは雨の心配は少ない",
-      "score": 2.5,
-      "z": 2.5,
-      "label": "いつもより大きな変化"
     },
     {
       "slug": "solar-share-tokyo",
@@ -133,25 +95,6 @@
       "caption": "冬の寒さ",
       "score": 2.1,
       "z": 2.1,
-      "label": "いつもより大きな変化"
-    },
-    {
-      "slug": "quakes-24h",
-      "name": "地震回数（過去24時間・震度1以上）",
-      "category": "防災",
-      "value_display": "6回",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -5,
-        "display": "-5回",
-        "direction": "down",
-        "prev_value": 11,
-        "prev_date": "2026-12-24"
-      },
-      "caption": "最大は神奈川県東部の震度3",
-      "score": 2.0,
-      "z": 2.0,
       "label": "いつもより大きな変化"
     },
     {
@@ -269,25 +212,6 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "min-humidity",
-      "name": "全国の最小湿度",
-      "category": "自然",
-      "value_display": "40%",
-      "change": {
-        "type": "percentage_point",
-        "available": true,
-        "value": 9.0,
-        "display": "+9.0pt",
-        "direction": "up",
-        "prev_value": 31.0,
-        "prev_date": "2026-12-24"
-      },
-      "caption": "えりも岬｜全国でいちばん空気が乾いている",
-      "score": 0.75,
-      "z": 0.75,
-      "label": "通常の範囲"
-    },
-    {
       "slug": "national-temp-spread",
       "name": "全国の気温差（最も暑い地点と寒い地点）",
       "category": "自然",
@@ -304,6 +228,25 @@
       "caption": "南鳥島25.9℃ と 生田原-16.8℃ の差",
       "score": 0.59,
       "z": 0.59,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "fuji-temp",
+      "name": "富士山頂の気温",
+      "category": "自然",
+      "value_display": "-10.6℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 3.3,
+        "display": "+3.3℃",
+        "direction": "up",
+        "prev_value": -13.9,
+        "prev_date": "2026-12-24"
+      },
+      "caption": "真冬並みの厳しい寒さ",
+      "score": 0.25,
+      "z": 0.25,
       "label": "通常の範囲"
     },
     {
@@ -405,19 +348,19 @@
       "slug": "tropical-night-points",
       "name": "熱帯夜（25℃を下回らなかった）地点数",
       "category": "自然",
-      "value_display": "1地点",
+      "value_display": "2地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0,
-        "display": "±0地点",
-        "direction": "flat",
+        "value": 1,
+        "display": "+1地点",
+        "direction": "up",
         "prev_value": 1,
         "prev_date": "2026-12-24"
       },
       "caption": "きょう一度も25℃を下回らなかった地点（熱帯夜）",
       "score": 0.0,
-      "z": -1.0,
+      "z": 0.0,
       "label": "通常の範囲"
     },
     {
@@ -443,19 +386,19 @@
       "slug": "tokyo-forecast-max",
       "name": "東京のあしたの最高気温",
       "category": "自然",
-      "value_display": "9℃",
+      "value_display": "8℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 3.0,
-        "display": "+3℃",
-        "direction": "up",
-        "prev_value": 6.0,
-        "prev_date": "2026-12-24"
+        "value": -1.0,
+        "display": "-1℃",
+        "direction": "down",
+        "prev_value": 9.0,
+        "prev_date": "2026-12-25"
       },
       "caption": "あすは涼しい予想",
       "score": 0.0,
-      "z": 0.0,
+      "z": -1.0,
       "label": "通常の範囲"
     },
     {
@@ -470,7 +413,7 @@
         "display": "±0℃",
         "direction": "flat",
         "prev_value": 5.0,
-        "prev_date": "2026-12-24"
+        "prev_date": "2026-12-25"
       },
       "caption": "あすの東京の最低気温の予想",
       "score": 0.0,
@@ -485,34 +428,72 @@
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 1.0,
-        "display": "+1℃",
-        "direction": "up",
-        "prev_value": 12.0,
-        "prev_date": "2026-12-24"
+        "value": 0.0,
+        "display": "±0℃",
+        "direction": "flat",
+        "prev_value": 13.0,
+        "prev_date": "2026-12-25"
       },
       "caption": "12月29日ごろがいちばん暑くなりそう",
       "score": 0.0,
-      "z": 0.0,
+      "z": -1.0,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "tokyo-forecast-pop",
+      "name": "東京のあしたの降水確率",
+      "category": "自然",
+      "value_display": "20%",
+      "change": {
+        "type": "percentage_point",
+        "available": true,
+        "value": 0.0,
+        "display": "+0.0pt",
+        "direction": "flat",
+        "prev_value": 20.0,
+        "prev_date": "2026-12-25"
+      },
+      "caption": "あすは雨の心配は少ない",
+      "score": 0.0,
+      "z": -1.0,
       "label": "通常の範囲"
     },
     {
       "slug": "max-wind",
       "name": "全国最大風速（10分平均）",
       "category": "自然",
-      "value_display": "16.9m/s",
+      "value_display": "22.2m/s",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -2.1,
-        "display": "-2.1m/s",
-        "direction": "down",
+        "value": 3.2,
+        "display": "+3.2m/s",
+        "direction": "up",
         "prev_value": 19.0,
         "prev_date": "2026-12-24"
       },
-      "caption": "所野｜全国でいちばん風が強い（10分平均）",
+      "caption": "えりも岬｜全国でいちばん風が強い（10分平均）",
       "score": 0.0,
-      "z": -0.59,
+      "z": 0.0,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "min-humidity",
+      "name": "全国の最小湿度",
+      "category": "自然",
+      "value_display": "33%",
+      "change": {
+        "type": "percentage_point",
+        "available": true,
+        "value": 2.0,
+        "display": "+2.0pt",
+        "direction": "up",
+        "prev_value": 31.0,
+        "prev_date": "2026-12-24"
+      },
+      "caption": "静岡｜全国でいちばん空気が乾いている",
+      "score": 0.0,
+      "z": -1.0,
       "label": "通常の範囲"
     },
     {
@@ -584,7 +565,7 @@
         "display": "±0個",
         "direction": "flat",
         "prev_value": 32,
-        "prev_date": "2026-12-24"
+        "prev_date": "2026-12-25"
       },
       "caption": "今年はこれまでに32個の台風が発生",
       "score": 0.0,
@@ -603,7 +584,7 @@
         "display": "±0個",
         "direction": "flat",
         "prev_value": 0,
-        "prev_date": "2026-12-24"
+        "prev_date": "2026-12-25"
       },
       "caption": "いま発生している台風はない",
       "score": 0.0,
@@ -679,7 +660,7 @@
         "display": "±0火山",
         "direction": "flat",
         "prev_value": 7,
-        "prev_date": "2026-12-24"
+        "prev_date": "2026-12-25"
       },
       "caption": "桜島（レベル3）など7火山で警戒レベル2以上",
       "score": 0.0,
@@ -698,7 +679,7 @@
         "display": "±0地点",
         "direction": "flat",
         "prev_value": 0,
-        "prev_date": "2026-12-24"
+        "prev_date": "2026-12-25"
       },
       "caption": "まだ開花の便りはない",
       "score": 0.0,
@@ -717,7 +698,7 @@
         "display": "±0地点",
         "direction": "flat",
         "prev_value": 0,
-        "prev_date": "2026-12-24"
+        "prev_date": "2026-12-25"
       },
       "caption": "まだ満開の便りはない",
       "score": 0.0,
@@ -736,7 +717,7 @@
         "display": "±0人",
         "direction": "flat",
         "prev_value": 122690000,
-        "prev_date": "2026-12-24"
+        "prev_date": "2026-12-25"
       },
       "caption": "総務省統計局 人口推計（各月1日現在・概算値）",
       "score": 0.0,
@@ -755,7 +736,7 @@
         "display": "+0.0pt",
         "direction": "flat",
         "prev_value": 2.4,
-        "prev_date": "2026-12-24"
+        "prev_date": "2026-12-25"
       },
       "caption": "総務省統計局 労働力調査（完全失業率）",
       "score": 0.0,
@@ -774,7 +755,7 @@
         "display": "+0.0pt",
         "direction": "flat",
         "prev_value": 2.5,
-        "prev_date": "2026-12-24"
+        "prev_date": "2026-12-25"
       },
       "caption": "総務省統計局 消費者物価指数（生鮮食品を含む総合・前年同月比）",
       "score": 0.0,
@@ -793,7 +774,7 @@
         "display": "±0倍",
         "direction": "flat",
         "prev_value": 1.19,
-        "prev_date": "2026-12-24"
+        "prev_date": "2026-12-25"
       },
       "caption": "厚生労働省 職業安定業務統計（有効求人倍率・季節調整値、除学卒）",
       "score": 0.0,
@@ -812,7 +793,7 @@
         "display": "±0人",
         "direction": "flat",
         "prev_value": -1559,
-        "prev_date": "2026-12-24"
+        "prev_date": "2026-12-25"
       },
       "caption": "総務省統計局 住民基本台帳人口移動報告（東京都・他都道府県との転入超過数）",
       "score": 0.0,
@@ -858,18 +839,37 @@
       "label": "通常の範囲"
     },
     {
+      "slug": "quakes-24h",
+      "name": "地震回数（過去24時間・震度1以上）",
+      "category": "防災",
+      "value_display": "8回",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 2,
+        "display": "+2回",
+        "direction": "up",
+        "prev_value": 6,
+        "prev_date": "2026-12-25"
+      },
+      "caption": "最大は神奈川県東部の震度3",
+      "score": 0.0,
+      "z": -1.0,
+      "label": "通常の範囲"
+    },
+    {
       "slug": "days-to-sekki",
       "name": "次の二十四節気まで",
       "category": "こよみ",
-      "value_display": "12日",
+      "value_display": "11日",
       "change": {
         "type": "absolute",
         "available": true,
         "value": -1,
         "display": "-1日",
         "direction": "down",
-        "prev_value": 13,
-        "prev_date": "2026-12-24"
+        "prev_value": 12,
+        "prev_date": "2026-12-25"
       },
       "caption": "次の二十四節気「小寒」まで",
       "score": null,
@@ -886,8 +886,8 @@
         "value": 0,
         "display": "±0分",
         "direction": "up",
-        "prev_value": 584.8,
-        "prev_date": "2026-12-24"
+        "prev_value": 584.9,
+        "prev_date": "2026-12-25"
       },
       "caption": "きょうの昼は9時間45分",
       "score": null,
@@ -897,17 +897,17 @@
       "slug": "days-left-year",
       "name": "今年の残り日数",
       "category": "こよみ",
-      "value_display": "6日",
+      "value_display": "5日",
       "change": {
         "type": "absolute",
         "available": true,
         "value": -1,
         "display": "-1日",
         "direction": "down",
-        "prev_value": 7,
-        "prev_date": "2026-12-24"
+        "prev_value": 6,
+        "prev_date": "2026-12-25"
       },
-      "caption": "2026年は98%が過ぎた",
+      "caption": "2026年は99%が過ぎた",
       "score": null,
       "label": "決まった動き"
     },
@@ -915,17 +915,17 @@
       "slug": "moonrise-tokyo",
       "name": "東京の月の出",
       "category": "こよみ",
-      "value_display": "17:47",
+      "value_display": "19:05",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 77,
-        "display": "77分遅く",
+        "value": 78,
+        "display": "78分遅く",
         "direction": "up",
-        "prev_value": 990.2,
-        "prev_date": "2026-12-24"
+        "prev_value": 1067.0,
+        "prev_date": "2026-12-25"
       },
-      "caption": "月が昇るのは17:47ごろ",
+      "caption": "月が昇るのは19:05ごろ",
       "score": null,
       "label": "決まった動き"
     },
@@ -933,17 +933,17 @@
       "slug": "moonset-tokyo",
       "name": "東京の月の入り",
       "category": "こよみ",
-      "value_display": "07:58",
+      "value_display": "08:46",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 59,
-        "display": "59分遅く",
+        "value": 48,
+        "display": "48分遅く",
         "direction": "up",
-        "prev_value": 419.4,
-        "prev_date": "2026-12-24"
+        "prev_value": 478.3,
+        "prev_date": "2026-12-25"
       },
-      "caption": "月が沈むのは07:58ごろ",
+      "caption": "月が沈むのは08:46ごろ",
       "score": null,
       "label": "決まった動き"
     },
@@ -951,17 +951,17 @@
       "slug": "days-to-full-moon",
       "name": "次の満月まで",
       "category": "こよみ",
-      "value_display": "28日",
+      "value_display": "27日",
       "change": {
         "type": "absolute",
         "available": true,
         "value": -1,
         "display": "-1日",
         "direction": "down",
-        "prev_value": 29,
-        "prev_date": "2026-12-24"
+        "prev_value": 28,
+        "prev_date": "2026-12-25"
       },
-      "caption": "きょうは満月ごろ",
+      "caption": "次の満月まであと27日",
       "score": null,
       "label": "決まった動き"
     },
@@ -969,14 +969,14 @@
       "slug": "max-shindo-7d",
       "name": "この1週間の最大震度",
       "category": "防災",
-      "value_display": "震度5強",
+      "value_display": "震度3",
       "change": {
         "type": "absolute",
         "available": false,
         "direction": "flat",
         "display": ""
       },
-      "caption": "北海道東方沖（12/18）",
+      "caption": "熊本県球磨地方（12/25）",
       "score": null,
       "label": "前日データなし"
     },
@@ -984,15 +984,15 @@
       "slug": "sunset-tokyo",
       "name": "東京の日の入り時刻",
       "category": "こよみ",
-      "value_display": "16:33",
+      "value_display": "16:34",
       "change": {
         "type": "absolute",
         "available": true,
         "value": 1,
         "display": "1分遅く",
         "direction": "up",
-        "prev_value": 992.7,
-        "prev_date": "2026-12-24"
+        "prev_value": 993.3,
+        "prev_date": "2026-12-25"
       },
       "caption": "きのうより1分遅くなった",
       "score": null,
@@ -1002,15 +1002,15 @@
       "slug": "sunrise-tokyo",
       "name": "東京の日の出時刻",
       "category": "こよみ",
-      "value_display": "06:48",
+      "value_display": "06:49",
       "change": {
         "type": "absolute",
         "available": true,
         "value": 0,
         "display": "±0分",
         "direction": "up",
-        "prev_value": 407.9,
-        "prev_date": "2026-12-24"
+        "prev_value": 408.4,
+        "prev_date": "2026-12-25"
       },
       "caption": "きのうと同じ時刻に昇る",
       "score": null,
@@ -1020,17 +1020,17 @@
       "slug": "moon-age",
       "name": "月齢",
       "category": "こよみ",
-      "value_display": "月齢 15.8",
+      "value_display": "月齢 16.8",
       "change": {
         "type": "absolute",
         "available": true,
         "value": 1.0,
         "display": "+1.0",
         "direction": "up",
-        "prev_value": 14.8,
-        "prev_date": "2026-12-24"
+        "prev_value": 15.8,
+        "prev_date": "2026-12-25"
       },
-      "caption": "きょうは満月ごろ",
+      "caption": "次の満月まであと27日",
       "score": null,
       "label": "決まった動き"
     }
