@@ -1,24 +1,62 @@
 {
-  "generated_at": "2026-12-26T10:36:51+09:00",
+  "generated_at": "2026-12-26T17:58:54+09:00",
   "date": "2026-12-26",
   "changes": [
     {
       "slug": "warned-municipalities",
       "name": "気象警報が出ている市町村数",
       "category": "防災",
-      "value_display": "142市町村",
+      "value_display": "97市町村",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 58,
-        "display": "+58市町村",
+        "value": 13,
+        "display": "+13市町村",
         "direction": "up",
         "prev_value": 84,
         "prev_date": "2026-12-25"
       },
-      "caption": "142市町村に気象警報",
-      "score": 57.0,
-      "z": 57.0,
+      "caption": "97市町村に気象警報",
+      "score": 12.0,
+      "z": 12.0,
+      "label": "かなり珍しい変化"
+    },
+    {
+      "slug": "fuji-temp",
+      "name": "富士山頂の気温",
+      "category": "自然",
+      "value_display": "-24.2℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -13.6,
+        "display": "-13.6℃",
+        "direction": "down",
+        "prev_value": -10.6,
+        "prev_date": "2026-12-25"
+      },
+      "caption": "真冬並みの厳しい寒さ",
+      "score": 6.69,
+      "z": 6.69,
+      "label": "かなり珍しい変化"
+    },
+    {
+      "slug": "cold-points-0",
+      "name": "0℃を下回った地点数",
+      "category": "自然",
+      "value_display": "492地点",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 227,
+        "display": "+227地点",
+        "direction": "up",
+        "prev_value": 265,
+        "prev_date": "2026-12-25"
+      },
+      "caption": "きょう0℃を下回った地点",
+      "score": 4.59,
+      "z": 4.59,
       "label": "かなり珍しい変化"
     },
     {
@@ -41,44 +79,6 @@
       "label": "かなり珍しい変化"
     },
     {
-      "slug": "fuji-temp",
-      "name": "富士山頂の気温",
-      "category": "自然",
-      "value_display": "-17.4℃",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -6.8,
-        "display": "-6.8℃",
-        "direction": "down",
-        "prev_value": -10.6,
-        "prev_date": "2026-12-25"
-      },
-      "caption": "真冬並みの厳しい寒さ",
-      "score": 2.44,
-      "z": 2.44,
-      "label": "いつもより大きな変化"
-    },
-    {
-      "slug": "rain-points",
-      "name": "雨が降った地点数",
-      "category": "自然",
-      "value_display": "179地点",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -372,
-        "display": "-372地点",
-        "direction": "down",
-        "prev_value": 551,
-        "prev_date": "2026-12-25"
-      },
-      "caption": "きょう雨が降った地点",
-      "score": 2.27,
-      "z": 2.27,
-      "label": "いつもより大きな変化"
-    },
-    {
       "slug": "biwako-level",
       "name": "琵琶湖の水位",
       "category": "自然",
@@ -98,41 +98,60 @@
       "label": "いつもより大きな変化"
     },
     {
-      "slug": "min-temp",
-      "name": "全国最低気温",
+      "slug": "rain-points",
+      "name": "雨が降った地点数",
       "category": "自然",
-      "value_display": "-11.1℃",
+      "value_display": "211地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 7.2,
-        "display": "+7.2℃",
-        "direction": "up",
-        "prev_value": -18.3,
+        "value": -340,
+        "display": "-340地点",
+        "direction": "down",
+        "prev_value": 551,
         "prev_date": "2026-12-25"
       },
-      "caption": "宗谷岬｜きょう日本でいちばん寒い",
-      "score": 1.42,
-      "z": 1.42,
-      "label": "通常の範囲"
+      "caption": "きょう雨が降った地点",
+      "score": 1.97,
+      "z": 1.97,
+      "label": "いつもより大きな変化"
     },
     {
-      "slug": "cold-points-0",
-      "name": "0℃を下回った地点数",
+      "slug": "min-humidity",
+      "name": "全国の最小湿度",
       "category": "自然",
-      "value_display": "377地点",
+      "value_display": "21%",
+      "change": {
+        "type": "percentage_point",
+        "available": true,
+        "value": -12.0,
+        "display": "-12.0pt",
+        "direction": "down",
+        "prev_value": 33.0,
+        "prev_date": "2026-12-25"
+      },
+      "caption": "前原｜全国でいちばん空気が乾いている",
+      "score": 1.5,
+      "z": 1.5,
+      "label": "いつもより大きな変化"
+    },
+    {
+      "slug": "tokyo-week-max-forecast",
+      "name": "今週いちばん暑くなりそうな日の予想最高気温",
+      "category": "自然",
+      "value_display": "15℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 112,
-        "display": "+112地点",
+        "value": 2.0,
+        "display": "+2℃",
         "direction": "up",
-        "prev_value": 265,
+        "prev_value": 13.0,
         "prev_date": "2026-12-25"
       },
-      "caption": "きょう0℃を下回った地点",
-      "score": 1.21,
-      "z": 1.21,
+      "caption": "1月1日ごろがいちばん暑くなりそう",
+      "score": 1.0,
+      "z": 1.0,
       "label": "通常の範囲"
     },
     {
@@ -152,6 +171,44 @@
       "caption": "鹿野｜この1時間でいちばん降った",
       "score": 0.78,
       "z": 0.78,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "min-temp",
+      "name": "全国最低気温",
+      "category": "自然",
+      "value_display": "-14.5℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 3.8,
+        "display": "+3.8℃",
+        "direction": "up",
+        "prev_value": -18.3,
+        "prev_date": "2026-12-25"
+      },
+      "caption": "陸別｜きょう日本でいちばん寒い",
+      "score": 0.14,
+      "z": 0.14,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "solar-share-tokyo",
+      "name": "東京エリアの太陽光発電シェア（ピーク）",
+      "category": "インフラ",
+      "value_display": "15%",
+      "change": {
+        "type": "percentage_point",
+        "available": true,
+        "value": 11.0,
+        "display": "+11.0pt",
+        "direction": "up",
+        "prev_value": 4.0,
+        "prev_date": "2026-12-25"
+      },
+      "caption": "きょうのピークで電力の15%を太陽光がまかなった",
+      "score": 0.11,
+      "z": 0.11,
       "label": "通常の範囲"
     },
     {
@@ -215,19 +272,19 @@
       "slug": "max-precip-24h",
       "name": "全国最大24時間降水量",
       "category": "自然",
-      "value_display": "66mm",
+      "value_display": "84mm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 5.5,
-        "display": "+5.5mm",
+        "value": 23.5,
+        "display": "+23.5mm",
         "direction": "up",
         "prev_value": 60.5,
         "prev_date": "2026-12-25"
       },
-      "caption": "医王山｜この24時間でいちばん降った",
+      "caption": "鹿野｜この24時間でいちばん降った",
       "score": 0.0,
-      "z": -1.41,
+      "z": -0.08,
       "label": "通常の範囲"
     },
     {
@@ -348,19 +405,19 @@
       "slug": "national-temp-spread",
       "name": "全国の気温差（最も暑い地点と寒い地点）",
       "category": "自然",
-      "value_display": "39.2℃",
+      "value_display": "44.8℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -3.5,
-        "display": "-3.5℃",
-        "direction": "down",
+        "value": 2.1,
+        "display": "+2.1℃",
+        "direction": "up",
         "prev_value": 42.7,
         "prev_date": "2026-12-25"
       },
-      "caption": "南鳥島28.2℃ と 浜鬼志別-11℃ の差",
+      "caption": "南鳥島26.2℃ と 滝上-18.6℃ の差",
       "score": 0.0,
-      "z": -0.37,
+      "z": -0.81,
       "label": "通常の範囲"
     },
     {
@@ -378,25 +435,6 @@
         "prev_date": "2026-12-25"
       },
       "caption": "あすは涼しい予想",
-      "score": 0.0,
-      "z": -1.0,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "tokyo-week-max-forecast",
-      "name": "今週いちばん暑くなりそうな日の予想最高気温",
-      "category": "自然",
-      "value_display": "13℃",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 0.0,
-        "display": "±0℃",
-        "direction": "flat",
-        "prev_value": 13.0,
-        "prev_date": "2026-12-25"
-      },
-      "caption": "12月29日ごろがいちばん暑くなりそう",
       "score": 0.0,
       "z": -1.0,
       "label": "通常の範囲"
@@ -456,25 +494,6 @@
       "caption": "えりも岬｜全国でいちばん風が強い（10分平均）",
       "score": 0.0,
       "z": -0.76,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "min-humidity",
-      "name": "全国の最小湿度",
-      "category": "自然",
-      "value_display": "30%",
-      "change": {
-        "type": "percentage_point",
-        "available": true,
-        "value": -3.0,
-        "display": "-3.0pt",
-        "direction": "down",
-        "prev_value": 33.0,
-        "prev_date": "2026-12-25"
-      },
-      "caption": "川根本町｜全国でいちばん空気が乾いている",
-      "score": 0.0,
-      "z": -0.33,
       "label": "通常の範囲"
     },
     {
@@ -804,57 +823,38 @@
       "slug": "elec-usage-tokyo",
       "name": "東京エリアの電力使用率",
       "category": "インフラ",
-      "value_display": "88%",
+      "value_display": "89%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": -3.0,
-        "display": "-3.0pt",
+        "value": -2.0,
+        "display": "-2.0pt",
         "direction": "down",
         "prev_value": 91.0,
         "prev_date": "2026-12-25"
       },
-      "caption": "ピークは19:00〜20:00の見込み",
+      "caption": "ピークは18:00〜19:00の見込み",
       "score": 0.0,
-      "z": 0.0,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "solar-share-tokyo",
-      "name": "東京エリアの太陽光発電シェア（ピーク）",
-      "category": "インフラ",
-      "value_display": "14%",
-      "change": {
-        "type": "percentage_point",
-        "available": true,
-        "value": 10.0,
-        "display": "+10.0pt",
-        "direction": "up",
-        "prev_value": 4.0,
-        "prev_date": "2026-12-25"
-      },
-      "caption": "きょうのピークで電力の14%を太陽光がまかなった",
-      "score": 0.0,
-      "z": 0.0,
+      "z": -0.5,
       "label": "通常の範囲"
     },
     {
       "slug": "quakes-24h",
       "name": "地震回数（過去24時間・震度1以上）",
       "category": "防災",
-      "value_display": "4回",
+      "value_display": "6回",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -2,
-        "display": "-2回",
-        "direction": "down",
+        "value": 0,
+        "display": "±0回",
+        "direction": "flat",
         "prev_value": 6,
         "prev_date": "2026-12-25"
       },
       "caption": "最大は熊本県球磨地方の震度3",
       "score": 0.0,
-      "z": -1.0,
+      "z": -3.0,
       "label": "通常の範囲"
     },
     {

@@ -8,14 +8,14 @@
     "name": "P2P地震情報 API（元データ：気象庁）",
     "url": "https://api.p2pquake.net/v2/history?codes=551"
   },
-  "updated_at": "2026-12-26T10:36:51+09:00",
+  "updated_at": "2026-12-26T17:58:54+09:00",
   "summary": {
     "count": 116,
     "first_date": "2026-09-02",
     "last_date": "2026-12-26",
     "min_30d": 1,
     "max_30d": 13,
-    "avg_30d": 5.8
+    "avg_30d": 5.87
   },
   "history": [
     {
@@ -480,13 +480,13 @@
     },
     {
       "date": "2026-12-26",
-      "value": 4
+      "value": 6
     }
   ],
   "latest_detail": {
     "caption": "最大は熊本県球磨地方の震度3",
     "window_hours": 24,
-    "max_magnitude": 3.9,
+    "max_magnitude": 4.2,
     "strongest": {
       "time": "2026-12-25T21:49:00+09:00",
       "scale": 30,
@@ -495,10 +495,10 @@
       "depth": 10
     },
     "latest": {
-      "time": "2026-12-26T09:32:00+09:00",
+      "time": "2026-12-26T16:44:00+09:00",
       "scale": 10,
-      "name": "山口県中部",
-      "magnitude": 3.1,
+      "name": "新潟県下越地方",
+      "magnitude": 2.3,
       "depth": 10
     },
     "capped": false
