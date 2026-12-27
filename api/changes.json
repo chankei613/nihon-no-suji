@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-27T08:57:36+09:00",
+  "generated_at": "2026-12-27T15:24:11+09:00",
   "date": "2026-12-27",
   "changes": [
     {
       "slug": "warned-municipalities",
       "name": "気象警報が出ている市町村数",
       "category": "防災",
-      "value_display": "32市町村",
+      "value_display": "13市町村",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -65,
-        "display": "-65市町村",
+        "value": -84,
+        "display": "-84市町村",
         "direction": "down",
         "prev_value": 97,
         "prev_date": "2026-12-26"
       },
-      "caption": "32市町村に気象警報",
-      "score": 64.0,
-      "z": 64.0,
+      "caption": "13市町村に気象警報",
+      "score": 83.0,
+      "z": 83.0,
       "label": "かなり珍しい変化"
     },
     {
@@ -98,6 +98,25 @@
       "label": "かなり珍しい変化"
     },
     {
+      "slug": "tokyo-sunshine-hours",
+      "name": "東京の日照時間",
+      "category": "自然",
+      "value_display": "2時間00分",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 120,
+        "display": "+120分",
+        "direction": "up",
+        "prev_value": 0,
+        "prev_date": "2026-12-26"
+      },
+      "caption": "きょうの東京の日照時間（ここまでの積算）",
+      "score": 4.0,
+      "z": 4.0,
+      "label": "かなり珍しい変化"
+    },
+    {
       "slug": "national-temp-spread",
       "name": "全国の気温差（最も暑い地点と寒い地点）",
       "category": "自然",
@@ -136,20 +155,20 @@
       "label": "いつもより大きな変化"
     },
     {
-      "slug": "tokyo-sunshine-hours",
-      "name": "東京の日照時間",
-      "category": "自然",
-      "value_display": "1時間00分",
+      "slug": "elec-usage-tokyo",
+      "name": "東京エリアの電力使用率",
+      "category": "インフラ",
+      "value_display": "83%",
       "change": {
-        "type": "absolute",
+        "type": "percentage_point",
         "available": true,
-        "value": 60,
-        "display": "+60分",
-        "direction": "up",
-        "prev_value": 0,
+        "value": -6.0,
+        "display": "-6.0pt",
+        "direction": "down",
+        "prev_value": 89.0,
         "prev_date": "2026-12-26"
       },
-      "caption": "きょうの東京の日照時間（ここまでの積算）",
+      "caption": "ピークは19:00〜20:00の見込み",
       "score": 1.5,
       "z": 1.5,
       "label": "いつもより大きな変化"
@@ -174,22 +193,41 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "tokyo-max-temp",
-      "name": "東京の最高気温",
+      "slug": "solar-share-tokyo",
+      "name": "東京エリアの太陽光発電シェア（ピーク）",
+      "category": "インフラ",
+      "value_display": "39%",
+      "change": {
+        "type": "percentage_point",
+        "available": true,
+        "value": 24.0,
+        "display": "+24.0pt",
+        "direction": "up",
+        "prev_value": 15.0,
+        "prev_date": "2026-12-26"
+      },
+      "caption": "きょうのピークで電力の39%を太陽光がまかなった",
+      "score": 1.44,
+      "z": 1.44,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "tokyo-week-max-forecast",
+      "name": "今週いちばん暑くなりそうな日の予想最高気温",
       "category": "自然",
-      "value_display": "3.2℃",
+      "value_display": "17℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -4.0,
-        "display": "-4℃",
-        "direction": "down",
-        "prev_value": 7.2,
+        "value": 2.0,
+        "display": "+2℃",
+        "direction": "up",
+        "prev_value": 15.0,
         "prev_date": "2026-12-26"
       },
-      "caption": "冬の寒さ",
-      "score": 0.43,
-      "z": 0.43,
+      "caption": "1月1日ごろがいちばん暑くなりそう",
+      "score": 1.0,
+      "z": 1.0,
       "label": "通常の範囲"
     },
     {
@@ -209,6 +247,25 @@
       "caption": "1ドル＝161.73円（12月23日）",
       "score": 0.1,
       "z": 0.1,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "tokyo-max-temp",
+      "name": "東京の最高気温",
+      "category": "自然",
+      "value_display": "9.3℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 2.1,
+        "display": "+2.1℃",
+        "direction": "up",
+        "prev_value": 7.2,
+        "prev_date": "2026-12-26"
+      },
+      "caption": "冬の寒さ",
+      "score": 0.0,
+      "z": -0.45,
       "label": "通常の範囲"
     },
     {
@@ -291,19 +348,19 @@
       "slug": "rain-points",
       "name": "雨が降った地点数",
       "category": "自然",
-      "value_display": "111地点",
+      "value_display": "126地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -100,
-        "display": "-100地点",
+        "value": -85,
+        "display": "-85地点",
         "direction": "down",
         "prev_value": 211,
         "prev_date": "2026-12-26"
       },
       "caption": "きょう雨が降った地点",
       "score": 0.0,
-      "z": -0.25,
+      "z": -0.39,
       "label": "通常の範囲"
     },
     {
@@ -383,25 +440,6 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "tokyo-week-max-forecast",
-      "name": "今週いちばん暑くなりそうな日の予想最高気温",
-      "category": "自然",
-      "value_display": "15℃",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 0.0,
-        "display": "±0℃",
-        "direction": "flat",
-        "prev_value": 15.0,
-        "prev_date": "2026-12-26"
-      },
-      "caption": "1月1日ごろがいちばん暑くなりそう",
-      "score": 0.0,
-      "z": -1.0,
-      "label": "通常の範囲"
-    },
-    {
       "slug": "tokyo-forecast-pop",
       "name": "東京のあしたの降水確率",
       "category": "自然",
@@ -424,19 +462,19 @@
       "slug": "min-humidity",
       "name": "全国の最小湿度",
       "category": "自然",
-      "value_display": "26%",
+      "value_display": "21%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 5.0,
-        "display": "+5.0pt",
-        "direction": "up",
+        "value": 0.0,
+        "display": "+0.0pt",
+        "direction": "flat",
         "prev_value": 21.0,
         "prev_date": "2026-12-26"
       },
-      "caption": "前原｜全国でいちばん空気が乾いている",
+      "caption": "甲府｜全国でいちばん空気が乾いている",
       "score": 0.0,
-      "z": 0.0,
+      "z": -1.33,
       "label": "通常の範囲"
     },
     {
@@ -481,19 +519,19 @@
       "slug": "fuji-temp",
       "name": "富士山頂の気温",
       "category": "自然",
-      "value_display": "-26.1℃",
+      "value_display": "-24.3℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -1.9,
-        "display": "-1.9℃",
+        "value": -0.1,
+        "display": "-0.1℃",
         "direction": "down",
         "prev_value": -24.2,
         "prev_date": "2026-12-26"
       },
       "caption": "真冬並みの厳しい寒さ",
       "score": 0.0,
-      "z": -0.47,
+      "z": -1.47,
       "label": "通常の範囲"
     },
     {
@@ -801,60 +839,22 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "elec-usage-tokyo",
-      "name": "東京エリアの電力使用率",
-      "category": "インフラ",
-      "value_display": "87%",
-      "change": {
-        "type": "percentage_point",
-        "available": true,
-        "value": -2.0,
-        "display": "-2.0pt",
-        "direction": "down",
-        "prev_value": 89.0,
-        "prev_date": "2026-12-26"
-      },
-      "caption": "ピークは19:00〜20:00の見込み",
-      "score": 0.0,
-      "z": -0.5,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "solar-share-tokyo",
-      "name": "東京エリアの太陽光発電シェア（ピーク）",
-      "category": "インフラ",
-      "value_display": "17%",
-      "change": {
-        "type": "percentage_point",
-        "available": true,
-        "value": 2.0,
-        "display": "+2.0pt",
-        "direction": "up",
-        "prev_value": 15.0,
-        "prev_date": "2026-12-26"
-      },
-      "caption": "きょうのピークで電力の17%を太陽光がまかなった",
-      "score": 0.0,
-      "z": -0.89,
-      "label": "通常の範囲"
-    },
-    {
       "slug": "quakes-24h",
       "name": "地震回数（過去24時間・震度1以上）",
       "category": "防災",
-      "value_display": "5回",
+      "value_display": "4回",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -1,
-        "display": "-1回",
+        "value": -2,
+        "display": "-2回",
         "direction": "down",
         "prev_value": 6,
         "prev_date": "2026-12-26"
       },
-      "caption": "最大は大隅半島東方沖の震度2",
+      "caption": "最大は茨城県北部の震度1",
       "score": 0.0,
-      "z": -2.0,
+      "z": -1.0,
       "label": "通常の範囲"
     },
     {
