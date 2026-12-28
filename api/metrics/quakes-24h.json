@@ -8,14 +8,14 @@
     "name": "P2P地震情報 API（元データ：気象庁）",
     "url": "https://api.p2pquake.net/v2/history?codes=551"
   },
-  "updated_at": "2026-12-28T21:18:48+09:00",
+  "updated_at": "2026-12-29T07:55:15+09:00",
   "summary": {
-    "count": 118,
+    "count": 119,
     "first_date": "2026-09-02",
-    "last_date": "2026-12-28",
+    "last_date": "2026-12-29",
     "min_30d": 1,
     "max_30d": 13,
-    "avg_30d": 6.1
+    "avg_30d": 5.93
   },
   "history": [
     {
@@ -489,25 +489,29 @@
     {
       "date": "2026-12-28",
       "value": 10
+    },
+    {
+      "date": "2026-12-29",
+      "value": 5
     }
   ],
   "latest_detail": {
-    "caption": "最大は茨城県沖の震度3",
+    "caption": "最大は埼玉県北部の震度1",
     "window_hours": 24,
-    "max_magnitude": 3.8,
+    "max_magnitude": 3.3,
     "strongest": {
-      "time": "2026-12-28T00:03:00+09:00",
-      "scale": 30,
-      "name": "茨城県沖",
-      "magnitude": 3.8,
-      "depth": 50
+      "time": "2026-12-28T13:45:00+09:00",
+      "scale": 10,
+      "name": "埼玉県北部",
+      "magnitude": 3.3,
+      "depth": 70
     },
     "latest": {
-      "time": "2026-12-28T17:36:00+09:00",
+      "time": "2026-12-29T06:03:00+09:00",
       "scale": 10,
-      "name": "和歌山県北部",
-      "magnitude": 1.8,
-      "depth": 0
+      "name": "長野県南部",
+      "magnitude": 2.9,
+      "depth": 10
     },
     "capped": false
   }
