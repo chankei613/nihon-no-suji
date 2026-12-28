@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:12:08+09:00",
+  "generated_at": "2026-12-28T21:18:48+09:00",
   "date": "2026-12-28",
   "changes": [
     {
@@ -41,41 +41,41 @@
       "label": "かなり珍しい変化"
     },
     {
-      "slug": "fuji-temp",
-      "name": "富士山頂の気温",
+      "slug": "tokyo-forecast-min",
+      "name": "東京のあしたの最低気温",
       "category": "自然",
-      "value_display": "-17.9℃",
+      "value_display": "2℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 4.8,
-        "display": "+4.8℃",
+        "value": 2.0,
+        "display": "+2℃",
         "direction": "up",
-        "prev_value": -22.7,
+        "prev_value": 0.0,
         "prev_date": "2026-12-27"
       },
-      "caption": "真冬並みの厳しい寒さ",
-      "score": 1.19,
-      "z": 1.19,
+      "caption": "あすは冷え込む予想",
+      "score": 1.0,
+      "z": 1.0,
       "label": "通常の範囲"
     },
     {
-      "slug": "max-precip-24h",
-      "name": "全国最大24時間降水量",
+      "slug": "max-temp",
+      "name": "全国最高気温",
       "category": "自然",
-      "value_display": "51.5mm",
+      "value_display": "21.5℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -31.0,
-        "display": "-31mm",
-        "direction": "down",
-        "prev_value": 82.5,
+        "value": 1.3,
+        "display": "+1.3℃",
+        "direction": "up",
+        "prev_value": 20.2,
         "prev_date": "2026-12-27"
       },
-      "caption": "金沢｜この24時間でいちばん降った",
-      "score": 0.6,
-      "z": 0.6,
+      "caption": "父島｜きょう日本でいちばん暑い",
+      "score": 0.83,
+      "z": 0.83,
       "label": "通常の範囲"
     },
     {
@@ -98,22 +98,41 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "max-temp",
-      "name": "全国最高気温",
+      "slug": "fuji-temp",
+      "name": "富士山頂の気温",
       "category": "自然",
-      "value_display": "21.3℃",
+      "value_display": "-18.9℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 1.1,
-        "display": "+1.1℃",
+        "value": 3.8,
+        "display": "+3.8℃",
         "direction": "up",
-        "prev_value": 20.2,
+        "prev_value": -22.7,
         "prev_date": "2026-12-27"
       },
-      "caption": "父島｜きょう日本でいちばん暑い",
-      "score": 0.5,
-      "z": 0.5,
+      "caption": "真冬並みの厳しい寒さ",
+      "score": 0.56,
+      "z": 0.56,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "max-precip-24h",
+      "name": "全国最大24時間降水量",
+      "category": "自然",
+      "value_display": "52.5mm",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -30.0,
+        "display": "-30mm",
+        "direction": "down",
+        "prev_value": 82.5,
+        "prev_date": "2026-12-27"
+      },
+      "caption": "横手｜この24時間でいちばん降った",
+      "score": 0.52,
+      "z": 0.52,
       "label": "通常の範囲"
     },
     {
@@ -139,19 +158,19 @@
       "slug": "tokyo-max-temp",
       "name": "東京の最高気温",
       "category": "自然",
-      "value_display": "8.1℃",
+      "value_display": "10.2℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -1.2,
-        "display": "-1.2℃",
-        "direction": "down",
+        "value": 0.9,
+        "display": "+0.9℃",
+        "direction": "up",
         "prev_value": 9.3,
         "prev_date": "2026-12-27"
       },
-      "caption": "冬の寒さ",
+      "caption": "きょうの東京の最高気温",
       "score": 0.0,
-      "z": -0.9,
+      "z": -1.0,
       "label": "通常の範囲"
     },
     {
@@ -253,19 +272,19 @@
       "slug": "rain-points",
       "name": "雨が降った地点数",
       "category": "自然",
-      "value_display": "97地点",
+      "value_display": "168地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -45,
-        "display": "-45地点",
-        "direction": "down",
+        "value": 26,
+        "display": "+26地点",
+        "direction": "up",
         "prev_value": 142,
         "prev_date": "2026-12-27"
       },
       "caption": "きょう雨が降った地点",
       "score": 0.0,
-      "z": -0.79,
+      "z": -0.97,
       "label": "通常の範囲"
     },
     {
@@ -342,25 +361,6 @@
       "caption": "あすは涼しい予想",
       "score": 0.0,
       "z": -1.0,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "tokyo-forecast-min",
-      "name": "東京のあしたの最低気温",
-      "category": "自然",
-      "value_display": "1℃",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 1.0,
-        "display": "+1℃",
-        "direction": "up",
-        "prev_value": 0.0,
-        "prev_date": "2026-12-27"
-      },
-      "caption": "あすは冷え込む予想",
-      "score": 0.0,
-      "z": 0.0,
       "label": "通常の範囲"
     },
     {
@@ -785,19 +785,19 @@
       "slug": "dam-storage",
       "name": "主要ダムの貯水率",
       "category": "自然",
-      "value_display": "81.4%",
+      "value_display": "81.5%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 0.1,
-        "display": "+0.1pt",
+        "value": 0.2,
+        "display": "+0.2pt",
         "direction": "up",
         "prev_value": 81.3,
         "prev_date": "2026-12-27"
       },
       "caption": "主要17ダムの平均貯水率（おおむね平年並み）",
       "score": 0.0,
-      "z": -1.0,
+      "z": -0.5,
       "label": "通常の範囲"
     },
     {
