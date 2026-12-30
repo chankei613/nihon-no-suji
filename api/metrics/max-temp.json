@@ -8,15 +8,15 @@
     "name": "気象庁「最新の気象データ」",
     "url": "https://www.data.jma.go.jp/stats/data/mdrr/tem_rct/alltable/mxtemsadext00_rct.csv"
   },
-  "updated_at": "2026-12-30T11:08:51+09:00",
+  "updated_at": "2026-12-30T18:47:58+09:00",
   "summary": {
     "count": 120,
     "first_date": "2026-09-02",
     "last_date": "2026-12-30",
     "min_30d": 20.2,
     "max_30d": 29.7,
-    "avg_30d": 26.41,
-    "record_1st": 35.2,
+    "avg_30d": 26.54,
+    "record_1st": 35.7,
     "year_extreme": false,
     "all_time_record": false
   },
@@ -499,14 +499,16 @@
     },
     {
       "date": "2026-12-30",
-      "value": 22.6
+      "value": 26.4
     }
   ],
   "latest_detail": {
-    "place": "所野",
+    "place": "波照間",
     "pref": "沖縄県",
-    "caption": "所野｜きょう日本でいちばん暑い",
-    "record_1st": 35.2,
+    "caption": "波照間｜きょう日本でいちばん暑い",
+    "normal_diff": 4.5,
+    "station_prev_diff": 4.8,
+    "record_1st": 35.7,
     "year_extreme": false,
     "all_time_record": false
   }
