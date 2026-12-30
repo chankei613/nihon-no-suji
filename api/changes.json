@@ -1,82 +1,25 @@
 {
-  "generated_at": "2026-12-30T06:29:19+09:00",
+  "generated_at": "2026-12-30T11:08:51+09:00",
   "date": "2026-12-30",
   "changes": [
     {
-      "slug": "snow-points",
-      "name": "雪が積もっている地点数",
-      "category": "自然",
-      "value_display": "262地点",
+      "slug": "usd-jpy",
+      "name": "ドル円レート",
+      "category": "経済",
+      "value_display": "162.68円",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 158,
-        "display": "+158地点",
+        "value": 0.86,
+        "display": "+0.86円",
         "direction": "up",
-        "prev_value": 104,
+        "prev_value": 161.82,
         "prev_date": "2026-12-25"
       },
-      "caption": "雪が積もっている地点",
-      "score": 19.47,
-      "z": 19.47,
+      "caption": "1ドル＝162.68円（12月28日）",
+      "score": 7.44,
+      "z": 7.44,
       "label": "かなり珍しい変化"
-    },
-    {
-      "slug": "min-humidity",
-      "name": "全国の最小湿度",
-      "category": "自然",
-      "value_display": "43%",
-      "change": {
-        "type": "percentage_point",
-        "available": true,
-        "value": 21.0,
-        "display": "+21.0pt",
-        "direction": "up",
-        "prev_value": 22.0,
-        "prev_date": "2026-12-29"
-      },
-      "caption": "韮崎｜全国でいちばん空気が乾いている",
-      "score": 5.67,
-      "z": 5.67,
-      "label": "かなり珍しい変化"
-    },
-    {
-      "slug": "max-snow",
-      "name": "全国最深積雪",
-      "category": "自然",
-      "value_display": "136cm",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 35.0,
-        "display": "+35cm",
-        "direction": "up",
-        "prev_value": 101.0,
-        "prev_date": "2026-12-25"
-      },
-      "caption": "朱鞠内｜全国でいちばん雪が深い",
-      "score": 3.14,
-      "z": 3.14,
-      "label": "かなり珍しい変化"
-    },
-    {
-      "slug": "tokyo-sunshine-hours",
-      "name": "東京の日照時間",
-      "category": "自然",
-      "value_display": "0時間00分",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -78,
-        "display": "-78分",
-        "direction": "down",
-        "prev_value": 78,
-        "prev_date": "2026-12-29"
-      },
-      "caption": "きょうはまだ日照なし",
-      "score": 2.25,
-      "z": 2.25,
-      "label": "いつもより大きな変化"
     },
     {
       "slug": "tokyo-forecast-pop",
@@ -95,25 +38,6 @@
       "caption": "あすは雨の可能性が高い",
       "score": 2.0,
       "z": 2.0,
-      "label": "いつもより大きな変化"
-    },
-    {
-      "slug": "warned-municipalities",
-      "name": "気象警報が出ている市町村数",
-      "category": "防災",
-      "value_display": "8市町村",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 5,
-        "display": "+5市町村",
-        "direction": "up",
-        "prev_value": 3,
-        "prev_date": "2026-12-29"
-      },
-      "caption": "8市町村に気象警報",
-      "score": 1.5,
-      "z": 1.5,
       "label": "いつもより大きな変化"
     },
     {
@@ -136,79 +60,117 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "tokyo-max-temp",
-      "name": "東京の最高気温",
+      "slug": "min-humidity",
+      "name": "全国の最小湿度",
       "category": "自然",
-      "value_display": "6.4℃",
+      "value_display": "29%",
       "change": {
-        "type": "absolute",
+        "type": "percentage_point",
         "available": true,
-        "value": -5.5,
-        "display": "-5.5℃",
-        "direction": "down",
-        "prev_value": 11.9,
+        "value": 7.0,
+        "display": "+7.0pt",
+        "direction": "up",
+        "prev_value": 22.0,
         "prev_date": "2026-12-29"
       },
-      "caption": "冬の寒さ",
-      "score": 1.19,
-      "z": 1.19,
+      "caption": "南部｜全国でいちばん空気が乾いている",
+      "score": 1.0,
+      "z": 1.0,
       "label": "通常の範囲"
     },
     {
       "slug": "cold-points-0",
       "name": "0℃を下回った地点数",
       "category": "自然",
-      "value_display": "560地点",
+      "value_display": "562地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 90,
-        "display": "+90地点",
+        "value": 92,
+        "display": "+92地点",
         "direction": "up",
         "prev_value": 470,
         "prev_date": "2026-12-29"
       },
       "caption": "きょう0℃を下回った地点",
-      "score": 0.51,
-      "z": 0.51,
+      "score": 0.57,
+      "z": 0.57,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "warned-municipalities",
+      "name": "気象警報が出ている市町村数",
+      "category": "防災",
+      "value_display": "0市町村",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -3,
+        "display": "-3市町村",
+        "direction": "down",
+        "prev_value": 3,
+        "prev_date": "2026-12-29"
+      },
+      "caption": "いま気象警報は出ていない",
+      "score": 0.5,
+      "z": 0.5,
       "label": "通常の範囲"
     },
     {
       "slug": "min-temp",
       "name": "全国最低気温",
       "category": "自然",
-      "value_display": "-28.6℃",
+      "value_display": "-28.7℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -4.2,
-        "display": "-4.2℃",
+        "value": -4.3,
+        "display": "-4.3℃",
         "direction": "down",
         "prev_value": -24.4,
         "prev_date": "2026-12-29"
       },
       "caption": "陸別｜きょう日本でいちばん寒い",
-      "score": 0.39,
-      "z": 0.39,
+      "score": 0.44,
+      "z": 0.44,
       "label": "通常の範囲"
     },
     {
-      "slug": "max-temp",
-      "name": "全国最高気温",
+      "slug": "snow-points",
+      "name": "雪が積もっている地点数",
       "category": "自然",
-      "value_display": "21.6℃",
+      "value_display": "248地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -1.0,
-        "display": "-1℃",
+        "value": -14,
+        "display": "-14地点",
         "direction": "down",
-        "prev_value": 22.6,
+        "prev_value": 262,
+        "prev_date": "2026-12-28"
+      },
+      "caption": "雪が積もっている地点",
+      "score": 0.29,
+      "z": 0.29,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "tokyo-max-temp",
+      "name": "東京の最高気温",
+      "category": "自然",
+      "value_display": "8.4℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -3.5,
+        "display": "-3.5℃",
+        "direction": "down",
+        "prev_value": 11.9,
         "prev_date": "2026-12-29"
       },
-      "caption": "父島｜きょう日本でいちばん暑い",
-      "score": 0.33,
-      "z": 0.33,
+      "caption": "冬の寒さ",
+      "score": 0.25,
+      "z": 0.25,
       "label": "通常の範囲"
     },
     {
@@ -228,6 +190,25 @@
       "caption": "真冬並みの厳しい寒さ",
       "score": 0.13,
       "z": 0.13,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "max-temp",
+      "name": "全国最高気温",
+      "category": "自然",
+      "value_display": "22.6℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 0.0,
+        "display": "±0℃",
+        "direction": "flat",
+        "prev_value": 22.6,
+        "prev_date": "2026-12-29"
+      },
+      "caption": "所野｜きょう日本でいちばん暑い",
+      "score": 0.0,
+      "z": -1.33,
       "label": "通常の範囲"
     },
     {
@@ -307,41 +288,60 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "rain-points",
-      "name": "雨が降った地点数",
+      "slug": "tokyo-sunshine-hours",
+      "name": "東京の日照時間",
       "category": "自然",
-      "value_display": "33地点",
+      "value_display": "1時間00分",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -107,
-        "display": "-107地点",
+        "value": -18,
+        "display": "-18分",
+        "direction": "down",
+        "prev_value": 78,
+        "prev_date": "2026-12-29"
+      },
+      "caption": "きょうの東京の日照時間（ここまでの積算）",
+      "score": 0.0,
+      "z": -0.25,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "rain-points",
+      "name": "雨が降った地点数",
+      "category": "自然",
+      "value_display": "52地点",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -88,
+        "display": "-88地点",
         "direction": "down",
         "prev_value": 140,
         "prev_date": "2026-12-29"
       },
       "caption": "きょう雨が降った地点",
       "score": 0.0,
-      "z": -0.1,
+      "z": -0.31,
       "label": "通常の範囲"
     },
     {
       "slug": "max-precip-1h",
       "name": "全国最大1時間降水量",
       "category": "自然",
-      "value_display": "3mm",
+      "value_display": "4mm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -4.5,
-        "display": "-4.5mm",
+        "value": -3.5,
+        "display": "-3.5mm",
         "direction": "down",
         "prev_value": 7.5,
         "prev_date": "2026-12-29"
       },
-      "caption": "十日町｜この1時間でいちばん降った",
+      "caption": "南鳥島｜この1時間でいちばん降った",
       "score": 0.0,
-      "z": -0.12,
+      "z": -0.38,
       "label": "通常の範囲"
     },
     {
@@ -462,19 +462,38 @@
       "slug": "max-wind",
       "name": "全国最大風速（10分平均）",
       "category": "自然",
-      "value_display": "16.3m/s",
+      "value_display": "16.8m/s",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -0.7,
-        "display": "-0.7m/s",
+        "value": -0.2,
+        "display": "-0.2m/s",
         "direction": "down",
         "prev_value": 17.0,
         "prev_date": "2026-12-29"
       },
-      "caption": "飛島｜全国でいちばん風が強い（10分平均）",
+      "caption": "えりも岬｜全国でいちばん風が強い（10分平均）",
       "score": 0.0,
-      "z": -1.26,
+      "z": -1.53,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "max-snow",
+      "name": "全国最深積雪",
+      "category": "自然",
+      "value_display": "145cm",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 9.0,
+        "display": "+9cm",
+        "direction": "up",
+        "prev_value": 136.0,
+        "prev_date": "2026-12-28"
+      },
+      "caption": "朱鞠内｜全国でいちばん雪が深い",
+      "score": 0.0,
+      "z": -0.43,
       "label": "通常の範囲"
     },
     {
@@ -494,25 +513,6 @@
       "caption": "レギュラーガソリン全国平均（12月14日調査）",
       "score": 0.0,
       "z": 0.0,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "usd-jpy",
-      "name": "ドル円レート",
-      "category": "経済",
-      "value_display": "161.82円",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -0.1,
-        "display": "-0.1円",
-        "direction": "down",
-        "prev_value": 161.92,
-        "prev_date": "2026-12-24"
-      },
-      "caption": "1ドル＝161.82円（12月25日）",
-      "score": 0.0,
-      "z": -1.0,
       "label": "通常の範囲"
     },
     {
@@ -804,19 +804,19 @@
       "slug": "elec-usage-tokyo",
       "name": "東京エリアの電力使用率",
       "category": "インフラ",
-      "value_display": "90%",
+      "value_display": "87%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 4.0,
-        "display": "+4.0pt",
+        "value": 1.0,
+        "display": "+1.0pt",
         "direction": "up",
         "prev_value": 86.0,
         "prev_date": "2026-12-29"
       },
-      "caption": "ピークは19:00〜20:00の見込み",
+      "caption": "ピークは18:00〜19:00の見込み",
       "score": 0.0,
-      "z": 0.0,
+      "z": -1.0,
       "label": "通常の範囲"
     },
     {
@@ -827,15 +827,15 @@
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 4.0,
-        "display": "+4.0pt",
-        "direction": "up",
-        "prev_value": 36.0,
-        "prev_date": "2026-12-28"
+        "value": 0.0,
+        "display": "+0.0pt",
+        "direction": "flat",
+        "prev_value": 40.0,
+        "prev_date": "2026-12-29"
       },
       "caption": "きょうのピークで電力の40%を太陽光がまかなった",
       "score": 0.0,
-      "z": -0.75,
+      "z": -1.25,
       "label": "通常の範囲"
     },
     {
