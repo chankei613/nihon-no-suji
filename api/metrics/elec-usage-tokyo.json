@@ -8,14 +8,14 @@
     "name": "東京電力パワーグリッド でんき予報",
     "url": "https://www.tepco.co.jp/forecast/html/images/juyo-s1-j.csv"
   },
-  "updated_at": "2026-12-30T18:47:58+09:00",
+  "updated_at": "2026-12-31T02:56:14+09:00",
   "summary": {
-    "count": 120,
+    "count": 121,
     "first_date": "2026-09-02",
-    "last_date": "2026-12-30",
+    "last_date": "2026-12-31",
     "min_30d": 80.0,
     "max_30d": 95.0,
-    "avg_30d": 86.63
+    "avg_30d": 86.7
   },
   "history": [
     {
@@ -497,17 +497,21 @@
     {
       "date": "2026-12-30",
       "value": 83.0
+    },
+    {
+      "date": "2026-12-31",
+      "value": 91.0
     }
   ],
   "latest_detail": {
-    "reserve_rate": 20.0,
-    "peak_supply_10MW": 4207.0,
-    "forecast_peak_demand_10MW": 3499.0,
-    "current_demand_10MW": 3366.0,
-    "current_demand_time": "17:00",
-    "current_usage_rate": 84.0,
-    "peak_timeband": "19:00〜20:00",
+    "reserve_rate": 9.0,
+    "peak_supply_10MW": 3598.0,
+    "forecast_peak_demand_10MW": 3289.0,
+    "current_demand_10MW": 2607.0,
+    "current_demand_time": "1:00",
+    "current_usage_rate": 91.0,
+    "peak_timeband": "18:00〜19:00",
     "area": "東京",
-    "caption": "ピークは19:00〜20:00の見込み"
+    "caption": "ピークは18:00〜19:00の見込み"
   }
 }
