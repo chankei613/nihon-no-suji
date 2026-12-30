@@ -8,14 +8,14 @@
     "name": "国土交通省 近畿地方整備局",
     "url": "https://www.kkr.mlit.go.jp/river/json/dam.json"
   },
-  "updated_at": "2026-12-31T02:56:14+09:00",
+  "updated_at": "2026-12-31T08:56:59+09:00",
   "summary": {
-    "count": 121,
+    "count": 122,
     "first_date": "2026-09-01",
-    "last_date": "2026-12-30",
+    "last_date": "2026-12-31",
     "min_30d": -16.0,
     "max_30d": 10.0,
-    "avg_30d": 0.63
+    "avg_30d": 1.4
   },
   "history": [
     {
@@ -501,12 +501,16 @@
     {
       "date": "2026-12-30",
       "value": 7.0
+    },
+    {
+      "date": "2026-12-31",
+      "value": 7.0
     }
   ],
   "latest_detail": {
     "unit": "cm",
     "basis": "B.S.L.（琵琶湖基準水位）",
-    "station_diff": -1.0,
+    "station_diff": 0.0,
     "caption": "基準水位(B.S.L.)より7cm高い"
   }
 }
