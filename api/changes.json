@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:56:59+09:00",
+  "generated_at": "2026-12-31T16:10:56+09:00",
   "date": "2026-12-31",
   "changes": [
     {
@@ -25,39 +25,39 @@
       "slug": "fuji-temp",
       "name": "富士山頂の気温",
       "category": "自然",
-      "value_display": "-10.9℃",
+      "value_display": "-8.1℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 8.9,
-        "display": "+8.9℃",
+        "value": 11.7,
+        "display": "+11.7℃",
         "direction": "up",
         "prev_value": -19.8,
         "prev_date": "2026-12-30"
       },
-      "caption": "真冬並みの厳しい寒さ",
-      "score": 3.29,
-      "z": 3.29,
+      "caption": "氷点下。街とはまるで別世界",
+      "score": 4.94,
+      "z": 4.94,
       "label": "かなり珍しい変化"
     },
     {
-      "slug": "solar-share-tokyo",
-      "name": "東京エリアの太陽光発電シェア（ピーク）",
-      "category": "インフラ",
-      "value_display": "8%",
+      "slug": "tokyo-week-max-forecast",
+      "name": "今週いちばん暑くなりそうな日の予想最高気温",
+      "category": "自然",
+      "value_display": "11℃",
       "change": {
-        "type": "percentage_point",
+        "type": "absolute",
         "available": true,
-        "value": -34.0,
-        "display": "-34.0pt",
+        "value": -4.0,
+        "display": "-4℃",
         "direction": "down",
-        "prev_value": 42.0,
+        "prev_value": 15.0,
         "prev_date": "2026-12-30"
       },
-      "caption": "きょうのピークで電力の8%を太陽光がまかなった",
-      "score": 2.88,
-      "z": 2.88,
-      "label": "いつもより大きな変化"
+      "caption": "1月5日ごろがいちばん暑くなりそう",
+      "score": 3.0,
+      "z": 3.0,
+      "label": "かなり珍しい変化"
     },
     {
       "slug": "cold-points-0",
@@ -79,22 +79,41 @@
       "label": "いつもより大きな変化"
     },
     {
-      "slug": "tokyo-max-temp",
-      "name": "東京の最高気温",
-      "category": "自然",
-      "value_display": "5.9℃",
+      "slug": "quakes-24h",
+      "name": "地震回数（過去24時間・震度1以上）",
+      "category": "防災",
+      "value_display": "2回",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -5.5,
-        "display": "-5.5℃",
+        "value": -8,
+        "display": "-8回",
         "direction": "down",
-        "prev_value": 11.4,
+        "prev_value": 10,
         "prev_date": "2026-12-30"
       },
-      "caption": "冬の寒さ",
-      "score": 1.89,
-      "z": 1.89,
+      "caption": "最大は宮城県北部の震度1",
+      "score": 2.5,
+      "z": 2.5,
+      "label": "いつもより大きな変化"
+    },
+    {
+      "slug": "solar-share-tokyo",
+      "name": "東京エリアの太陽光発電シェア（ピーク）",
+      "category": "インフラ",
+      "value_display": "12%",
+      "change": {
+        "type": "percentage_point",
+        "available": true,
+        "value": -30.0,
+        "display": "-30.0pt",
+        "direction": "down",
+        "prev_value": 42.0,
+        "prev_date": "2026-12-30"
+      },
+      "caption": "きょうのピークで電力の12%を太陽光がまかなった",
+      "score": 2.38,
+      "z": 2.38,
       "label": "いつもより大きな変化"
     },
     {
@@ -117,22 +136,22 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "max-temp",
-      "name": "全国最高気温",
+      "slug": "min-pressure",
+      "name": "全国の最低海面気圧",
       "category": "自然",
-      "value_display": "24.7℃",
+      "value_display": "996.7hPa",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -1.7,
-        "display": "-1.7℃",
+        "value": -8.9,
+        "display": "-8.9hPa",
         "direction": "down",
-        "prev_value": 26.4,
+        "prev_value": 1005.6,
         "prev_date": "2026-12-30"
       },
-      "caption": "安次嶺｜きょう日本でいちばん暑い",
-      "score": 1.0,
-      "z": 1.0,
+      "caption": "潮岬｜全国でいちばん気圧が低い",
+      "score": 1.1,
+      "z": 1.1,
       "label": "通常の範囲"
     },
     {
@@ -193,22 +212,41 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "elec-usage-tokyo",
-      "name": "東京エリアの電力使用率",
-      "category": "インフラ",
-      "value_display": "89%",
+      "slug": "snow-points",
+      "name": "雪が積もっている地点数",
+      "category": "自然",
+      "value_display": "229地点",
       "change": {
-        "type": "percentage_point",
+        "type": "absolute",
         "available": true,
-        "value": 6.0,
-        "display": "+6.0pt",
-        "direction": "up",
-        "prev_value": 83.0,
+        "value": -19,
+        "display": "-19地点",
+        "direction": "down",
+        "prev_value": 248,
         "prev_date": "2026-12-30"
       },
-      "caption": "ピークは18:00〜19:00の見込み",
-      "score": 1.0,
-      "z": 1.0,
+      "caption": "雪が積もっている地点",
+      "score": 0.87,
+      "z": 0.87,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "tokyo-max-temp",
+      "name": "東京の最高気温",
+      "category": "自然",
+      "value_display": "7.8℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -3.6,
+        "display": "-3.6℃",
+        "direction": "down",
+        "prev_value": 11.4,
+        "prev_date": "2026-12-30"
+      },
+      "caption": "冬の寒さ",
+      "score": 0.83,
+      "z": 0.83,
       "label": "通常の範囲"
     },
     {
@@ -231,22 +269,60 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "snow-points",
-      "name": "雪が積もっている地点数",
+      "slug": "rain-points",
+      "name": "雨が降った地点数",
       "category": "自然",
-      "value_display": "248地点",
+      "value_display": "210地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -14,
-        "display": "-14地点",
-        "direction": "down",
-        "prev_value": 262,
-        "prev_date": "2026-12-28"
+        "value": 138,
+        "display": "+138地点",
+        "direction": "up",
+        "prev_value": 72,
+        "prev_date": "2026-12-30"
       },
-      "caption": "雪が積もっている地点",
-      "score": 0.29,
-      "z": 0.29,
+      "caption": "きょう雨が降った地点",
+      "score": 0.25,
+      "z": 0.25,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "max-snow",
+      "name": "全国最深積雪",
+      "category": "自然",
+      "value_display": "132cm",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -13.0,
+        "display": "-13cm",
+        "direction": "down",
+        "prev_value": 145.0,
+        "prev_date": "2026-12-30"
+      },
+      "caption": "朱鞠内｜全国でいちばん雪が深い",
+      "score": 0.08,
+      "z": 0.08,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "max-temp",
+      "name": "全国最高気温",
+      "category": "自然",
+      "value_display": "25.9℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -0.5,
+        "display": "-0.5℃",
+        "direction": "down",
+        "prev_value": 26.4,
+        "prev_date": "2026-12-30"
+      },
+      "caption": "北大東｜きょう日本でいちばん暑い",
+      "score": 0.0,
+      "z": -0.5,
       "label": "通常の範囲"
     },
     {
@@ -272,19 +348,19 @@
       "slug": "max-precip-24h",
       "name": "全国最大24時間降水量",
       "category": "自然",
-      "value_display": "55mm",
+      "value_display": "57.5mm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -6.0,
-        "display": "-6mm",
+        "value": -3.5,
+        "display": "-3.5mm",
         "direction": "down",
         "prev_value": 61.0,
         "prev_date": "2026-12-30"
       },
-      "caption": "天城｜この24時間でいちばん降った",
+      "caption": "屋久島｜この24時間でいちばん降った",
       "score": 0.0,
-      "z": -1.15,
+      "z": -1.35,
       "label": "通常の範囲"
     },
     {
@@ -345,25 +421,6 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "rain-points",
-      "name": "雨が降った地点数",
-      "category": "自然",
-      "value_display": "99地点",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 27,
-        "display": "+27地点",
-        "direction": "up",
-        "prev_value": 72,
-        "prev_date": "2026-12-30"
-      },
-      "caption": "きょう雨が降った地点",
-      "score": 0.0,
-      "z": -0.95,
-      "label": "通常の範囲"
-    },
-    {
       "slug": "max-precip-1h",
       "name": "全国最大1時間降水量",
       "category": "自然",
@@ -386,19 +443,19 @@
       "slug": "max-precip-3h",
       "name": "全国最大3時間降水量",
       "category": "自然",
-      "value_display": "14mm",
+      "value_display": "15mm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 1.0,
-        "display": "+1mm",
+        "value": 2.0,
+        "display": "+2mm",
         "direction": "up",
         "prev_value": 13.0,
         "prev_date": "2026-12-30"
       },
-      "caption": "小宝島｜この3時間でいちばん激しく降った",
+      "caption": "男鹿真山｜この3時間でいちばん激しく降った",
       "score": 0.0,
-      "z": -1.11,
+      "z": -1.0,
       "label": "通常の範囲"
     },
     {
@@ -440,25 +497,6 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "tokyo-week-max-forecast",
-      "name": "今週いちばん暑くなりそうな日の予想最高気温",
-      "category": "自然",
-      "value_display": "15℃",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 0.0,
-        "display": "±0℃",
-        "direction": "flat",
-        "prev_value": 15.0,
-        "prev_date": "2026-12-30"
-      },
-      "caption": "1月1日ごろがいちばん暑くなりそう",
-      "score": 0.0,
-      "z": -1.0,
-      "label": "通常の範囲"
-    },
-    {
       "slug": "tokyo-forecast-pop",
       "name": "東京のあしたの降水確率",
       "category": "自然",
@@ -478,60 +516,22 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "min-pressure",
-      "name": "全国の最低海面気圧",
-      "category": "自然",
-      "value_display": "1002.5hPa",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -3.1,
-        "display": "-3.1hPa",
-        "direction": "down",
-        "prev_value": 1005.6,
-        "prev_date": "2026-12-30"
-      },
-      "caption": "沖永良部｜全国でいちばん気圧が低い",
-      "score": 0.0,
-      "z": -0.74,
-      "label": "通常の範囲"
-    },
-    {
       "slug": "max-wind",
       "name": "全国最大風速（10分平均）",
       "category": "自然",
-      "value_display": "13.6m/s",
+      "value_display": "16.4m/s",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -3.2,
-        "display": "-3.2m/s",
+        "value": -0.4,
+        "display": "-0.4m/s",
         "direction": "down",
         "prev_value": 16.8,
         "prev_date": "2026-12-30"
       },
-      "caption": "奥尻｜全国でいちばん風が強い（10分平均）",
+      "caption": "室戸岬｜全国でいちばん風が強い（10分平均）",
       "score": 0.0,
-      "z": 0.0,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "max-snow",
-      "name": "全国最深積雪",
-      "category": "自然",
-      "value_display": "145cm",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 9.0,
-        "display": "+9cm",
-        "direction": "up",
-        "prev_value": 136.0,
-        "prev_date": "2026-12-28"
-      },
-      "caption": "朱鞠内｜全国でいちばん雪が深い",
-      "score": 0.0,
-      "z": -0.43,
+      "z": -1.35,
       "label": "通常の範囲"
     },
     {
@@ -839,20 +839,20 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "quakes-24h",
-      "name": "地震回数（過去24時間・震度1以上）",
-      "category": "防災",
-      "value_display": "8回",
+      "slug": "elec-usage-tokyo",
+      "name": "東京エリアの電力使用率",
+      "category": "インフラ",
+      "value_display": "85%",
       "change": {
-        "type": "absolute",
+        "type": "percentage_point",
         "available": true,
-        "value": -2,
-        "display": "-2回",
-        "direction": "down",
-        "prev_value": 10,
+        "value": 2.0,
+        "display": "+2.0pt",
+        "direction": "up",
+        "prev_value": 83.0,
         "prev_date": "2026-12-30"
       },
-      "caption": "最大は青森県津軽北部の震度4",
+      "caption": "ピークは17:00〜18:00の見込み",
       "score": 0.0,
       "z": -1.0,
       "label": "通常の範囲"
