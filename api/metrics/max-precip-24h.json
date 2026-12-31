@@ -8,15 +8,15 @@
     "name": "気象庁「最新の気象データ」",
     "url": "https://www.data.jma.go.jp/stats/data/mdrr/pre_rct/alltable/pre24h00_rct.csv"
   },
-  "updated_at": "2026-12-31T16:10:56+09:00",
+  "updated_at": "2027-01-01T00:40:19+09:00",
   "summary": {
-    "count": 121,
+    "count": 122,
     "first_date": "2026-09-02",
-    "last_date": "2026-12-31",
+    "last_date": "2027-01-01",
     "min_30d": 18.5,
     "max_30d": 272.0,
-    "avg_30d": 87.53,
-    "record_1st": 484.0,
+    "avg_30d": 86.9,
+    "record_1st": 462.5,
     "all_time_record": false
   },
   "history": [
@@ -503,13 +503,17 @@
     {
       "date": "2026-12-31",
       "value": 57.5
+    },
+    {
+      "date": "2027-01-01",
+      "value": 54.5
     }
   ],
   "latest_detail": {
-    "place": "屋久島",
-    "pref": "鹿児島県",
-    "caption": "屋久島｜この24時間でいちばん降った",
-    "record_1st": 484.0,
+    "place": "赤江",
+    "pref": "宮崎県",
+    "caption": "赤江｜この24時間でいちばん降った",
+    "record_1st": 462.5,
     "all_time_record": false
   }
 }

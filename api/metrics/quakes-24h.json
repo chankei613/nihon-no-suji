@@ -8,14 +8,14 @@
     "name": "P2P地震情報 API（元データ：気象庁）",
     "url": "https://api.p2pquake.net/v2/history?codes=551"
   },
-  "updated_at": "2026-12-31T16:10:56+09:00",
+  "updated_at": "2027-01-01T00:40:19+09:00",
   "summary": {
-    "count": 121,
+    "count": 122,
     "first_date": "2026-09-02",
-    "last_date": "2026-12-31",
+    "last_date": "2027-01-01",
     "min_30d": 1,
     "max_30d": 13,
-    "avg_30d": 5.93
+    "avg_30d": 5.9
   },
   "history": [
     {
@@ -501,24 +501,28 @@
     {
       "date": "2026-12-31",
       "value": 2
+    },
+    {
+      "date": "2027-01-01",
+      "value": 2
     }
   ],
   "latest_detail": {
-    "caption": "最大は宮城県北部の震度1",
+    "caption": "最大は熊本県天草・芦北地方の震度1",
     "window_hours": 24,
-    "max_magnitude": 4,
+    "max_magnitude": 2.6,
     "strongest": {
-      "time": "2026-12-30T16:32:00+09:00",
-      "scale": 10,
-      "name": "宮城県北部",
-      "magnitude": 4,
-      "depth": 110
-    },
-    "latest": {
-      "time": "2026-12-31T08:59:00+09:00",
+      "time": "2026-12-31T22:10:00+09:00",
       "scale": 10,
       "name": "熊本県天草・芦北地方",
-      "magnitude": 2.2,
+      "magnitude": 2.6,
+      "depth": 0
+    },
+    "latest": {
+      "time": "2026-12-31T22:10:00+09:00",
+      "scale": 10,
+      "name": "熊本県天草・芦北地方",
+      "magnitude": 2.6,
       "depth": 0
     },
     "capped": false
