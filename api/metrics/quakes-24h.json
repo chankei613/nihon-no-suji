@@ -8,14 +8,14 @@
     "name": "P2P地震情報 API（元データ：気象庁）",
     "url": "https://api.p2pquake.net/v2/history?codes=551"
   },
-  "updated_at": "2027-01-01T00:40:19+09:00",
+  "updated_at": "2027-01-01T07:06:55+09:00",
   "summary": {
     "count": 122,
     "first_date": "2026-09-02",
     "last_date": "2027-01-01",
     "min_30d": 1,
     "max_30d": 13,
-    "avg_30d": 5.9
+    "avg_30d": 5.97
   },
   "history": [
     {
@@ -504,25 +504,25 @@
     },
     {
       "date": "2027-01-01",
-      "value": 2
+      "value": 4
     }
   ],
   "latest_detail": {
-    "caption": "最大は熊本県天草・芦北地方の震度1",
+    "caption": "最大は熊本県熊本地方の震度2",
     "window_hours": 24,
     "max_magnitude": 2.6,
     "strongest": {
-      "time": "2026-12-31T22:10:00+09:00",
-      "scale": 10,
-      "name": "熊本県天草・芦北地方",
-      "magnitude": 2.6,
+      "time": "2027-01-01T03:10:00+09:00",
+      "scale": 20,
+      "name": "熊本県熊本地方",
+      "magnitude": 2.5,
       "depth": 0
     },
     "latest": {
-      "time": "2026-12-31T22:10:00+09:00",
-      "scale": 10,
-      "name": "熊本県天草・芦北地方",
-      "magnitude": 2.6,
+      "time": "2027-01-01T03:10:00+09:00",
+      "scale": 20,
+      "name": "熊本県熊本地方",
+      "magnitude": 2.5,
       "depth": 0
     },
     "capped": false
