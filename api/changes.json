@@ -1,24 +1,24 @@
 {
-  "generated_at": "2027-01-01T07:06:55+09:00",
+  "generated_at": "2027-01-01T12:08:04+09:00",
   "date": "2027-01-01",
   "changes": [
     {
       "slug": "warned-municipalities",
       "name": "気象警報が出ている市町村数",
       "category": "防災",
-      "value_display": "143市町村",
+      "value_display": "156市町村",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 143,
-        "display": "+143市町村",
+        "value": 156,
+        "display": "+156市町村",
         "direction": "up",
         "prev_value": 0,
         "prev_date": "2026-12-31"
       },
-      "caption": "143市町村に気象警報",
-      "score": 70.5,
-      "z": 70.5,
+      "caption": "156市町村に気象警報",
+      "score": 77.0,
+      "z": 77.0,
       "label": "かなり珍しい変化"
     },
     {
@@ -60,6 +60,63 @@
       "label": "かなり珍しい変化"
     },
     {
+      "slug": "min-pressure",
+      "name": "全国の最低海面気圧",
+      "category": "自然",
+      "value_display": "976.6hPa",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -20.1,
+        "display": "-20.1hPa",
+        "direction": "down",
+        "prev_value": 996.7,
+        "prev_date": "2026-12-31"
+      },
+      "caption": "網走｜台風や発達した低気圧が近い",
+      "score": 4.5,
+      "z": 4.5,
+      "label": "かなり珍しい変化"
+    },
+    {
+      "slug": "solar-share-tokyo",
+      "name": "東京エリアの太陽光発電シェア（ピーク）",
+      "category": "インフラ",
+      "value_display": "48%",
+      "change": {
+        "type": "percentage_point",
+        "available": true,
+        "value": 36.0,
+        "display": "+36.0pt",
+        "direction": "up",
+        "prev_value": 12.0,
+        "prev_date": "2026-12-31"
+      },
+      "caption": "きょうのピークで電力の48%を太陽光がまかなった",
+      "score": 3.12,
+      "z": 3.12,
+      "label": "かなり珍しい変化"
+    },
+    {
+      "slug": "fuji-temp",
+      "name": "富士山頂の気温",
+      "category": "自然",
+      "value_display": "-16.6℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -8.5,
+        "display": "-8.5℃",
+        "direction": "down",
+        "prev_value": -8.1,
+        "prev_date": "2026-12-31"
+      },
+      "caption": "真冬並みの厳しい寒さ",
+      "score": 3.06,
+      "z": 3.06,
+      "label": "かなり珍しい変化"
+    },
+    {
       "slug": "national-temp-spread",
       "name": "全国の気温差（最も暑い地点と寒い地点）",
       "category": "自然",
@@ -79,60 +136,22 @@
       "label": "いつもより大きな変化"
     },
     {
-      "slug": "min-pressure",
-      "name": "全国の最低海面気圧",
+      "slug": "min-humidity",
+      "name": "全国の最小湿度",
       "category": "自然",
-      "value_display": "981.7hPa",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -15.0,
-        "display": "-15hPa",
-        "direction": "down",
-        "prev_value": 996.7,
-        "prev_date": "2026-12-31"
-      },
-      "caption": "深浦｜台風や発達した低気圧が近い",
-      "score": 2.91,
-      "z": 2.91,
-      "label": "いつもより大きな変化"
-    },
-    {
-      "slug": "cold-points-0",
-      "name": "0℃を下回った地点数",
-      "category": "自然",
-      "value_display": "225地点",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -176,
-        "display": "-176地点",
-        "direction": "down",
-        "prev_value": 401,
-        "prev_date": "2026-12-31"
-      },
-      "caption": "きょう0℃を下回った地点",
-      "score": 2.76,
-      "z": 2.76,
-      "label": "いつもより大きな変化"
-    },
-    {
-      "slug": "solar-share-tokyo",
-      "name": "東京エリアの太陽光発電シェア（ピーク）",
-      "category": "インフラ",
-      "value_display": "12%",
+      "value_display": "24%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": -30.0,
-        "display": "-30.0pt",
+        "value": -12.0,
+        "display": "-12.0pt",
         "direction": "down",
-        "prev_value": 42.0,
-        "prev_date": "2026-12-30"
+        "prev_value": 36.0,
+        "prev_date": "2026-12-31"
       },
-      "caption": "きょうのピークで電力の12%を太陽光がまかなった",
-      "score": 2.38,
-      "z": 2.38,
+      "caption": "秩父｜全国でいちばん空気が乾いている",
+      "score": 2.67,
+      "z": 2.67,
       "label": "いつもより大きな変化"
     },
     {
@@ -174,6 +193,25 @@
       "label": "いつもより大きな変化"
     },
     {
+      "slug": "tokyo-max-temp",
+      "name": "東京の最高気温",
+      "category": "自然",
+      "value_display": "13.1℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 5.3,
+        "display": "+5.3℃",
+        "direction": "up",
+        "prev_value": 7.8,
+        "prev_date": "2026-12-31"
+      },
+      "caption": "きょうの東京の最高気温",
+      "score": 1.78,
+      "z": 1.78,
+      "label": "いつもより大きな変化"
+    },
+    {
       "slug": "tokyo-forecast-pop",
       "name": "東京のあしたの降水確率",
       "category": "自然",
@@ -209,6 +247,44 @@
       "caption": "八丈島｜この1時間でいちばん降った",
       "score": 1.43,
       "z": 1.43,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "cold-points-0",
+      "name": "0℃を下回った地点数",
+      "category": "自然",
+      "value_display": "289地点",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -112,
+        "display": "-112地点",
+        "direction": "down",
+        "prev_value": 401,
+        "prev_date": "2026-12-31"
+      },
+      "caption": "きょう0℃を下回った地点",
+      "score": 1.03,
+      "z": 1.03,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "tokyo-sunshine-hours",
+      "name": "東京の日照時間",
+      "category": "自然",
+      "value_display": "1時間00分",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 48,
+        "display": "+48分",
+        "direction": "up",
+        "prev_value": 12,
+        "prev_date": "2026-12-31"
+      },
+      "caption": "きょうの東京の日照時間（ここまでの積算）",
+      "score": 1.0,
+      "z": 1.0,
       "label": "通常の範囲"
     },
     {
@@ -269,6 +345,25 @@
       "label": "通常の範囲"
     },
     {
+      "slug": "rain-points",
+      "name": "雨が降った地点数",
+      "category": "自然",
+      "value_display": "354地点",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": 144,
+        "display": "+144地点",
+        "direction": "up",
+        "prev_value": 210,
+        "prev_date": "2026-12-31"
+      },
+      "caption": "きょう雨が降った地点",
+      "score": 0.32,
+      "z": 0.32,
+      "label": "通常の範囲"
+    },
+    {
       "slug": "max-snow",
       "name": "全国最深積雪",
       "category": "自然",
@@ -307,34 +402,15 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "tokyo-max-temp",
-      "name": "東京の最高気温",
-      "category": "自然",
-      "value_display": "5.9℃",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -1.9,
-        "display": "-1.9℃",
-        "direction": "down",
-        "prev_value": 7.8,
-        "prev_date": "2026-12-31"
-      },
-      "caption": "冬の寒さ",
-      "score": 0.0,
-      "z": -0.11,
-      "label": "通常の範囲"
-    },
-    {
       "slug": "max-precip-24h",
       "name": "全国最大24時間降水量",
       "category": "自然",
-      "value_display": "75.5mm",
+      "value_display": "78mm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 18.0,
-        "display": "+18mm",
+        "value": 20.5,
+        "display": "+20.5mm",
         "direction": "up",
         "prev_value": 57.5,
         "prev_date": "2026-12-31"
@@ -402,44 +478,6 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "tokyo-sunshine-hours",
-      "name": "東京の日照時間",
-      "category": "自然",
-      "value_display": "0時間00分",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -12,
-        "display": "-12分",
-        "direction": "down",
-        "prev_value": 12,
-        "prev_date": "2026-12-31"
-      },
-      "caption": "きょうはまだ日照なし",
-      "score": 0.0,
-      "z": -0.33,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "rain-points",
-      "name": "雨が降った地点数",
-      "category": "自然",
-      "value_display": "223地点",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 13,
-        "display": "+13地点",
-        "direction": "up",
-        "prev_value": 210,
-        "prev_date": "2026-12-31"
-      },
-      "caption": "きょう雨が降った地点",
-      "score": 0.0,
-      "z": -1.12,
-      "label": "通常の範囲"
-    },
-    {
       "slug": "max-precip-3h",
       "name": "全国最大3時間降水量",
       "category": "自然",
@@ -475,44 +513,6 @@
       "caption": "1月5日ごろがいちばん暑くなりそう",
       "score": 0.0,
       "z": -1.0,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "min-humidity",
-      "name": "全国の最小湿度",
-      "category": "自然",
-      "value_display": "39%",
-      "change": {
-        "type": "percentage_point",
-        "available": true,
-        "value": 3.0,
-        "display": "+3.0pt",
-        "direction": "up",
-        "prev_value": 36.0,
-        "prev_date": "2026-12-31"
-      },
-      "caption": "にかほ｜全国でいちばん空気が乾いている",
-      "score": 0.0,
-      "z": -0.33,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "fuji-temp",
-      "name": "富士山頂の気温",
-      "category": "自然",
-      "value_display": "-11.2℃",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -3.1,
-        "display": "-3.1℃",
-        "direction": "down",
-        "prev_value": -8.1,
-        "prev_date": "2026-12-31"
-      },
-      "caption": "真冬並みの厳しい寒さ",
-      "score": 0.0,
-      "z": -0.13,
       "label": "通常の範囲"
     },
     {
@@ -842,19 +842,19 @@
       "slug": "quakes-24h",
       "name": "地震回数（過去24時間・震度1以上）",
       "category": "防災",
-      "value_display": "4回",
+      "value_display": "5回",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 2,
-        "display": "+2回",
+        "value": 3,
+        "display": "+3回",
         "direction": "up",
         "prev_value": 2,
         "prev_date": "2026-12-31"
       },
-      "caption": "最大は熊本県熊本地方の震度2",
+      "caption": "最大は熊本県天草・芦北地方の震度2",
       "score": 0.0,
-      "z": -1.0,
+      "z": 0.0,
       "label": "通常の範囲"
     },
     {
