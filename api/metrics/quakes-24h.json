@@ -8,14 +8,14 @@
     "name": "P2P地震情報 API（元データ：気象庁）",
     "url": "https://api.p2pquake.net/v2/history?codes=551"
   },
-  "updated_at": "2027-01-02T05:22:34+09:00",
+  "updated_at": "2027-01-02T10:31:49+09:00",
   "summary": {
     "count": 123,
     "first_date": "2026-09-02",
     "last_date": "2027-01-02",
     "min_30d": 1,
     "max_30d": 13,
-    "avg_30d": 6.4
+    "avg_30d": 6.37
   },
   "history": [
     {
@@ -508,7 +508,7 @@
     },
     {
       "date": "2027-01-02",
-      "value": 9
+      "value": 8
     }
   ],
   "latest_detail": {
@@ -523,11 +523,11 @@
       "depth": 70
     },
     "latest": {
-      "time": "2027-01-02T03:30:00+09:00",
+      "time": "2027-01-02T09:13:00+09:00",
       "scale": 10,
-      "name": "釧路沖",
-      "magnitude": 3.4,
-      "depth": 40
+      "name": "熊本県熊本地方",
+      "magnitude": 2.7,
+      "depth": 10
     },
     "capped": false
   }

@@ -8,15 +8,15 @@
     "name": "気象庁「最新の気象データ」",
     "url": "https://www.data.jma.go.jp/stats/data/mdrr/tem_rct/alltable/mntemsadext00_rct.csv"
   },
-  "updated_at": "2027-01-02T05:22:34+09:00",
+  "updated_at": "2027-01-02T10:31:49+09:00",
   "summary": {
     "count": 123,
     "first_date": "2026-09-02",
     "last_date": "2027-01-02",
     "min_30d": -32.1,
     "max_30d": -7.0,
-    "avg_30d": -19.76,
-    "record_1st": -29.2,
+    "avg_30d": -19.79,
+    "record_1st": -30.3,
     "year_extreme": false,
     "all_time_record": false
   },
@@ -511,14 +511,16 @@
     },
     {
       "date": "2027-01-02",
-      "value": -17.1
+      "value": -18.0
     }
   ],
   "latest_detail": {
-    "place": "菅平",
-    "pref": "長野県",
-    "caption": "菅平｜きょう日本でいちばん寒い",
-    "record_1st": -29.2,
+    "place": "穂別",
+    "pref": "北海道胆振地方",
+    "caption": "穂別｜きょう日本でいちばん寒い",
+    "normal_diff": -4.4,
+    "station_prev_diff": -8.5,
+    "record_1st": -30.3,
     "year_extreme": false,
     "all_time_record": false
   }

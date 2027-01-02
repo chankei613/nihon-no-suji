@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T05:22:34+09:00",
+  "generated_at": "2027-01-02T10:31:49+09:00",
   "series": [
     {
       "slug": "max-temp",
@@ -264,12 +264,12 @@
       "name": "全国最低気温",
       "category": "自然",
       "unit": "℃",
-      "value_display": "-17.1℃",
+      "value_display": "-18℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -4.0,
-        "display": "-4℃",
+        "value": -4.9,
+        "display": "-4.9℃",
         "direction": "down",
         "prev_value": -13.1,
         "prev_date": "2027-01-01"
@@ -513,7 +513,7 @@
         },
         {
           "date": "2027-01-02",
-          "value": -17.1
+          "value": -18.0
         }
       ]
     },
@@ -522,12 +522,12 @@
       "name": "東京の最高気温",
       "category": "自然",
       "unit": "℃",
-      "value_display": "2.2℃",
+      "value_display": "5.2℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -14.7,
-        "display": "-14.7℃",
+        "value": -11.7,
+        "display": "-11.7℃",
         "direction": "down",
         "prev_value": 16.9,
         "prev_date": "2027-01-01"
@@ -771,7 +771,7 @@
         },
         {
           "date": "2027-01-02",
-          "value": 2.2
+          "value": 5.2
         }
       ]
     },
@@ -780,12 +780,12 @@
       "name": "全国最大24時間降水量",
       "category": "自然",
       "unit": "mm",
-      "value_display": "49mm",
+      "value_display": "49.5mm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -29.0,
-        "display": "-29mm",
+        "value": -28.5,
+        "display": "-28.5mm",
         "direction": "down",
         "prev_value": 78.0,
         "prev_date": "2027-01-01"
@@ -1029,7 +1029,7 @@
         },
         {
           "date": "2027-01-02",
-          "value": 49.0
+          "value": 49.5
         }
       ]
     },
@@ -2328,13 +2328,13 @@
       "name": "東京の日照時間",
       "category": "自然",
       "unit": "",
-      "value_display": "0時間00分",
+      "value_display": "1時間00分",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -60,
-        "display": "-60分",
-        "direction": "down",
+        "value": 0,
+        "display": "±0分",
+        "direction": "flat",
         "prev_value": 60,
         "prev_date": "2027-01-01"
       },
@@ -2577,7 +2577,7 @@
         },
         {
           "date": "2027-01-02",
-          "value": 0
+          "value": 60
         }
       ]
     },
@@ -2586,12 +2586,12 @@
       "name": "雨が降った地点数",
       "category": "自然",
       "unit": "地点",
-      "value_display": "69地点",
+      "value_display": "135地点",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -308,
-        "display": "-308地点",
+        "value": -242,
+        "display": "-242地点",
         "direction": "down",
         "prev_value": 377,
         "prev_date": "2027-01-01"
@@ -2835,7 +2835,7 @@
         },
         {
           "date": "2027-01-02",
-          "value": 69
+          "value": 135
         }
       ]
     },
@@ -4650,12 +4650,12 @@
       "name": "全国の最低海面気圧",
       "category": "自然",
       "unit": "hPa",
-      "value_display": "974.4hPa",
+      "value_display": "973.7hPa",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0.9,
-        "display": "+0.9hPa",
+        "value": 0.2,
+        "display": "+0.2hPa",
         "direction": "up",
         "prev_value": 973.5,
         "prev_date": "2027-01-01"
@@ -4899,7 +4899,7 @@
         },
         {
           "date": "2027-01-02",
-          "value": 974.4
+          "value": 973.7
         }
       ]
     },
@@ -5166,12 +5166,12 @@
       "name": "全国の最小湿度",
       "category": "自然",
       "unit": "%",
-      "value_display": "34%",
+      "value_display": "23%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 14.0,
-        "display": "+14.0pt",
+        "value": 3.0,
+        "display": "+3.0pt",
         "direction": "up",
         "prev_value": 20.0,
         "prev_date": "2027-01-01"
@@ -5415,7 +5415,7 @@
         },
         {
           "date": "2027-01-02",
-          "value": 34.0
+          "value": 23.0
         }
       ]
     },
@@ -5660,12 +5660,12 @@
       "name": "富士山頂の気温",
       "category": "自然",
       "unit": "℃",
-      "value_display": "-23.1℃",
+      "value_display": "-23.4℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 2.6,
-        "display": "+2.6℃",
+        "value": 2.3,
+        "display": "+2.3℃",
         "direction": "up",
         "prev_value": -25.7,
         "prev_date": "2027-01-01"
@@ -5909,7 +5909,7 @@
         },
         {
           "date": "2027-01-02",
-          "value": -23.1
+          "value": -23.4
         }
       ]
     },
@@ -7208,12 +7208,12 @@
       "name": "気象警報が出ている市町村数",
       "category": "防災",
       "unit": "市町村",
-      "value_display": "112市町村",
+      "value_display": "132市町村",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -83,
-        "display": "-83市町村",
+        "value": -63,
+        "display": "-63市町村",
         "direction": "down",
         "prev_value": 195,
         "prev_date": "2027-01-01"
@@ -7457,7 +7457,7 @@
         },
         {
           "date": "2027-01-02",
-          "value": 112
+          "value": 132
         }
       ]
     },
@@ -11594,21 +11594,17 @@
       "name": "琵琶湖の水位",
       "category": "自然",
       "unit": "cm",
-      "value_display": "6cm",
+      "value_display": "7cm",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -1.0,
-        "display": "-1cm",
-        "direction": "down",
-        "prev_value": 7.0,
-        "prev_date": "2026-12-31"
+        "value": 1.0,
+        "display": "+1cm",
+        "direction": "up",
+        "prev_value": 6.0,
+        "prev_date": "2027-01-01"
       },
       "points": [
-        {
-          "date": "2026-11-03",
-          "value": -25.0
-        },
         {
           "date": "2026-11-04",
           "value": -25.0
@@ -11844,6 +11840,10 @@
         {
           "date": "2027-01-01",
           "value": 6.0
+        },
+        {
+          "date": "2027-01-02",
+          "value": 7.0
         }
       ]
     },
@@ -11852,21 +11852,17 @@
       "name": "主要ダムの貯水率",
       "category": "自然",
       "unit": "%",
-      "value_display": "81.4%",
+      "value_display": "81.6%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 0.0,
-        "display": "+0.0pt",
-        "direction": "flat",
+        "value": 0.2,
+        "display": "+0.2pt",
+        "direction": "up",
         "prev_value": 81.4,
-        "prev_date": "2026-12-31"
+        "prev_date": "2027-01-01"
       },
       "points": [
-        {
-          "date": "2026-11-03",
-          "value": 67.5
-        },
         {
           "date": "2026-11-04",
           "value": 68.5
@@ -12102,6 +12098,10 @@
         {
           "date": "2027-01-01",
           "value": 81.4
+        },
+        {
+          "date": "2027-01-02",
+          "value": 81.6
         }
       ]
     },
@@ -12110,12 +12110,12 @@
       "name": "東京エリアの電力使用率",
       "category": "インフラ",
       "unit": "%",
-      "value_display": "91%",
+      "value_display": "89%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 11.0,
-        "display": "+11.0pt",
+        "value": 9.0,
+        "display": "+9.0pt",
         "direction": "up",
         "prev_value": 80.0,
         "prev_date": "2027-01-01"
@@ -12359,7 +12359,7 @@
         },
         {
           "date": "2027-01-02",
-          "value": 91.0
+          "value": 89.0
         }
       ]
     },
@@ -12368,21 +12368,17 @@
       "name": "東京エリアの太陽光発電シェア（ピーク）",
       "category": "インフラ",
       "unit": "%",
-      "value_display": "48%",
+      "value_display": "36%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 36.0,
-        "display": "+36.0pt",
-        "direction": "up",
-        "prev_value": 12.0,
-        "prev_date": "2026-12-31"
+        "value": -12.0,
+        "display": "-12.0pt",
+        "direction": "down",
+        "prev_value": 48.0,
+        "prev_date": "2027-01-01"
       },
       "points": [
-        {
-          "date": "2026-11-01",
-          "value": 53.0
-        },
         {
           "date": "2026-11-02",
           "value": 10.0
@@ -12618,6 +12614,10 @@
         {
           "date": "2027-01-01",
           "value": 48.0
+        },
+        {
+          "date": "2027-01-02",
+          "value": 36.0
         }
       ]
     },
@@ -12626,12 +12626,12 @@
       "name": "地震回数（過去24時間・震度1以上）",
       "category": "防災",
       "unit": "回",
-      "value_display": "9回",
+      "value_display": "8回",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -1,
-        "display": "-1回",
+        "value": -2,
+        "display": "-2回",
         "direction": "down",
         "prev_value": 10,
         "prev_date": "2027-01-01"
@@ -12875,7 +12875,7 @@
         },
         {
           "date": "2027-01-02",
-          "value": 9
+          "value": 8
         }
       ]
     },
