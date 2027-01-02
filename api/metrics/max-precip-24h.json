@@ -8,15 +8,15 @@
     "name": "気象庁「最新の気象データ」",
     "url": "https://www.data.jma.go.jp/stats/data/mdrr/pre_rct/alltable/pre24h00_rct.csv"
   },
-  "updated_at": "2027-01-02T17:23:55+09:00",
+  "updated_at": "2027-01-03T00:44:16+09:00",
   "summary": {
-    "count": 123,
+    "count": 124,
     "first_date": "2026-09-02",
-    "last_date": "2027-01-02",
+    "last_date": "2027-01-03",
     "min_30d": 18.5,
     "max_30d": 272.0,
-    "avg_30d": 88.17,
-    "record_1st": 405.5,
+    "avg_30d": 88.78,
+    "record_1st": 294.0,
     "all_time_record": false
   },
   "history": [
@@ -511,13 +511,17 @@
     {
       "date": "2027-01-02",
       "value": 58.5
+    },
+    {
+      "date": "2027-01-03",
+      "value": 73.5
     }
   ],
   "latest_detail": {
-    "place": "今庄",
-    "pref": "福井県",
-    "caption": "今庄｜この24時間でいちばん降った",
-    "record_1st": 405.5,
+    "place": "大湯",
+    "pref": "新潟県",
+    "caption": "大湯｜この24時間でいちばん降った",
+    "record_1st": 294.0,
     "all_time_record": false
   }
 }
