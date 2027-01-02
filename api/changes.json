@@ -1,24 +1,24 @@
 {
-  "generated_at": "2027-01-02T10:31:49+09:00",
+  "generated_at": "2027-01-02T17:23:55+09:00",
   "date": "2027-01-02",
   "changes": [
     {
       "slug": "warned-municipalities",
       "name": "気象警報が出ている市町村数",
       "category": "防災",
-      "value_display": "132市町村",
+      "value_display": "131市町村",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -63,
-        "display": "-63市町村",
+        "value": -64,
+        "display": "-64市町村",
         "direction": "down",
         "prev_value": 195,
         "prev_date": "2027-01-01"
       },
-      "caption": "132市町村に気象警報",
-      "score": 30.5,
-      "z": 30.5,
+      "caption": "131市町村に気象警報",
+      "score": 31.0,
+      "z": 31.0,
       "label": "かなり珍しい変化"
     },
     {
@@ -60,25 +60,6 @@
       "label": "かなり珍しい変化"
     },
     {
-      "slug": "tokyo-max-temp",
-      "name": "東京の最高気温",
-      "category": "自然",
-      "value_display": "5.2℃",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -11.7,
-        "display": "-11.7℃",
-        "direction": "down",
-        "prev_value": 16.9,
-        "prev_date": "2027-01-01"
-      },
-      "caption": "冬の寒さ",
-      "score": 5.33,
-      "z": 5.33,
-      "label": "かなり珍しい変化"
-    },
-    {
       "slug": "ice-day-points",
       "name": "真冬日（0℃以上にならなかった）地点数",
       "category": "自然",
@@ -98,42 +79,61 @@
       "label": "かなり珍しい変化"
     },
     {
+      "slug": "tokyo-max-temp",
+      "name": "東京の最高気温",
+      "category": "自然",
+      "value_display": "11.2℃",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -5.7,
+        "display": "-5.7℃",
+        "direction": "down",
+        "prev_value": 16.9,
+        "prev_date": "2027-01-01"
+      },
+      "caption": "きょうの東京の最高気温",
+      "score": 2.0,
+      "z": 2.0,
+      "label": "いつもより大きな変化"
+    },
+    {
       "slug": "elec-usage-tokyo",
       "name": "東京エリアの電力使用率",
       "category": "インフラ",
-      "value_display": "89%",
+      "value_display": "88%",
       "change": {
         "type": "percentage_point",
         "available": true,
-        "value": 9.0,
-        "display": "+9.0pt",
+        "value": 8.0,
+        "display": "+8.0pt",
         "direction": "up",
         "prev_value": 80.0,
         "prev_date": "2027-01-01"
       },
-      "caption": "ピークは18:00〜19:00の見込み",
-      "score": 2.5,
-      "z": 2.5,
+      "caption": "ピークは20:00〜21:00の見込み",
+      "score": 2.0,
+      "z": 2.0,
       "label": "いつもより大きな変化"
     },
     {
-      "slug": "rain-points",
-      "name": "雨が降った地点数",
-      "category": "自然",
-      "value_display": "135地点",
+      "slug": "quakes-24h",
+      "name": "地震回数（過去24時間・震度1以上）",
+      "category": "防災",
+      "value_display": "3回",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": -242,
-        "display": "-242地点",
+        "value": -7,
+        "display": "-7回",
         "direction": "down",
-        "prev_value": 377,
+        "prev_value": 10,
         "prev_date": "2027-01-01"
       },
-      "caption": "きょう雨が降った地点",
-      "score": 1.43,
-      "z": 1.43,
-      "label": "通常の範囲"
+      "caption": "最大は熊本県熊本地方の震度2",
+      "score": 2.0,
+      "z": 2.0,
+      "label": "いつもより大きな変化"
     },
     {
       "slug": "max-precip-1h",
@@ -152,6 +152,25 @@
       "caption": "金山｜この1時間でいちばん降った",
       "score": 1.43,
       "z": 1.43,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "rain-points",
+      "name": "雨が降った地点数",
+      "category": "自然",
+      "value_display": "179地点",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -198,
+        "display": "-198地点",
+        "direction": "down",
+        "prev_value": 377,
+        "prev_date": "2027-01-01"
+      },
+      "caption": "きょう雨が降った地点",
+      "score": 0.99,
+      "z": 0.99,
       "label": "通常の範囲"
     },
     {
@@ -174,25 +193,6 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "max-precip-24h",
-      "name": "全国最大24時間降水量",
-      "category": "自然",
-      "value_display": "49.5mm",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": -28.5,
-        "display": "-28.5mm",
-        "direction": "down",
-        "prev_value": 78.0,
-        "prev_date": "2027-01-01"
-      },
-      "caption": "鹿野｜この24時間でいちばん降った",
-      "score": 0.75,
-      "z": 0.75,
-      "label": "通常の範囲"
-    },
-    {
       "slug": "min-temp",
       "name": "全国最低気温",
       "category": "自然",
@@ -212,22 +212,22 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "solar-share-tokyo",
-      "name": "東京エリアの太陽光発電シェア（ピーク）",
-      "category": "インフラ",
-      "value_display": "36%",
+      "slug": "fuji-temp",
+      "name": "富士山頂の気温",
+      "category": "自然",
+      "value_display": "-22.2℃",
       "change": {
-        "type": "percentage_point",
+        "type": "absolute",
         "available": true,
-        "value": -12.0,
-        "display": "-12.0pt",
-        "direction": "down",
-        "prev_value": 48.0,
+        "value": 3.5,
+        "display": "+3.5℃",
+        "direction": "up",
+        "prev_value": -25.7,
         "prev_date": "2027-01-01"
       },
-      "caption": "きょうのピークで電力の36%を太陽光がまかなった",
-      "score": 0.12,
-      "z": 0.12,
+      "caption": "真冬並みの厳しい寒さ",
+      "score": 0.13,
+      "z": 0.13,
       "label": "通常の範囲"
     },
     {
@@ -247,6 +247,25 @@
       "caption": "朱鞠内｜全国でいちばん雪が深い",
       "score": 0.08,
       "z": 0.08,
+      "label": "通常の範囲"
+    },
+    {
+      "slug": "max-precip-24h",
+      "name": "全国最大24時間降水量",
+      "category": "自然",
+      "value_display": "58.5mm",
+      "change": {
+        "type": "absolute",
+        "available": true,
+        "value": -19.5,
+        "display": "-19.5mm",
+        "direction": "down",
+        "prev_value": 78.0,
+        "prev_date": "2027-01-01"
+      },
+      "caption": "今庄｜この24時間でいちばん降った",
+      "score": 0.0,
+      "z": -0.11,
       "label": "通常の範囲"
     },
     {
@@ -329,19 +348,19 @@
       "slug": "tokyo-sunshine-hours",
       "name": "東京の日照時間",
       "category": "自然",
-      "value_display": "1時間00分",
+      "value_display": "1時間12分",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0,
-        "display": "±0分",
-        "direction": "flat",
+        "value": 12,
+        "display": "+12分",
+        "direction": "up",
         "prev_value": 60,
         "prev_date": "2027-01-01"
       },
       "caption": "きょうの東京の日照時間（ここまでの積算）",
       "score": 0.0,
-      "z": -1.0,
+      "z": -0.33,
       "label": "通常の範囲"
     },
     {
@@ -405,38 +424,38 @@
       "slug": "tokyo-forecast-min",
       "name": "東京のあしたの最低気温",
       "category": "自然",
-      "value_display": "1℃",
+      "value_display": "0℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0.0,
-        "display": "±0℃",
-        "direction": "flat",
+        "value": -1.0,
+        "display": "-1℃",
+        "direction": "down",
         "prev_value": 1.0,
         "prev_date": "2027-01-01"
       },
       "caption": "あすは冷え込む予想",
       "score": 0.0,
-      "z": -1.0,
+      "z": 0.0,
       "label": "通常の範囲"
     },
     {
       "slug": "tokyo-week-max-forecast",
       "name": "今週いちばん暑くなりそうな日の予想最高気温",
       "category": "自然",
-      "value_display": "11℃",
+      "value_display": "12℃",
       "change": {
         "type": "absolute",
         "available": true,
-        "value": 0.0,
-        "display": "±0℃",
-        "direction": "flat",
+        "value": 1.0,
+        "display": "+1℃",
+        "direction": "up",
         "prev_value": 11.0,
         "prev_date": "2027-01-01"
       },
       "caption": "1月5日ごろがいちばん暑くなりそう",
       "score": 0.0,
-      "z": -1.0,
+      "z": 0.0,
       "label": "通常の範囲"
     },
     {
@@ -513,25 +532,6 @@
       "caption": "北茨城｜全国でいちばん空気が乾いている",
       "score": 0.0,
       "z": -0.33,
-      "label": "通常の範囲"
-    },
-    {
-      "slug": "fuji-temp",
-      "name": "富士山頂の気温",
-      "category": "自然",
-      "value_display": "-23.4℃",
-      "change": {
-        "type": "absolute",
-        "available": true,
-        "value": 2.3,
-        "display": "+2.3℃",
-        "direction": "up",
-        "prev_value": -25.7,
-        "prev_date": "2027-01-01"
-      },
-      "caption": "真冬並みの厳しい寒さ",
-      "score": 0.0,
-      "z": -0.67,
       "label": "通常の範囲"
     },
     {
@@ -839,22 +839,22 @@
       "label": "通常の範囲"
     },
     {
-      "slug": "quakes-24h",
-      "name": "地震回数（過去24時間・震度1以上）",
-      "category": "防災",
-      "value_display": "8回",
+      "slug": "solar-share-tokyo",
+      "name": "東京エリアの太陽光発電シェア（ピーク）",
+      "category": "インフラ",
+      "value_display": "43%",
       "change": {
-        "type": "absolute",
+        "type": "percentage_point",
         "available": true,
-        "value": -2,
-        "display": "-2回",
+        "value": -5.0,
+        "display": "-5.0pt",
         "direction": "down",
-        "prev_value": 10,
+        "prev_value": 48.0,
         "prev_date": "2027-01-01"
       },
-      "caption": "最大は宮城県沖の震度2",
+      "caption": "きょうのピークで電力の43%を太陽光がまかなった",
       "score": 0.0,
-      "z": -0.5,
+      "z": -0.62,
       "label": "通常の範囲"
     },
     {
